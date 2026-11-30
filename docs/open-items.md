@@ -129,3 +129,10 @@
 - truth-seal 链：precheck PASS→写→SEALED（authorized_drift=8，zip 545e32ac）→manifest 51 锚定→lock→audit PASS（zhongshu 独立复跑）
 - 流程发现（已 patch 进 zhongshu-stage-work-order-dispatch）：「双写」实为三方——build/*.py 生成器 + repo design-source 镜像 + 外部真源 demand-signals/.../design-handoff-v1（deploy gate step1 的逐文件 diff 对象）；本批 gate 红后按 OD-2 镜像双副本同步先例补齐，zhongshu 终验 repo==external 全树零漂移
 - 核销（zhongshu 独立实证）：5/5 生产页 grep 命中（raw=2/页=DOM 1，SSR+RSC 双份属正常口径）；sitemap 48 不变；零路由/metadata 变更；越界检查零命中
+
+### OD-5 三追记：Wave 3 PT 跟随批闭环（2026-11-30，e33eeef+79fe76e，部署 cfdbd1b5）
+- 5 个 PT raster DXF 页加 PT 句（modo Contorno 术语对齐 Wave 1）；pt-svg-para-dxf 不涉 trace 未动；EN 页零触碰
+- truth-seal：SEALED authorized_drift=8（zip e2bb49d6）→manifest 51→lock→audit PASS（zhongshu 独立复跑）；镜像 repo==external 全树零漂移（truth-receipts.log 陈旧自 11-23，本批按 OD-2 补齐镜像）
+- 核销（zhongshu 独立实证）：PT 5/5 HTTP200+句子出现次数=2/页（SSR+RSC 口径，jpeg 行数假象已仲裁）；EN 5 页 EN句=2/PT句=0 防重复注入；sitemap 48 不变；工作树干净
+- 执行备注：glm 管线顶格 50 迭代完成（Kimi 配额 429 中途死一次、换 provider 重派）；两次生成器整跑受阻均按协议手工 patch+回滚处置（段落字节=模板输出模拟验证）
+- **新登记既有债（非本批引入）**：batch2_build 全跑暴露 ~17 页 code.html footer 与 React SiteFooter 脱节（前批遗留）；当前以 checkout 回滚保持现状，生成器-静态页 reconciliation 归后续卫生批裁决
