@@ -483,7 +483,7 @@ PT_BODY_TMPL = """
       <!-- {P}_STEPS_S2 --><li><h3>«{P}_STEPS_S2»</h3></li>
       <!-- {P}_STEPS_S3 --><li><h3>«{P}_STEPS_S3»</h3></li>
     </ol>
-    <!-- {P}_STEPS_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">«{P}_STEPS_AUX»</p>
+    <!-- {P}_STEPS_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">«{P}_STEPS_AUX» Precisa de um único caminho fechado para corte? Alterne a saída para o modo Contorno — ele remove preenchimentos e camadas de cor e exporta uma polilinha fechada.</p>
   </div>
 </section>
 <section class="section"><div class="wrap" style="max-width:820px"><span class="spec">FAQ</span><div style="margin-top:12px"><div class='faq'>

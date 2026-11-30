@@ -1,0 +1,19 @@
+=== mirror diff -rq (expect only lines NOT related to my 9 synced files = pre-existing tolerated surface; my files must be absent) ===
+Only in /home/ubuntu/projects/cleanpaths/design-source: 05-copy-freeze-v1.20-jfif-ctr-addendum.md
+Only in /home/ubuntu/demand-signals/2026-09-22-format-friction/design-handoff-v1: assets
+Only in /home/ubuntu/projects/cleanpaths/design-source/build: guard-snapshot-fix-acceptance-2026-11-11.md
+Only in /home/ubuntu/projects/cleanpaths/design-source/build: truth_manifest.py
+Only in /home/ubuntu/projects/cleanpaths/design-source/build: truth-manifest.sha256
+Only in /home/ubuntu/projects/cleanpaths/design-source/build: truth-manifest.sha256.new
+Files /home/ubuntu/projects/cleanpaths/design-source/P0-2-copy-addendum-2026-11-24.md and /home/ubuntu/demand-signals/2026-09-22-format-friction/design-handoff-v1/P0-2-copy-addendum-2026-11-24.md differ
+Only in /home/ubuntu/demand-signals/2026-09-22-format-friction/design-handoff-v1: states
+=== my 9 files byte-identical check ===
+IDENTICAL pages/pt-imagem-para-dxf/code.html
+IDENTICAL pages/pt-foto-para-dxf/code.html
+IDENTICAL pages/pt-jpeg-para-dxf/code.html
+IDENTICAL pages/pt-jpg-para-dxf/code.html
+IDENTICAL pages/pt-png-para-dxf/code.html
+IDENTICAL build/laser_batch_build.py
+IDENTICAL build/build_batch3_pt_dxf.py
+IDENTICAL build/batch2_build.py
+IDENTICAL build/truth-receipts.log

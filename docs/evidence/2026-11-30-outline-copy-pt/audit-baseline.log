@@ -1,0 +1,5 @@
+
+> cleanpaths@0.1.0 audit:design
+> python3 design-source/build/audit.py
+
+AUDIT PASS: all sentinels verbatim, no banned words, route matrix complete

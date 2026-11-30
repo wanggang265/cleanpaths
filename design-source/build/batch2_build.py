@@ -233,14 +233,14 @@ def section(key_h2, key_p, alt=False, lang="en"):
             f'<!-- {key_p} --><p style="margin-top:12px;max-width:62em;color:var(--ink-2)">{T(key_p, lang)}</p>'
             f'</div></section>')
 
-def steps_block(prefix, lang="en"):
+def steps_block(prefix, lang="en", outline_note=""):
     steps = L(prefix + "_STEPS")
     items = "".join(f"<li><h3>{esc(s)}</h3></li>" for s in steps[:3])
     aux = ""
     if lang == "en" and prefix + "_STEPS_AUX" in COPY:
         aux = f'<!-- {prefix}_STEPS_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">{esc(C(prefix + "_STEPS_AUX"))}</p>'
     elif lang == "pt" and len(steps) > 3:
-        aux = f'<p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">{esc(steps[3])}</p>'
+        aux = f'<p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">{esc(steps[3])}{outline_note}</p>'
     return (f'<section class="section section--alt"><div class="wrap"><span class="spec">Workflow</span>'
             f'<!-- {prefix}_STEPS_H2 --><h2 style="margin-top:12px">{esc(C(prefix + "_STEPS_H2"))}</h2>'
             f'<ol class="steps" style="margin-top:20px">{items}</ol>{aux}</div></section>')
@@ -482,7 +482,8 @@ pcards = "".join(
     f'<!-- PT_JPEG2DXF_{pk} --><p style="margin-top:8px">{T(f"PT_JPEG2DXF_{pk}", "pt")}</p></div>'
     for hk, pk in [("HONEST_H2", "HONEST_P"), ("PHOTO_H2", "PHOTO_P"), ("SAMEFMT_H2", "SAMEFMT_P")])
 pbody += f'<section class="section"><div class="wrap"><div class="grid-3">{pcards}</div></div></section>'
-pbody += steps_block("PT_JPEG2DXF", "pt")
+PT_OUTLINE_NOTE = " Precisa de um único caminho fechado para corte? Alterne a saída para o modo Contorno — ele remove preenchimentos e camadas de cor e exporta uma polilinha fechada."
+pbody += steps_block("PT_JPEG2DXF", "pt", outline_note=PT_OUTLINE_NOTE)
 pbody += faq_section(pt_faqs("PT_JPEG2DXF", count=4), lang="pt")
 pbody += final_band("PT_JPEG2DXF_FINAL_BTN")
 write("pt-jpeg-para-dxf", "code.html", pt_page("pt-jpeg-para-dxf", "jpeg-to-dxf",
