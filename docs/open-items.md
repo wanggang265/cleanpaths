@@ -123,3 +123,9 @@
 - 核销（zhongshu 生产实证）：E2E 脚本打 https://cleanpaths.io 独立复跑——cut 基线 2 LWPOLYLINE / outline 1 条闭合 flag=70=1 / SVG 1 path / 375px 零溢出 / 三页 200；chunk 取证 hint 串 3 命中
 - 证据：docs/evidence/2026-11-30-outline-mode/（e2e-results.json 为生产复跑值，与本地值一致）
 - Wave 2（本条为账，待派）：5 个 EN DXF 页文案增句（outline mode 提及）走 truth-seal 协议双写+audit+seal 链；PT 对应页跟随批登记，防 PT 债回归；禁用夸张/不实措辞（jfif 先例红线）
+
+### OD-5 再追记：Wave 2 outline 文案批闭环（2026-11-30，06174ee+1de5b4f，部署 f435c5da）
+- 5 个 EN DXF 页正文各加一句事实性 Outline 模式提及（贴近 CTA 段尾）；PT 对应页未动（跟随批待派，防 PT 债回归）
+- truth-seal 链：precheck PASS→写→SEALED（authorized_drift=8，zip 545e32ac）→manifest 51 锚定→lock→audit PASS（zhongshu 独立复跑）
+- 流程发现（已 patch 进 zhongshu-stage-work-order-dispatch）：「双写」实为三方——build/*.py 生成器 + repo design-source 镜像 + 外部真源 demand-signals/.../design-handoff-v1（deploy gate step1 的逐文件 diff 对象）；本批 gate 红后按 OD-2 镜像双副本同步先例补齐，zhongshu 终验 repo==external 全树零漂移
+- 核销（zhongshu 独立实证）：5/5 生产页 grep 命中（raw=2/页=DOM 1，SSR+RSC 双份属正常口径）；sitemap 48 不变；零路由/metadata 变更；越界检查零命中
