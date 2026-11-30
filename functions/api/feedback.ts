@@ -9,6 +9,15 @@
  *
  * Rate limit: max 5 submissions per minute per client IP (in-memory; best
  * effort per isolate — sufficient against casual abuse, not a hard guarantee).
+ *
+ * Content dedup: identical payloads (SHA-256 of message|type|rating|page|
+ * contact) from the same IP within 10 minutes skip the D1 INSERT and return
+ * 200 {ok:true,dedup:true} — the Telegram notify still fires so the
+ * real-time channel is unaffected (in-memory; best effort per isolate —
+ * sufficient against double-click/refresh duplicates, not a hard guarantee).
+ *
+ * Empty submissions (no message AND no rating) are rejected with
+ * 400 {ok:false,error:'empty'} before any persistence or notify.
  */
 
 interface Env {
@@ -64,6 +73,33 @@ function rateLimited(ip: string): boolean {
   return false;
 }
 
+const DEDUP_WINDOW_MS = 10 * 60_000; // 10 minutes
+
+// In-memory per-isolate content dedup: ip → recent payload hashes.
+const seen = new Map<string, Array<{ hash: string; ts: number }>>();
+
+async function sha256Hex(input: string): Promise<string> {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(input));
+  return Array.from(new Uint8Array(buf))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
+}
+
+function isDuplicate(ip: string, hash: string): boolean {
+  const now = Date.now();
+  const arr = (seen.get(ip) ?? []).filter((e) => now - e.ts < DEDUP_WINDOW_MS);
+  const dup = arr.some((e) => e.hash === hash);
+  arr.push({ hash, ts: now });
+  seen.set(ip, arr);
+  // occasional cleanup so the map doesn't grow unbounded
+  if (seen.size > 1000) {
+    seen.forEach((v, k) => {
+      if (v.every((e) => now - e.ts >= DEDUP_WINDOW_MS)) seen.delete(k);
+    });
+  }
+  return dup;
+}
+
 function str(v: unknown, max = 2000): string {
   if (v === null || v === undefined) return '';
   const s = typeof v === 'string' ? v : String(v);
@@ -87,18 +123,34 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   }
 
   // Tolerant field extraction across the two front-end payload shapes.
-  const type =
-    str(body.type, 100) || str(body.kind, 100) || str(body.rating, 100) || str(body.emoji, 100) || 'feedback';
-  const page = str(body.page, 300) || str(body.context, 100) || 'unknown';
   const text = str(body.message, 2000) || str(body.text, 2000);
+  const rating = str(body.rating, 100);
+
+  // Empty-submit rejection: a message-less AND rating-less payload carries no
+  // signal (emoji rating alone is valid — message empty is fine then).
+  if (text.trim() === '' && rating.trim() === '') {
+    return Response.json({ ok: false, error: 'empty' }, { status: 400 });
+  }
+
+  const type =
+    str(body.type, 100) || str(body.kind, 100) || rating || str(body.emoji, 100) || 'feedback';
+  const page = str(body.page, 300) || str(body.context, 100) || 'unknown';
   const contact = str(body.contact, 300);
   const lang = str(body.lang, 10);
   const optin = body.showcase_optin === true ? 'yes' : body.showcase_optin === false ? 'no' : '';
 
+  // Content dedup: same normalized payload from the same IP within the dedup
+  // window skips the D1 INSERT; notify still fires and the client still gets a
+  // success response (with a dedup marker for observability).
+  const dup = isDuplicate(
+    ip,
+    await sha256Hex(`${text}|${type}|${rating}|${page}|${contact}`),
+  );
+
   // 05 v1.6: persist to D1 first (aggregate review at /admin/feedback).
   // Best-effort — storage failure must not block the Telegram notify or the
   // user's success confirmation.
-  if (context.env.DB) {
+  if (!dup && context.env.DB) {
     try {
       await context.env.DB.prepare(
         'INSERT INTO feedback (kind, type, rating, message, contact, page, lang, showcase_optin, ip) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
@@ -106,7 +158,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
         .bind(
           str(body.kind, 20) || 'modal',
           type,
-          str(body.rating, 100),
+          rating,
           text,
           contact,
           page,
@@ -167,7 +219,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     return Response.json({ ok: false, error: 'upstream' }, { status: 502 });
   }
 
-  return Response.json({ ok: true }, { status: 200 });
+  return Response.json(dup ? { ok: true, dedup: true } : { ok: true }, { status: 200 });
 };
 
 // Non-POST methods: reject cleanly.

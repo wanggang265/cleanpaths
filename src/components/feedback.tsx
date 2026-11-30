@@ -203,6 +203,7 @@ export function FeedbackInline({ context, lang = 'en' }: { context: 'footer' | '
   const [rating, setRating] = useState<number | null>(null);
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
+  const [msgRequired, setMsgRequired] = useState(false); // empty-submit hint (mirrors modal §F-3 guard)
   const textRef = useRef<HTMLTextAreaElement>(null);
   const f = INLINE_FEEDBACK;
   const submitLabel = f.submit[lang];
@@ -217,6 +218,14 @@ export function FeedbackInline({ context, lang = 'en' }: { context: 'footer' | '
 
   const submit = async () => {
     if (sending) return;
+    // Empty-submit guard (same rule as modal §F-3, adapted: an emoji rating
+    // alone is valid inline feedback): no message AND no rating → no POST,
+    // inline hint; hides once the user types or picks a rating.
+    if (!textRef.current?.value.trim() && rating === null) {
+      setMsgRequired(true);
+      return;
+    }
+    setMsgRequired(false);
     setSending(true);
     const ok = await postFeedback({
       kind: 'inline',
@@ -239,12 +248,24 @@ export function FeedbackInline({ context, lang = 'en' }: { context: 'footer' | '
       <h3>{f.heading}</h3>
       <div className="emojis" role="group" aria-label="Rate this result">
         {f.ratings.map((r, i) => (
-          <button key={r.label} className="emoji" type="button" aria-pressed={rating === i} onClick={() => setRating(rating === i ? null : i)}>
+          <button key={r.label} className="emoji" type="button" aria-pressed={rating === i} onClick={() => { setRating(rating === i ? null : i); if (msgRequired) setMsgRequired(false); }}>
             {r.emoji} <span>{r.label}</span>
           </button>
         ))}
       </div>
-      <textarea ref={textRef} placeholder={f.textareaPlaceholder} aria-label="Optional feedback"></textarea>
+      <textarea
+        ref={textRef}
+        placeholder={f.textareaPlaceholder}
+        aria-label="Optional feedback"
+        onInput={() => {
+          if (msgRequired) setMsgRequired(false);
+        }}
+      ></textarea>
+      {msgRequired && (
+        <p className="fb-msg-required" role="status" aria-live="polite" style={{ margin: '6px 0 0', fontSize: 13, color: 'var(--ink-2, #5b6472)' }}>
+          {f.msg_required[lang]}
+        </p>
+      )}
       <button className="btn btn--sm" type="button" disabled={sending} onClick={submit}>
         {submitLabel}
       </button>
