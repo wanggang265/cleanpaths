@@ -117,3 +117,9 @@
 - **QA 探针行留痕**：#12 qa-dedup-probe 3764、#13 qa-zhongshu-probe z7q2、#14 emoji-only 探针均系 QA 痕迹非用户反馈，阅读 /admin/feedback 时勿计入信号
 - 已知局限：dedup/限频均 per-isolate 内存；重复提交仍发 TG 通知（按工单字面只抑制 INSERT）；如 TG 通知噪声变实际困扰再立项抑制
 - 仓库卫生：/home/ubuntu/work/cleanpaths 确认废弃旧副本（HEAD 6df3a7f 落后），生产真源=本仓（/home/ubuntu/projects/cleanpaths），ADMIN_KEY 以 /home/ubuntu/.cleanpaths/admin.env 为准（.cloudflare/cleanpaths-admin-keys-2026-10-24.txt 内 64 位 key 已失效）
+
+### OD-5 追记：Wave 1 outline-mode 上线闭环（2026-11-30，e41170b）
+- GO（boss 裁 A）：mode 分段增 Outline 第三选项；trace 后只保留最大面积单条闭合路径；DXF=1 条闭合 LWPOLYLINE（层名 CP-<源色hex>）、SVG=单 path；cut/engrave 路径零扰动（纯增量分支）
+- 核销（zhongshu 生产实证）：E2E 脚本打 https://cleanpaths.io 独立复跑——cut 基线 2 LWPOLYLINE / outline 1 条闭合 flag=70=1 / SVG 1 path / 375px 零溢出 / 三页 200；chunk 取证 hint 串 3 命中
+- 证据：docs/evidence/2026-11-30-outline-mode/（e2e-results.json 为生产复跑值，与本地值一致）
+- Wave 2（本条为账，待派）：5 个 EN DXF 页文案增句（outline mode 提及）走 truth-seal 协议双写+audit+seal 链；PT 对应页跟随批登记，防 PT 债回归；禁用夸张/不实措辞（jfif 先例红线）
