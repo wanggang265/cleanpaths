@@ -1,0 +1,26 @@
+=== production PT 5/5 — status code first (404 false-positive trap), then sentence grep ===
+/pt/imagem-para-dxf/ : HTTP 200 , modo_Contorno=2
+/pt/foto-para-dxf/ : HTTP 200 , modo_Contorno=2
+/pt/jpeg-para-dxf/ : HTTP 200 , modo_Contorno=1
+/pt/jpg-para-dxf/ : HTTP 200 , modo_Contorno=2
+/pt/png-para-dxf/ : HTTP 200 , modo_Contorno=2
+
+=== production sitemap <loc> count ===
+48
+
+=== EN pages: EN sentence count must stay 1, PT sentence must be 0 ===
+/image-to-dxf/ : EN_sentence=2 PT_sentence=0
+/jpeg-to-dxf/ : EN_sentence=2 PT_sentence=0
+/jpg-to-dxf/ : EN_sentence=2 PT_sentence=0
+/png-to-dxf/ : EN_sentence=2 PT_sentence=0
+/png-to-dxf-for-laser-cutting/ : EN_sentence=2 PT_sentence=0
+
+=== structural placement check (prod HTML, post-activation) ===
+full-sentence count per PT page: raw=2 on all 5 = 1 visible<main> + 1 RSC flight payload (known SSR double-render, zhongshu dispatch §口径坑#1)
+earlier 'modo Contorno' line-count variance (jpeg=1 vs others=2) = grep -c counts LINES; minified single-line vs multi-line, not occurrence variance
+
+placement context per page (sentence appended inside CTA-adjacent mono paragraph):
+  pt-imagem/foto/jpeg/png: '...Grátis, 10 conversões por dia. Precisa de um único caminho...polilinha fechada.</p>'
+  pt-jpg: '...limpeza e traçado rodam no seu navegador. Precisa de um único caminho...polilinha fechada.</p>'
+
+=== EN pages raw EN-sentence=2 (SSR+flight, unchanged pre/post batch), PT sentence=0 ===
