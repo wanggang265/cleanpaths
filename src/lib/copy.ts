@@ -209,6 +209,12 @@ export const STATE_COPY = {
     mode_cut: 'Cut',
     mode_engrave: 'Engrave',
     mode_hint: 'Engrave = filled color layers — not photo engraving',
+    // Wave 1 (2026-11-30, CNC/laser user feedback): Outline mode — panel
+    // control added per the #82 Engrave precedent (panel is not a
+    // design-frozen surface; deploy.sh gate is the arbiter). Additive only —
+    // no v1.12 frozen string removed or reworded.
+    mode_outline: 'Outline',
+    mode_hint_outline: 'Single outline path — drops fills & color layers (for cutting)',
     // P0-2 item 5 (2026-11-24 修改完善计划, 王刚 GO): selected-state chip button.
     // States: Choose a file (hydrated) → Convert (chip) → Download (result).
     // Outside the 05 §11 freeze — sanctioned by the same GO; scope recorded
@@ -239,6 +245,10 @@ export const STATE_COPY = {
     // P0-2 item 5: PT chip button — static PT CTA 'Testar grátis' opens the
     // picker; the chip's explicit convert label stays PT.
     sel_btn: 'Converter',
+    // Wave 1 (2026-11-30): PT labels for the Outline mode control (the param
+    // panel itself is EN-only today; keys registered here for parity).
+    mode_outline: 'Contorno',
+    mode_hint_outline: 'Caminho de contorno único — remove preenchimentos e camadas de cor (para corte)',
   },
 } as const;
 

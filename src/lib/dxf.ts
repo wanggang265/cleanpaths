@@ -56,6 +56,28 @@ function polygonArea(points: Pt[]): number {
 }
 
 /**
+ * Outline mode (Wave 1, 2026-11-30 CNC/laser feedback): keep only the single
+ * largest-area closed path across ALL layers — one outer contour, no fills or
+ * color-layer stacking. Returns a one-element layer list preserving the source
+ * path's color so the DXF layer name stays CP-<hex>. Empty/degenerate input
+ * yields [] (caller's existing no-layers error path handles it).
+ */
+export function outlineOnly(layers: TraceLayer[]): TraceLayer[] {
+  let best: { hex: string; path: Pt[] } | null = null;
+  let bestArea = 0;
+  for (const l of layers) {
+    for (const p of l.paths) {
+      const a = polygonArea(p);
+      if (a > bestArea) {
+        bestArea = a;
+        best = { hex: l.hex, path: p };
+      }
+    }
+  }
+  return best ? [{ hex: best.hex, paths: [best.path] }] : [];
+}
+
+/**
  * Bounding-box dimensions of the actual geometry (px, SVG space) — NOT the
  * canvas size. #82 mm-width semantics: "Width (mm)" is the width of the shape
  * you cut, so DXF scale = targetMm / geoWidth (artwork rarely fills the whole

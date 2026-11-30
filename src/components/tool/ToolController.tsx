@@ -13,7 +13,7 @@
  */
 import { useEffect, useRef } from 'react';
 import { CAP_COPY, DL_COPY, STATE_COPY, STEPS } from '@/lib/copy';
-import { buildDxf, geoDims, prepareLayers, PX_TO_MM, type TraceLayer } from '@/lib/dxf';
+import { buildDxf, geoDims, outlineOnly, prepareLayers, PX_TO_MM, type TraceLayer } from '@/lib/dxf';
 import { layersToSvg } from '@/lib/svg-flatten';
 import { flattenSvgAsync } from '@/lib/flatten-client';
 import { guardRasterInput, MAX_INPUT_EDGE } from '@/lib/downscale';
@@ -135,7 +135,7 @@ export default function ToolController(props: ToolProps) {
     widthMm: number | null; // null = default 96dpi conversion (PX_TO_MM)
     colorThreshold: number; // colorPrecision 4–9, initial = precisionConfig(6)
     smooth: number; // 1–10, 5 = legacy 0.8 flatten step
-    mode: 'cut' | 'engrave'; // cut = Cutout(1, 01.5 default), engrave = Stacked(0)
+    mode: 'cut' | 'engrave' | 'outline'; // cut = Cutout(1, 01.5 default), engrave = Stacked(0), outline = Cutout(1) + largest-area single-path filter
   }>({
     initialHtml: null,
     cleanupOn: true, // "Clean up bad images (recommended)" — design default ON
@@ -587,7 +587,12 @@ export default function ToolController(props: ToolProps) {
       // #82: Node smoothing parameterizes the flatten sampling step on the
       // raster path (5 = legacy 0.8; higher = larger step = fewer nodes).
       const rasterStep = props.paramPanel ? Math.min(2, Math.max(0.2, (0.8 * S.smooth) / 5)) : 0.8;
-      const layers = await flattenSvgAsync(traced.svg, { step: rasterStep, dropBackground: true, onProgress: (f) => prog?.phaseProgress(f) });
+      const tracedLayers = await flattenSvgAsync(traced.svg, { step: rasterStep, dropBackground: true, onProgress: (f) => prog?.phaseProgress(f) });
+      if (tracedLayers.length === 0) throw new Error('trace produced no layers');
+      // Wave 1 Outline mode: pure incremental post-filter — keep the single
+      // largest-area closed path across all layers (CNC/laser want one outer
+      // contour). cut/engrave take the original multi-layer list untouched.
+      const layers = props.paramPanel && S.mode === 'outline' ? outlineOnly(tracedLayers) : tracedLayers;
       if (layers.length === 0) throw new Error('trace produced no layers');
       prog?.enter('export');
       const prepared = prepareLayers(layers);
@@ -598,11 +603,14 @@ export default function ToolController(props: ToolProps) {
       const dxfScale = props.paramPanel && S.widthMm && S.widthMm > 0 && geo.w > 0 ? S.widthMm / geo.w : PX_TO_MM;
       const r2000 = new Blob([buildDxf(prepared, 'R2000', true, dxfScale)], { type: 'application/dxf' });
       const r12 = new Blob([buildDxf(prepared, 'R12', true, dxfScale)], { type: 'application/dxf' });
-      const svgBlob = new Blob([traced.svg], { type: 'image/svg+xml' });
+      // Outline mode: downloadable SVG is the same single-path geometry as the
+      // DXF (flattened polyline loop), not the raw multi-layer tracer output.
+      const svgOut = props.paramPanel && S.mode === 'outline' ? layersToSvg(layers, traced.width, traced.height) : traced.svg;
+      const svgBlob = new Blob([svgOut], { type: 'image/svg+xml' });
       return {
         inputUrl: track(new Blob([bytes.buffer as ArrayBuffer], { type: mime })),
         outputUrl: track(svgBlob),
-        svgText: traced.svg,
+        svgText: svgOut,
         width: traced.width,
         height: traced.height,
         layers,
@@ -822,7 +830,8 @@ export default function ToolController(props: ToolProps) {
         panel.querySelectorAll<HTMLButtonElement>('[data-tool-mode] button').forEach((btn) => {
           btn.onclick = (e) => {
             e.stopPropagation();
-            const m = btn.dataset.mode === 'engrave' ? 'engrave' : 'cut';
+            const dm = btn.dataset.mode;
+            const m: 'cut' | 'engrave' | 'outline' = dm === 'engrave' || dm === 'outline' ? dm : 'cut';
             if (m === S.mode) return;
             S.mode = m;
             panel.querySelectorAll('[data-tool-mode] button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));

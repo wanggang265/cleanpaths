@@ -156,7 +156,7 @@ export interface ResultRender {
     heightPx: number; // geometry bbox span H (px)
     threshold: number; // colorPrecision 4–9
     smooth: number; // 1–10 (5 = current 0.8 flatten step)
-    mode: 'cut' | 'engrave';
+    mode: 'cut' | 'engrave' | 'outline';
   };
 }
 
@@ -217,8 +217,9 @@ export function resultHtml(r: ResultRender): string {
     <div class="seg" role="group" style="margin-top:14px" data-tool-mode>
       <button aria-pressed="${p.mode === 'cut'}" data-mode="cut">${c.mode_cut}</button>
       <button aria-pressed="${p.mode === 'engrave'}" data-mode="engrave">${c.mode_engrave}</button>
+      <button aria-pressed="${p.mode === 'outline'}" data-mode="outline">${c.mode_outline}</button>
     </div>
-    <p class="microcopy" style="display:block;margin-top:6px">${c.mode_hint}</p>
+    <p class="microcopy" style="display:block;margin-top:6px">${p.mode === 'outline' ? c.mode_hint_outline : c.mode_hint}</p>
   </div>`;
       })()
     : precision;

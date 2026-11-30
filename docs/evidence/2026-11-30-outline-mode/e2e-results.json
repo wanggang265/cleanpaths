@@ -1,0 +1,30 @@
+{
+  "defaultModeCut": "true",
+  "cut": {
+    "lwpolyline": 2,
+    "layerEnts": 3
+  },
+  "outlineHintVisible": true,
+  "outlinePressed": "true",
+  "outline": {
+    "lwpolyline": 1,
+    "layerEnts": 2,
+    "closedFlag": true,
+    "layerNames": [
+      "CP-DC2828"
+    ],
+    "svgPaths": 1
+  },
+  "mobile375": {
+    "scrollWidth": 375,
+    "clientWidth": 375,
+    "innerWidth": 375,
+    "segButtons": 3,
+    "segBox": {
+      "x": 42,
+      "y": 362.609375,
+      "width": 233.078125,
+      "height": 35
+    }
+  }
+}

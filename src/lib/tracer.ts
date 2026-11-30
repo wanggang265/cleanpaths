@@ -17,7 +17,10 @@ export interface TraceOptions {
   pathPrecision?: number;
   /** 05 v1.12 #82: 1 = Cutout (default, no overlapping lines — 01.5 hard
    *  requirement) / 0 = Stacked (filled color layers, "Engrave" mode).
-   *  Values per @neplex/vectorizer Hierarchical enum (Stacked=0, Cutout=1). */
+   *  Values per @neplex/vectorizer Hierarchical enum (Stacked=0, Cutout=1).
+   *  Wave 1 Outline mode traces with the SAME Cutout(1) config as Cut —
+   *  its single-contour reduction is a post-flatten filter (dxf.ts
+   *  outlineOnly), not an engine parameter. */
   hierarchical?: number;
   /** screenshot preset: cleaner input, fewer speckles */
   preset?: 'default' | 'screenshot';
