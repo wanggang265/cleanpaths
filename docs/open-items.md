@@ -109,3 +109,11 @@
 - design-handoff-v1.zip → `/home/ubuntu/design-handoffs/cleanpaths/`，sha16 `a1c3ac54216a4a9d` 与 E 申报 `a1c3ac54…d1e5` 前缀一致；.gitignore 防再卷入
 - p0-3a 遗留：`qa-evidence-p0-3a/`（7 件 404 侦察证据）→ `docs/evidence/p0-3a/`；`qa-p0-3a-404-recon.cjs` 留 scripts/ 入库
 - seal 复验：TRUTH MANIFEST PASS（51 files anchored，exit=0）
+
+### OD-5 反馈系统纯修复批 + 首个真实产品信号登记（2026-11-30，闭环）
+- 触发：/admin/feedback 核验——10 条中 5 条为同消息 2 秒连点重复、4 条空文案（inline 表单缺空校验）；唯一真实信号=CNC 用户功能需求「outline-only / single closed path / 无内部填充多层」（已入需求池待评审，/jpg-to-dxf/ 意图强相关）
+- 修复（纯修复单通道，d0b998d，部署 ID 2032ca09）：T1 inline 空校验（镜像 modal §F-3 模式，en/pt 双语键 INLINE_FEEDBACK.msg_required）+ T2 服务端空提交 400 empty + T3 服务端内容去重（SHA-256(ip+payload)，TTL 10min，200 {ok:true,dedup:true}）；限频 5/min/IP 未动
+- 核销（zhongshu 独立探针复验 PASS）：空提交 400 / 同 payload 二发 dedup:true / emoji-only 合法路径 200 / 首页 200 / total 13=10+3 算术吻合
+- **QA 探针行留痕**：#12 qa-dedup-probe 3764、#13 qa-zhongshu-probe z7q2、#14 emoji-only 探针均系 QA 痕迹非用户反馈，阅读 /admin/feedback 时勿计入信号
+- 已知局限：dedup/限频均 per-isolate 内存；重复提交仍发 TG 通知（按工单字面只抑制 INSERT）；如 TG 通知噪声变实际困扰再立项抑制
+- 仓库卫生：/home/ubuntu/work/cleanpaths 确认废弃旧副本（HEAD 6df3a7f 落后），生产真源=本仓（/home/ubuntu/projects/cleanpaths），ADMIN_KEY 以 /home/ubuntu/.cleanpaths/admin.env 为准（.cloudflare/cleanpaths-admin-keys-2026-10-24.txt 内 64 位 key 已失效）
