@@ -110,7 +110,7 @@ export const mainHtml = `<section class="hero matgrid">
       <li><h3><!-- IMG2DXF_HOW_S2 -->Check the layer preview; slide precision if you want a smaller or smoother file.</h3><!-- [PENDING-07-slider] precision slider slot = existing component (v1.10 C4); component verification = 07; v1.12 param panel NOT in this batch --></li>
       <!-- IMG2DXF_HOW_S3 --><li><h3>Download DXF (R2000 or R12) — done.</h3></li>
     </ol>
-    <!-- IMG2DXF_HOW_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">No sign-up. No watermark. Your image never left your machine.</p>
+    <!-- IMG2DXF_HOW_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">No sign-up. No watermark. Your image never left your machine. Need a single closed path for cutting? Switch the output to Outline mode — it drops fills and color layers and exports one closed polyline.</p>
   </div>
 </section>
 <section class="section--alt" style="padding:40px 0">

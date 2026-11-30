@@ -224,7 +224,7 @@ A_EN_BODY = """
       <li><h3><!-- IMG2DXF_HOW_S2 -->«IMG2DXF_HOW_S2»</h3>""" + SLIDER_NOTE + """</li>
       <!-- IMG2DXF_HOW_S3 --><li><h3>«IMG2DXF_HOW_S3»</h3></li>
     </ol>
-    <!-- IMG2DXF_HOW_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">«IMG2DXF_HOW_AUX»</p>
+    <!-- IMG2DXF_HOW_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">«IMG2DXF_HOW_AUX» Need a single closed path for cutting? Switch the output to Outline mode — it drops fills and color layers and exports one closed polyline.</p>
   </div>
 </section>
 <section class="section--alt" style="padding:40px 0">
@@ -416,7 +416,7 @@ C_BODY = """
     <!-- [PENDING-07-embed] tool-embed placeholder: if 06/07 rule to embed the converter component, mount the dropzone at this card slot and attach §0.2 badges + §0.3 microcopy per 05 v1.13 §E-3. Current ruling = placeholder structure, CTA first. -->
     <div class="card" data-pending="07-embed" style="text-align:center;padding:40px 28px">
       <!-- LASER_CTA_H2 --><h2>«LASER_CTA_H2»</h2>
-      <!-- LASER_CTA_P --><p style="margin:12px auto 20px;max-width:44em;color:var(--ink-2)">«LASER_CTA_P»</p>
+      <!-- LASER_CTA_P --><p style="margin:12px auto 20px;max-width:44em;color:var(--ink-2)">«LASER_CTA_P» Need a single closed path for cutting? Switch the output to Outline mode — it drops fills and color layers and exports one closed polyline.</p>
       <!-- LASER_CTA_BTN --><a class="btn btn--primary btn--lg" href="../png-to-dxf/code.html">«LASER_CTA_BTN»</a>
     </div>
   </div>

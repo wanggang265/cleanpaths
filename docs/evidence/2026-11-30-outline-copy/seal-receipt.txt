@@ -1,0 +1,18 @@
+seal: step 1/4 — drift check vs pre-write snapshot (refuse to seal undeclared drift)
+  AUTHORIZED-DRIFT MISMATCH  build/batch2_build.py  (modified vs pre-write snapshot)
+  AUTHORIZED-DRIFT MISMATCH  build/laser_batch_build.py  (modified vs pre-write snapshot)
+  AUTHORIZED-DRIFT MISMATCH  build/pages_dxf.py  (modified vs pre-write snapshot)
+  AUTHORIZED-DRIFT MISMATCH  pages/image-to-dxf/code.html  (modified vs pre-write snapshot)
+  AUTHORIZED-DRIFT MISMATCH  pages/jpeg-to-dxf/code.html  (modified vs pre-write snapshot)
+  AUTHORIZED-DRIFT MISMATCH  pages/jpg-to-dxf/code.html  (modified vs pre-write snapshot)
+  AUTHORIZED-DRIFT MISMATCH  pages/png-to-dxf-for-laser-cutting/code.html  (modified vs pre-write snapshot)
+  AUTHORIZED-DRIFT MISMATCH  pages/png-to-dxf/code.html  (modified vs pre-write snapshot)
+  snapshot OK (age 11s, authorized drift 8 file(s), undeclared drift 0)
+  WARNING (non-blocking): truth drifted vs repo anchor — reminder: sync build/truth-manifest.sha256.new into the repo with the next design-source sync commit.
+seal: step 2/4 — repack /home/ubuntu/projects/cleanpaths/design-handoff-v1.zip
+  testzip OK
+seal: step 3/4 — emit new manifest draft -> /home/ubuntu/projects/cleanpaths/design-source/build/truth-manifest.sha256.new
+seal: step 4/4 — receipt
+SEALED: changed_files=5 authorized_drift=8 zip_sha256=545e32ac516e7375cf2ec848ddaa4354786c265041aed9bc64b07cfc91e3e969
+  receipt appended: /home/ubuntu/projects/cleanpaths/design-source/build/truth-receipts.log
+  REMINDER: sync /home/ubuntu/projects/cleanpaths/design-source/build/truth-manifest.sha256.new into repo design-source/build/truth-manifest.sha256 (same commit as design-source sync) or the gate goes red — that is a feature, not a bug.

@@ -437,7 +437,7 @@ body = f"""
       <!-- JPEG2DXF_HOW_S2 --><li><h3>{esc(C('JPEG2DXF_HOW_S2'))}</h3></li>
       <!-- JPEG2DXF_HOW_S3 --><li><h3>{esc(C('JPEG2DXF_HOW_S3'))}</h3></li>
     </ol>
-    <!-- JPEG2DXF_HOW_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">{esc(C('JPEG2DXF_HOW_AUX'))}</p>
+    <!-- JPEG2DXF_HOW_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">{esc(C('JPEG2DXF_HOW_AUX'))} Need a single closed path for cutting? Switch the output to Outline mode — it drops fills and color layers and exports one closed polyline.</p>
   </div>
 </section>
 <section class="section--alt" style="padding:40px 0">

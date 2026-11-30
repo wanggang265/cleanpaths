@@ -1,0 +1,26 @@
+=== git diff --stat ===
+ design-source/build/batch2_build.py                        |  2 +-
+ design-source/build/laser_batch_build.py                   |  4 ++--
+ design-source/build/pages_dxf.py                           |  4 ++--
+ design-source/build/truth-manifest.sha256                  | 10 +++++-----
+ design-source/pages/image-to-dxf/code.html                 |  2 +-
+ design-source/pages/jpeg-to-dxf/code.html                  |  2 +-
+ design-source/pages/jpg-to-dxf/code.html                   |  2 +-
+ design-source/pages/png-to-dxf-for-laser-cutting/code.html |  2 +-
+ design-source/pages/png-to-dxf/code.html                   |  2 +-
+ src/content/pages/image-to-dxf.ts                          |  2 +-
+ src/content/pages/jpeg-to-dxf.ts                           |  2 +-
+ src/content/pages/jpg-to-dxf.ts                            |  2 +-
+ src/content/pages/png-to-dxf-for-laser-cutting.ts          |  2 +-
+ src/content/pages/png-to-dxf.ts                            |  2 +-
+ 14 files changed, 20 insertions(+), 20 deletions(-)
+
+=== sentence in 5 .ts ===
+image-to-dxf.ts: 1
+jpeg-to-dxf.ts: 1
+jpg-to-dxf.ts: 1
+png-to-dxf.ts: 1
+png-to-dxf-for-laser-cutting.ts: 1
+
+=== seal receipt tail ===
+2026-11-30T23:19:31+08:00 | actor=hermes-wave2-outline-copy | note=Wave 2: add factual Outline-mode mention to 5 EN DXF pages (image/jpeg/jpg/png/png-to-dxf-for-laser-cutting) — one sentence each, CTA-adjacent paragraph; double-written to pages_dxf/batch2_build/laser_batch_build.py | authorized_drift=8 | changed_files=5 | zip_sha256=545e32ac516e7375cf2ec848ddaa4354786c265041aed9bc64b07cfc91e3e969
