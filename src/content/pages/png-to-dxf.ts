@@ -80,7 +80,7 @@ export const mainHtml = `<section class="hero matgrid">
       <li><h3>Check the layer preview; slide precision if you want a smaller or smoother file.</h3></li>
       <li><h3>Download DXF (R2000 or R12) — done.</h3></li>
     </ol>
-    <p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">No sign-up. No watermark. Your PNG never left your machine.</p>
+    <p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">No sign-up. No watermark. Your PNG never left your machine. Need a single closed path for cutting? Switch the output to Outline mode — it drops fills and color layers and exports one closed polyline.</p>
   </div>
 </section>
 <section class="section">
