@@ -50,7 +50,7 @@ export const mainHtml = `<section class="hero matgrid">
       <!-- PT_PHOTO2DXF_STEPS_S2 --><li><h3>A conversão acontece no seu navegador — na hora.</h3></li>
       <!-- PT_PHOTO2DXF_STEPS_S3 --><li><h3>Baixe o .dxf.</h3></li>
     </ol>
-    <!-- PT_PHOTO2DXF_STEPS_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">Sem upload. Sem cadastro. Sem marca d'água. Grátis, 10 conversões por dia.</p>
+    <!-- PT_PHOTO2DXF_STEPS_AUX --><p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">Sem upload. Sem cadastro. Sem marca d'água. Grátis, 10 conversões por dia. Precisa de um único caminho fechado para corte? Alterne a saída para o modo Contorno — ele remove preenchimentos e camadas de cor e exporta uma polilinha fechada.</p>
   </div>
 </section>
 <section class="section"><div class="wrap" style="max-width:820px"><span class="spec">FAQ</span><div style="margin-top:12px"><div class='faq'>

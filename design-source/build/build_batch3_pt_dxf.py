@@ -166,7 +166,7 @@ def how(page, aux_mono=True):
     if aux_mono:
         extra = (
             f"\n    <!-- PT_HOW_AUX --><p style=\"margin-top:20px;font-family:var(--font-mono);"
-            f"font-size:13px;color:var(--ink-2)\">{esc(C(page, 'PT_HOW_AUX'))}</p>"
+            f"font-size:13px;color:var(--ink-2)\">{esc(C(page, 'PT_HOW_AUX'))} Precisa de um único caminho fechado para corte? Alterne a saída para o modo Contorno — ele remove preenchimentos e camadas de cor e exporta uma polilinha fechada.</p>"
         )
     return (
         '<section class="section section--alt">\n  <div class="wrap">\n'

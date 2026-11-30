@@ -1,0 +1,44 @@
+=== local verification — Wave 3 PT outline-copy (2026-11-30) ===
+
+--- PT .ts sentence counts (expect 1 each) ---
+pt-imagem-para-dxf.ts: modo_Contorno=1 polilinha_fechada=1
+pt-foto-para-dxf.ts: modo_Contorno=1 polilinha_fechada=1
+pt-jpeg-para-dxf.ts: modo_Contorno=1 polilinha_fechada=1
+pt-jpg-para-dxf.ts: modo_Contorno=1 polilinha_fechada=1
+pt-png-para-dxf.ts: modo_Contorno=1 polilinha_fechada=1
+
+--- EN .ts EN-sentence counts (must stay 1 each; no PT sentence leaked) ---
+image-to-dxf.ts: EN=1 PT_sentence=0
+jpeg-to-dxf.ts: EN=1 PT_sentence=0
+jpg-to-dxf.ts: EN=1 PT_sentence=0
+png-to-dxf.ts: EN=1 PT_sentence=0
+png-to-dxf-for-laser-cutting.ts: EN=1 PT_sentence=0
+
+--- leak check: PT sentence outside the 5 target .ts ---
+CLEAN (0 other pages)
+
+--- forbidden zones untouched (expect empty) ---
+0
+
+--- drift surface ---
+ M design-source/build/batch2_build.py
+ M design-source/build/build_batch3_pt_dxf.py
+ M design-source/build/laser_batch_build.py
+ M design-source/pages/pt-foto-para-dxf/code.html
+ M design-source/pages/pt-imagem-para-dxf/code.html
+ M design-source/pages/pt-jpeg-para-dxf/code.html
+ M design-source/pages/pt-jpg-para-dxf/code.html
+ M design-source/pages/pt-png-para-dxf/code.html
+ M src/content/pages/pt-foto-para-dxf.ts
+ M src/content/pages/pt-imagem-para-dxf.ts
+ M src/content/pages/pt-jpeg-para-dxf.ts
+ M src/content/pages/pt-jpg-para-dxf.ts
+ M src/content/pages/pt-png-para-dxf.ts
+?? docs/evidence/2026-11-30-outline-copy-pt/
+
+--- generator mechanism checks ---
+laser: PT_BODY_TMPL STEPS_AUX line carries sentence for PT_IMG2DXF/PT_PHOTO2DXF (simulated {P} substitution) OK
+batch2: outline_note param, passed only at pt-jpeg call site (count=1) OK
+batch3: sentence exactly once in how() aux_mono branch; pt-svg glow path byte-identical OK
+
+--- note: laser_batch_build.py full regen blocked (missing repo-root 05-copy-freeze-v1.13 addendum, lives in demand-signals) and batch2_build.py full regen carries pre-existing footer drift (React SiteFooter supersedes code.html footer) -> pt-imagem/foto/jpeg code.html sentence hand-patched byte-identical to generator paragraph output; batch3 regen outputs kept (pt-jpg/pt-png clean 1-line diffs) ---
