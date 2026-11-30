@@ -92,6 +92,12 @@ export const INLINE_FEEDBACK = {
     en: 'Thanks — this goes straight to the person building CleanPaths.',
     pt: 'Obrigado — vai direto para a pessoa que está construindo o CleanPaths.',
   },
+  // Empty-submit hint for FeedbackInline (same pattern as FB_COPY msg_required,
+  // adapted: emoji rating alone is valid — message empty AND no rating only).
+  msg_required: {
+    en: 'Add a short note or pick a rating first',
+    pt: 'Escreva uma nota rápida ou escolha uma avaliação primeiro',
+  },
 } as const;
 
 /** Daily-cap state — frozen 05 §11.2 (EN paywalled variant / PT neutral variant) */
