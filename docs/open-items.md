@@ -28,6 +28,8 @@
 - boss 可选决策：live 真卡 $1 重试一单（建议 Test Mode OFF 后做，一单同时实证 live 签名密钥全链路；test 店 T6 已闭环，不做不阻塞）
 - push 欠账：main ahead 18（生产 ✅ / 推送 ⏳，direct upload 惯例，push 归督办）
 
+- **SEO 批（2026-12-01，chuangkou，EN hreflang 补全 + 全局 Schema 已落站+线上实证，待核销）**：commit 96e8342（14 files +79/-17：11 个 EN page.tsx metadata + PageShell/ToolPage/schema.ts，可见文案/样式/组件结构零改动）+ wrangler deploy（deploy.sh，token 源=api-token.pages 项目惯例，工单写的 api-token 缺 Pages 权限系已知坑）→ deployment 88b0a4d0。①T1：11 页线上 curl 全过——首页 3 标签（en 自指+pt-BR→/pt/+x-default），其余 10 页 en 自指+x-default（sitemap 17 PT URL 逐一核对，10 页无 PT 对应故不自造 PT URL）；回归 3 完好 EN 工具页 3 标签无损。②T2：全局 Organization/WebSite 经 PageShell SSR 注入全站共享（首页 2 块/内页 3 块并存）；BreadcrumbList（CleanPaths › 当前页，冻结 title 为 name）11 内页线上全过，首页//pt//法律页正确缺席；未按旧审计报告误报执行（JSON-LD SSR 化、PT hreflang 未触碰）。③T3：5 页 FAQ 可见 vs schema 计数+文案逐条一致，零修复。④注：部署后 ~1min 首页裸 URL 曾见旧缓存条目（CF R1 HTML 300s TTL 预期过渡窗），cache-bust+稳定态复测证实新版生效。证据：`docs/evidence/seo-hreflang-schema-2026-12-01/prod-verification.md`。核销权 zhongshu。
+
 （OI-7 之外的 OPEN 项：无——账面其余清零，2026-11-25 起数据观察期并行不冲突。）
 
 ## DONE
