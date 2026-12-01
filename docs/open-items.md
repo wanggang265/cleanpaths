@@ -173,3 +173,9 @@
 - 拒绝项：BFM 数据面权限不补（GraphQL userAgent 维度替代验证法实证可用）；R1 TTL 调整不执行（错靶）
 - 证据：docs/evidence/504-triage-2026-12-01/triage-notes.md；spec：docs/p0-1-504-root-cause-2026-11-24.md §10
 - 后续：12-04 按新口径验收；浏览器 UA 出现非零 504 即升级
+
+### OD-10 追记：404 信号定性（2026-12-01，wangduoyu 实测，零工单）
+- 触发：UA×状态码矩阵见「浏览器 UA 404 ≈6000+/7d」，初判疑似断链（OD-10 附注）
+- 定性（GraphQL 404 路径 TOP25）：**全部为漏洞探测路径**（/.git/config 44、/.env 系列 ~300、/wp-login.php、/.aws/credentials、/_ignition 等），UA 为**伪造 Chrome**——与 504 的 nginx-ssl 同源扫描器生态，换皮马甲；真断链零证据（TOP25 无自有内容 URL）；404 为正确响应，SEO/用户零伤害，**零动作**
+- 顺手捞到真实小尾巴（P2 搭车批，不单开）：/apple-touch-icon.png 与 /site.webmanifest 404（浏览器自动请求的标准资源；favicon.ico/robots.txt/sitemap.xml 均 200 正常）——下次任何需要部署的批次顺带补两文件
+- 教训入档：UA 可伪造，真伪浏览器判定以路径行为为准（打 /.env 的"Chrome"是假的）；未来分诊勿以 UA 字符串单独定性流量来源
