@@ -1,0 +1,17 @@
+postbuild: out/pt/index.html <html lang> → pt-BR
+postbuild: out/pt/jfif-para-jpg/index.html <html lang> → pt-BR
+postbuild: out/pt/jfif-para-png/index.html <html lang> → pt-BR
+postbuild: out/pt/webp-para-svg/index.html <html lang> → pt-BR
+postbuild: out/pt/imagem-para-dxf/index.html <html lang> → pt-BR
+postbuild: out/pt/foto-para-dxf/index.html <html lang> → pt-BR
+postbuild: out/pt/png-para-dxf/index.html <html lang> → pt-BR
+postbuild: out/pt/jpg-para-dxf/index.html <html lang> → pt-BR
+postbuild: out/pt/svg-para-dxf/index.html <html lang> → pt-BR
+postbuild: out/pt/bmp-para-jpg/index.html <html lang> → pt-BR
+postbuild: out/pt/gif-para-jpg/index.html <html lang> → pt-BR
+postbuild: out/pt/jpeg-para-dxf/index.html <html lang> → pt-BR
+postbuild: out/pt/jpeg-para-jpg/index.html <html lang> → pt-BR
+postbuild: out/pt/svg-para-jpg/index.html <html lang> → pt-BR
+postbuild: out/pt/svg-para-png/index.html <html lang> → pt-BR
+postbuild: out/pt/webp-para-jpg/index.html <html lang> → pt-BR
+postbuild: out/pt/webp-para-png/index.html <html lang> → pt-BR

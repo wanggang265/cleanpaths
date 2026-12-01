@@ -29,6 +29,16 @@ const PT_PAGES = [
   'pt/png-para-dxf',
   'pt/jpg-para-dxf',
   'pt/svg-para-dxf',
+  // PT lang fix batch (2026-12-01): 8 legacy PT pages still shipping SSR
+  // <html lang="en"> (internal-link/thin-content recon 2026-12-01).
+  'pt/bmp-para-jpg',
+  'pt/gif-para-jpg',
+  'pt/jpeg-para-dxf',
+  'pt/jpeg-para-jpg',
+  'pt/svg-para-jpg',
+  'pt/svg-para-png',
+  'pt/webp-para-jpg',
+  'pt/webp-para-png',
 ];
 
 for (const route of PT_PAGES) {
