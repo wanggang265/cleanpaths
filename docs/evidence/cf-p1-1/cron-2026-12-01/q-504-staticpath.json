@@ -1,0 +1,21 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time, $pre: string) {\n viewer { zones(filter: {zoneTag: $z}) {\n   g: httpRequestsAdaptiveGroups(limit: 1,\n     filter: {datetime_geq: $from, datetime_leq: $to, edgeResponseStatus: 504, clientRequestPath_like: $pre}) {\n     count }\n } }\n}",
+ "variables": {
+  "from": "2026-11-24T00:00:00Z",
+  "to": "2026-12-01T01:33:29Z",
+  "pre": "/_next/static%"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "g": []
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

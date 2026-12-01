@@ -1,0 +1,414 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   httpRequestsAdaptiveGroups(limit: 10000,\n     filter: {datetime_geq: $from, datetime_leq: $to}) {\n     count\n     dimensions { date cacheStatus }\n   }\n } }\n}",
+ "variables": {
+  "z": "cc6a8a96…",
+  "from": "2026-11-24T00:00:00Z",
+  "to": "2026-12-01T01:33:29Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "httpRequestsAdaptiveGroups": [
+       {
+        "count": 261,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-11-26"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-11-29"
+        }
+       },
+       {
+        "count": 147,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 63,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-11-27"
+        }
+       },
+       {
+        "count": 153,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-11-24"
+        }
+       },
+       {
+        "count": 306,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-11-27"
+        }
+       },
+       {
+        "count": 100,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 34,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 406,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-11-25"
+        }
+       },
+       {
+        "count": 3299,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-11-27"
+        }
+       },
+       {
+        "count": 5,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-11-25"
+        }
+       },
+       {
+        "count": 2360,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-11-30"
+        }
+       },
+       {
+        "count": 426,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-11-27"
+        }
+       },
+       {
+        "count": 459,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-11-30"
+        }
+       },
+       {
+        "count": 117,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-11-26"
+        }
+       },
+       {
+        "count": 112,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-11-30"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-11-26"
+        }
+       },
+       {
+        "count": 176,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-11-29"
+        }
+       },
+       {
+        "count": 4,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-11-28"
+        }
+       },
+       {
+        "count": 422,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-11-27"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-11-27"
+        }
+       },
+       {
+        "count": 367,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 121,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-11-29"
+        }
+       },
+       {
+        "count": 389,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-11-29"
+        }
+       },
+       {
+        "count": 307,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-11-30"
+        }
+       },
+       {
+        "count": 1984,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-11-25"
+        }
+       },
+       {
+        "count": 106,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-11-28"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-11-25"
+        }
+       },
+       {
+        "count": 618,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-11-30"
+        }
+       },
+       {
+        "count": 103,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-11-24"
+        }
+       },
+       {
+        "count": 270,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-11-28"
+        }
+       },
+       {
+        "count": 854,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-11-24"
+        }
+       },
+       {
+        "count": 33,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-11-25"
+        }
+       },
+       {
+        "count": 153,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-11-28"
+        }
+       },
+       {
+        "count": 270,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-11-28"
+        }
+       },
+       {
+        "count": 624,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-11-29"
+        }
+       },
+       {
+        "count": 127,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-11-29"
+        }
+       },
+       {
+        "count": 101,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-11-30"
+        }
+       },
+       {
+        "count": 201,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-11-25"
+        }
+       },
+       {
+        "count": 126,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-11-28"
+        }
+       },
+       {
+        "count": 2277,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-11-26"
+        }
+       },
+       {
+        "count": 31,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-11-26"
+        }
+       },
+       {
+        "count": 396,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-11-25"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-11-24"
+        }
+       },
+       {
+        "count": 2968,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-11-26"
+        }
+       },
+       {
+        "count": 2101,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-11-27"
+        }
+       },
+       {
+        "count": 877,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-11-24"
+        }
+       },
+       {
+        "count": 427,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-11-24"
+        }
+       },
+       {
+        "count": 3828,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-11-24"
+        }
+       },
+       {
+        "count": 358,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-11-29"
+        }
+       },
+       {
+        "count": 15,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 119,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-11-28"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 231,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-11-30"
+        }
+       },
+       {
+        "count": 515,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-11-26"
+        }
+       },
+       {
+        "count": 89,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-12-01"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

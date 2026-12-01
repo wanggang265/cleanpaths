@@ -1,0 +1,40 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   st: httpRequestsAdaptiveGroups(limit: 100,\n     filter: {datetime_geq: $from, datetime_leq: $to, clientRequestPath_like: \"/_next/static%\"}) {\n     count dimensions { cacheStatus } }\n } }\n}",
+ "variables": {
+  "z": "cc6a8a96…",
+  "from": "2026-11-28T00:00:00Z",
+  "to": "2026-12-01T01:33:29Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "st": [
+       {
+        "count": 50,
+        "dimensions": {
+         "cacheStatus": "revalidated"
+        }
+       },
+       {
+        "count": 474,
+        "dimensions": {
+         "cacheStatus": "hit"
+        }
+       },
+       {
+        "count": 196,
+        "dimensions": {
+         "cacheStatus": "miss"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   p: httpRequestsAdaptiveGroups(limit: 10,\n     filter: {datetime_geq: $from, datetime_leq: $to, edgeResponseStatus: 504}) {\n     count\n     dimensions { clientRequestPath }\n   }\n } }\n}",
+ "variables": {
+  "z": "cc6a8a96…",
+  "from": "2026-11-24T00:00:00Z",
+  "to": "2026-12-01T01:33:29Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "p": [
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-svg/"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/pt/jfif-para-png"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/id_rsa"
+        }
+       },
+       {
+        "count": 21,
+        "dimensions": {
+         "clientRequestPath": "/pt/jfif-para-jpg/"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/pt/svg-para-png"
+        }
+       },
+       {
+        "count": 4,
+        "dimensions": {
+         "clientRequestPath": "/info.php"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/.hg/reconx-577fff1fdbce"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/jpg-to-dxf"
+        }
+       },
+       {
+        "count": 4,
+        "dimensions": {
+         "clientRequestPath": "/pt"
+        }
+       },
+       {
+        "count": 4,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-jpg"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}
