@@ -1,0 +1,71 @@
+{
+  "domain": "smallpdf.com",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "items_count": 20,
+  "organic_count": 20,
+  "organic_domains": [
+    "smallpdf.co.uk",
+    "smallpdf.com",
+    "smallpdf.us"
+  ],
+  "self_hits": [
+    {
+      "url": "https://smallpdf.com/",
+      "title": "Smallpdf - A Free Solution to all your PDF Problems"
+    },
+    {
+      "url": "https://smallpdf.com/edit-pdf",
+      "title": "Free PDF Editor: Change & Edit PDF Content Online - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/pdf-converter",
+      "title": "PDF Converter: Create & Convert PDF Files for Free - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/pdf-tools",
+      "title": "All Smallpdf Tools—Convert, Compress, and Edit PDFs Online"
+    },
+    {
+      "url": "https://smallpdf.com/merge-pdf",
+      "title": "Merge PDF: Combine PDF Files with Free PDF Combiner - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/compress-pdf",
+      "title": "Compress PDF: Reduce PDF File Size with Free Compressor - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/cn",
+      "title": "Smallpdf.com – 您所有PDF问题的免费解决方案"
+    },
+    {
+      "url": "https://smallpdf.com/",
+      "title": "Smallpdf - A Free Solution to all your PDF Problems"
+    },
+    {
+      "url": "https://smallpdf.com/edit-pdf",
+      "title": "Free PDF Editor: Change & Edit PDF Content Online - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/pdf-converter",
+      "title": "PDF Converter: Create & Convert PDF Files for Free - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/pdf-tools",
+      "title": "All Smallpdf Tools—Convert, Compress, and Edit PDFs Online"
+    },
+    {
+      "url": "https://smallpdf.com/merge-pdf",
+      "title": "Merge PDF: Combine PDF Files with Free PDF Combiner - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/compress-pdf",
+      "title": "Compress PDF: Reduce PDF File Size with Free Compressor - Smallpdf"
+    },
+    {
+      "url": "https://smallpdf.com/cn",
+      "title": "Smallpdf.com – 您所有PDF问题的免费解决方案"
+    }
+  ],
+  "self_hit": true
+}
