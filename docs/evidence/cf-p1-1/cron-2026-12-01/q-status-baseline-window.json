@@ -1,0 +1,470 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   httpRequestsAdaptiveGroups(limit: 10000,\n     filter: {datetime_geq: $from, datetime_leq: $to}) {\n     count\n     dimensions { date edgeResponseStatus }\n   }\n } }\n}",
+ "variables": {
+  "z": "cc6a8a96…",
+  "from": "2026-11-17T00:00:00Z",
+  "to": "2026-11-24T00:00:00Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "httpRequestsAdaptiveGroups": [
+       {
+        "count": 6,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 204
+        }
+       },
+       {
+        "count": 294,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 404
+        }
+       },
+       {
+        "count": 62,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 301
+        }
+       },
+       {
+        "count": 357,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 404
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 148,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 301
+        }
+       },
+       {
+        "count": 35,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 25,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 204
+        }
+       },
+       {
+        "count": 1588,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 200
+        }
+       },
+       {
+        "count": 389,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 301
+        }
+       },
+       {
+        "count": 92,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 308
+        }
+       },
+       {
+        "count": 14,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 204
+        }
+       },
+       {
+        "count": 932,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 404
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 403
+        }
+       },
+       {
+        "count": 15,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 308
+        }
+       },
+       {
+        "count": 4534,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 200
+        }
+       },
+       {
+        "count": 164,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 308
+        }
+       },
+       {
+        "count": 15,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 499
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 403
+        }
+       },
+       {
+        "count": 750,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 200
+        }
+       },
+       {
+        "count": 73,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 504
+        }
+       },
+       {
+        "count": 44,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 504
+        }
+       },
+       {
+        "count": 775,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 200
+        }
+       },
+       {
+        "count": 92,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 504
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 405
+        }
+       },
+       {
+        "count": 460,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 301
+        }
+       },
+       {
+        "count": 5,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 403
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 206
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 308
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 204
+        }
+       },
+       {
+        "count": 649,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 404
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 403
+        }
+       },
+       {
+        "count": 69,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 301
+        }
+       },
+       {
+        "count": 22,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 499
+        }
+       },
+       {
+        "count": 119,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 204
+        }
+       },
+       {
+        "count": 50,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 130,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 346,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 301
+        }
+       },
+       {
+        "count": 628,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 404
+        }
+       },
+       {
+        "count": 161,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 504
+        }
+       },
+       {
+        "count": 66,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 301
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 204
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 405
+        }
+       },
+       {
+        "count": 804,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 404
+        }
+       },
+       {
+        "count": 5,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 403
+        }
+       },
+       {
+        "count": 109,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 308
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 499
+        }
+       },
+       {
+        "count": 187,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 504
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 405
+        }
+       },
+       {
+        "count": 840,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 404
+        }
+       },
+       {
+        "count": 131,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 504
+        }
+       },
+       {
+        "count": 672,
+        "dimensions": {
+         "date": "2026-11-19",
+         "edgeResponseStatus": 200
+        }
+       },
+       {
+        "count": 432,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 200
+        }
+       },
+       {
+        "count": 37,
+        "dimensions": {
+         "date": "2026-11-20",
+         "edgeResponseStatus": 504
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 499
+        }
+       },
+       {
+        "count": 45,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 308
+        }
+       },
+       {
+        "count": 33,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "date": "2026-11-17",
+         "edgeResponseStatus": 403
+        }
+       },
+       {
+        "count": 1544,
+        "dimensions": {
+         "date": "2026-11-18",
+         "edgeResponseStatus": 200
+        }
+       },
+       {
+        "count": 25,
+        "dimensions": {
+         "date": "2026-11-23",
+         "edgeResponseStatus": 204
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "date": "2026-11-21",
+         "edgeResponseStatus": 403
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "date": "2026-11-22",
+         "edgeResponseStatus": 308
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

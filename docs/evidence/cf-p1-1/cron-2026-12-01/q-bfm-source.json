@@ -1,0 +1,28 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   firewallEventsAdaptiveGroups(limit: 100,\n     filter: {datetime_geq: $from, datetime_leq: $to, action: \"block\"}) {\n     count\n     dimensions { source }\n   }\n } }\n}",
+ "variables": {
+  "z": "cc6a8a96…",
+  "from": "2026-11-27T00:00:00Z",
+  "to": "2026-12-01T01:33:29Z"
+ },
+ "response": {
+  "data": null,
+  "errors": [
+   {
+    "message": "zone 'cc6a8a96…' does not have access to the path. Refer to this page for more details about access controls: https://developers.cloudflare.com/analytics/graphql-api/errors/",
+    "path": [
+     "viewer",
+     "zones",
+     "0",
+     "firewallEventsAdaptiveGroups"
+    ],
+    "extensions": {
+     "code": "authz",
+     "timestamp": "2026-12-01T01:33:32.728030918Z",
+     "ray_id": "a62e58273d019453-SJC"
+    }
+   }
+  ]
+ }
+}

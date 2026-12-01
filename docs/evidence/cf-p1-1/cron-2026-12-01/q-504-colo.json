@@ -1,0 +1,112 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   co: httpRequestsAdaptiveGroups(limit: 15,\n     filter: {datetime_geq: $from, datetime_leq: $to, edgeResponseStatus: 504}) {\n     count dimensions { coloCode } }\n } }\n}",
+ "variables": {
+  "z": "cc6a8a96…",
+  "from": "2026-11-24T00:00:00Z",
+  "to": "2026-12-01T01:33:29Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "co": [
+       {
+        "count": 4,
+        "dimensions": {
+         "coloCode": "ATL"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "coloCode": "DUR"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "coloCode": "BOS"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "coloCode": "BAH"
+        }
+       },
+       {
+        "count": 54,
+        "dimensions": {
+         "coloCode": "HEL"
+        }
+       },
+       {
+        "count": 15,
+        "dimensions": {
+         "coloCode": "LAX"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "coloCode": "SYD"
+        }
+       },
+       {
+        "count": 18,
+        "dimensions": {
+         "coloCode": "FRA"
+        }
+       },
+       {
+        "count": 198,
+        "dimensions": {
+         "coloCode": "YYZ"
+        }
+       },
+       {
+        "count": 226,
+        "dimensions": {
+         "coloCode": "SJC"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "coloCode": "MCT"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "coloCode": "ORD"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "coloCode": "DAC"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "coloCode": "HKG"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "coloCode": "BOG"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}
