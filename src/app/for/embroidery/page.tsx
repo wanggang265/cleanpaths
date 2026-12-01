@@ -6,7 +6,7 @@ import { faqPageFromHtml, jsonLd, SITE_URL, webPage, openGraphFor } from '@/lib/
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: '/for/embroidery/' },
+  alternates: { canonical: '/for/embroidery/', languages: { en: '/for/embroidery/', 'x-default': '/for/embroidery/' } },
   openGraph: openGraphFor({ title, description, url: '/for/embroidery/' }),
 };
 
@@ -15,5 +15,5 @@ export default function ForEmbroideryPage() {
     webPage({ name: 'From Image to Embroidery: Honest Prep, Human Digitizers', url: `${SITE_URL}/for/embroidery/`, description }),
     faqPageFromHtml(mainHtml),
   );
-  return <PageShell route="/for/embroidery/" mainHtml={mainHtml} schemaJson={schema} />;
+  return <PageShell route="/for/embroidery/" mainHtml={mainHtml} schemaJson={schema} breadcrumbName={title} />;
 }

@@ -6,7 +6,7 @@ import { openGraphFor } from '@/lib/schema';
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: '/vectorizer-ai-alternative/' },
+  alternates: { canonical: '/vectorizer-ai-alternative/', languages: { en: '/vectorizer-ai-alternative/', 'x-default': '/vectorizer-ai-alternative/' } },
   openGraph: openGraphFor({ title, description, url: '/vectorizer-ai-alternative/' }),
 };
 

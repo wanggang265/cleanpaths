@@ -7,6 +7,10 @@ import PageShell from './PageShell';
 import ToolController, { type ToolKind } from './tool/ToolController';
 import { faqPageFromHtml, jsonLd, SITE_URL, softwareApplication } from '@/lib/schema';
 
+// Flat breadcrumb (Home › current page) for inner pages only — the EN home
+// (/) and the PT hub (/pt/) are site roots and carry no breadcrumb.
+const isSiteRoot = (route: string) => route === '/' || route === '/pt/';
+
 export default function ToolPage({
   route,
   lang = 'en',
@@ -34,7 +38,13 @@ export default function ToolPage({
   );
   return (
     <>
-      <PageShell route={route} lang={lang} mainHtml={mainHtml} schemaJson={schema} />
+      <PageShell
+        route={route}
+        lang={lang}
+        mainHtml={mainHtml}
+        schemaJson={schema}
+        breadcrumbName={isSiteRoot(route) ? undefined : name}
+      />
       <ToolController kind={kind} lang={lang} accept={accept} errorMessage={errorMessage} paramPanel={paramPanel} />
     </>
   );

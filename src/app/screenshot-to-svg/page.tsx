@@ -6,7 +6,7 @@ import { openGraphFor } from '@/lib/schema';
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: '/screenshot-to-svg/' },
+  alternates: { canonical: '/screenshot-to-svg/', languages: { en: '/screenshot-to-svg/', 'x-default': '/screenshot-to-svg/' } },
   openGraph: openGraphFor({ title, description, url: '/screenshot-to-svg/' }),
 };
 
