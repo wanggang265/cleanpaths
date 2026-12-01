@@ -150,3 +150,17 @@
 - 督办核销：执行方 T1 结论（1/48 收录）**不采信**——goto 壳 url 字段匹配、未按 breadcrumb 口径，系统性假阴性；独立复测终判：Google 收录 33/48、疑似未收录 14（全为 jpg↔png shuffle 家族 EN5+PT9）、/pt/ hub 存疑；Bing 自查 0 自命中（疑似未收录）；技术面排除（robots 放行/无 noindex/全 200）。证据：docs/evidence/indexing-recon-2026-12-01/supervisor_arbitration/（含 final_classification.json）
 - 执行方回流：DFS google organic live advanced 必带 language_code（40501 坑）已 patch 进 wangduoyu profile skill 并验证
 - 挂账：12-02 GSC Pages 报告对账（JFIF 复盘承接，L2 官方口径）；12-15 Bing T+14 复测（IndexNow 起算）；14 条是否人工请求收录待 GSC 未收录原因分类后裁决
+
+### OD-8 内链与薄内容诊断批（2026-12-01，闭环）
+- 背景：OD-7 仲裁出 14 条疑似未收录（5 EN + 9 PT），本批做根因画像（只读侦察，零代码）
+- 交付：48×48 内链矩阵 CSV + 14 条入链画像 + 3 对薄内容对照（docs/internal-link-thin-audit-2026-12-01.md；commit 35398a6）
+- 结论一：薄内容/orphan 假设排除——词数与对照组差 <7%，title/H1 全站零重复，14 条全部有内容区入链（EN 页 31 入链但 30 条为模板链接、内容区仅 1-2 条；PT 页不共享 EN 模板、入链 2-3 条）
+- 结论二（本批最大发现，督办独立复测确认 15/16）：**8 条 PT 页 <html lang="en"> 标错与未收录完美相关**（8/8 lang 错=未收录；lang 对的 8 条中 7 条已收录，png-para-dxf 为例外）；hreflang 三向全对，Google 官方口径 html lang 权重低——因果性待 12-02 GSC 原因分类仲裁
+- 结论三：EN 5 条 + png-para-dxf 的未收录主因=内容区弱内链（1-2 条）叠加低权重/索引时滞，处置等 GSC 数据（report §5.2 已备注链注入位清单）
+- 核销（督办）：报告+证据落盘完整、commit 仅 docs、结论数字抽查一致
+
+### OD-9 PT lang 修复批（2026-12-01，闭环）
+- 通道：纯修复单（metadata-only，免设计闸）；根因=scripts/postbuild.mjs PT_PAGES 硬编码名单漏 8 条 shuffle 家族 PT 路由（构建后处理只重写名单内路由的 lang）
+- 修复：PT_PAGES 数组 +8 路由（commit 2e3d1c0，diff 仅 10 行+证据）；deploy 342d23cf，gate 全绿无绕闸
+- 核销（督办独立复测）：线上 5 条抽检 pt-BR×4 + EN 首页 en×1 全对；执行方 16/16 全量验证 + EN 3 页不受扰 + hreflang 抽检 2 页三向仍在；构建日志 8 条重写输出齐
+- 遗留：lang 修复→收录回转的实证需等 12-02 GSC（OD-10 对账）；因果性若不成立，本修复仍为合规卫生修（lang/hreflang 一致性）
