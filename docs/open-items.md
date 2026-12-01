@@ -143,3 +143,9 @@
 - cleanpaths.io 督办/总控（派单/阶段闸门/核销终审/push 收口）由 zhongshu 移交 wangduoyu；交接文档 PROMPT_handover_from_zhongshu_2026-12-01.md（wangduoyu profile 目录）
 - 接管时账面：SEO 批（EN hreflang+全局 Schema）zhongshu 核销 PASS（f95a92b）；OI-7 P1 工程面全闭；在途=12-04 静态缓存 hit>80% T+7 验收（spec docs/cache-rules-spec.md §6）、12-02 09:00 JFIF GSC 首轮复盘提醒承接、$1 live 真单（boss 可选）
 - 本 commit 随 f95a92b 一并由新督办 push 收口
+
+### OD-7 收录核查批（2026-12-01，闭环 + 执行方结论纠偏）
+- 派工：收录核查批（必引 index-status-recon-dataforseo），执行方 commit 2cf5f06：48×DFS 逐查 + IndexNow 双端点 200/200（全量 48 URL）+ Bing 裸域名方法验证（convertio/smallpdf 自命中通过）
+- 督办核销：执行方 T1 结论（1/48 收录）**不采信**——goto 壳 url 字段匹配、未按 breadcrumb 口径，系统性假阴性；独立复测终判：Google 收录 33/48、疑似未收录 14（全为 jpg↔png shuffle 家族 EN5+PT9）、/pt/ hub 存疑；Bing 自查 0 自命中（疑似未收录）；技术面排除（robots 放行/无 noindex/全 200）。证据：docs/evidence/indexing-recon-2026-12-01/supervisor_arbitration/（含 final_classification.json）
+- 执行方回流：DFS google organic live advanced 必带 language_code（40501 坑）已 patch 进 wangduoyu profile skill 并验证
+- 挂账：12-02 GSC Pages 报告对账（JFIF 复盘承接，L2 官方口径）；12-15 Bing T+14 复测（IndexNow 起算）；14 条是否人工请求收录待 GSC 未收录原因分类后裁决
