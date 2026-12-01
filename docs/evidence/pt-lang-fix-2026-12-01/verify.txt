@@ -1,0 +1,46 @@
+# PT lang fix verification — 2026-12-01
+# deploy: https://342d23cf.cleanpaths.pages.dev
+
+## a. 16 PT content pages lang + http
+/pt/bmp-para-jpg/ | <html lang="pt-BR" | http 200
+/pt/foto-para-dxf/ | <html lang="pt-BR" | http 200
+/pt/gif-para-jpg/ | <html lang="pt-BR" | http 200
+/pt/imagem-para-dxf/ | <html lang="pt-BR" | http 200
+/pt/jfif-para-jpg/ | <html lang="pt-BR" | http 200
+/pt/jfif-para-png/ | <html lang="pt-BR" | http 200
+/pt/jpeg-para-dxf/ | <html lang="pt-BR" | http 200
+/pt/jpeg-para-jpg/ | <html lang="pt-BR" | http 200
+/pt/jpg-para-dxf/ | <html lang="pt-BR" | http 200
+/pt/png-para-dxf/ | <html lang="pt-BR" | http 200
+/pt/svg-para-dxf/ | <html lang="pt-BR" | http 200
+/pt/svg-para-jpg/ | <html lang="pt-BR" | http 200
+/pt/svg-para-png/ | <html lang="pt-BR" | http 200
+/pt/webp-para-jpg/ | <html lang="pt-BR" | http 200
+/pt/webp-para-png/ | <html lang="pt-BR" | http 200
+/pt/webp-para-svg/ | <html lang="pt-BR" | http 200
+
+## b. EN pages lang unchanged
+/ | <html lang="en" | http 200
+/png-to-dxf/ | <html lang="en" | http 200
+/pricing/ | <html lang="en" | http 200
+
+## c. hreflang triple (en / pt-BR / x-default)
+-- /pt/bmp-para-jpg/
+-- /pt/webp-para-png/
+
+## d. fixed-page spot check: /pt/bmp-para-jpg/ body string
+/pt/bmp-para-jpg/ | http 200 | Conversor de BMP — PRESENT
+
+## c. hreflang triple (retry, attr-order agnostic)
+-- /pt/bmp-para-jpg/
+<link rel="alternate" hrefLang="en" href="https://cleanpaths.io/bmp-to-jpg/"/>
+<link rel="alternate" hrefLang="pt-BR" href="https://cleanpaths.io/pt/bmp-para-jpg/"/>
+<link rel="alternate" hrefLang="x-default" href="https://cleanpaths.io/bmp-to-jpg/"/>
+-- /pt/webp-para-png/
+<link rel="alternate" hrefLang="en" href="https://cleanpaths.io/webp-to-png/"/>
+<link rel="alternate" hrefLang="pt-BR" href="https://cleanpaths.io/pt/webp-para-png/"/>
+<link rel="alternate" hrefLang="x-default" href="https://cleanpaths.io/webp-to-png/"/>
+
+## e. deploy
+deploy ID: 342d23cf (https://342d23cf.cleanpaths.pages.dev)
+deploy log: /tmp/pt-lang-deploy-2026-12-01.log (wrangler pages deploy out --project-name=cleanpaths --branch=main)
