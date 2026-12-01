@@ -138,3 +138,8 @@
 - 核销（zhongshu 独立实证）：PT 5/5 HTTP200+句子出现次数=2/页（SSR+RSC 口径，jpeg 行数假象已仲裁）；EN 5 页 EN句=2/PT句=0 防重复注入；sitemap 48 不变；工作树干净
 - 执行备注：glm 管线顶格 50 迭代完成（Kimi 配额 429 中途死一次、换 provider 重派）；两次生成器整跑受阻均按协议手工 patch+回滚处置（段落字节=模板输出模拟验证）
 - **新登记既有债（非本批引入）**：batch2_build 全跑暴露 ~17 页 code.html footer 与 React SiteFooter 脱节（前批遗留）；当前以 checkout 回滚保持现状，生成器-静态页 reconciliation 归后续卫生批裁决
+
+### OD-6 督办交接登记（2026-12-01，boss 拍板）
+- cleanpaths.io 督办/总控（派单/阶段闸门/核销终审/push 收口）由 zhongshu 移交 wangduoyu；交接文档 PROMPT_handover_from_zhongshu_2026-12-01.md（wangduoyu profile 目录）
+- 接管时账面：SEO 批（EN hreflang+全局 Schema）zhongshu 核销 PASS（f95a92b）；OI-7 P1 工程面全闭；在途=12-04 静态缓存 hit>80% T+7 验收（spec docs/cache-rules-spec.md §6）、12-02 09:00 JFIF GSC 首轮复盘提醒承接、$1 live 真单（boss 可选）
+- 本 commit 随 f95a92b 一并由新督办 push 收口
