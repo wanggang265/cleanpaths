@@ -1,0 +1,971 @@
+[
+ {
+  "url": "https://cleanpaths.io/",
+  "indexed": true,
+  "se_results_count": 46,
+  "n_items": 11,
+  "hits": [
+   "https://cleanpaths.io"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io"
+   },
+   {
+    "type": "organic",
+    "rank": 3,
+    "breadcrumb": "https://cleanpaths.io › terms"
+   },
+   {
+    "type": "organic",
+    "rank": 4,
+    "breadcrumb": "https://cleanpaths.io › cookies"
+   },
+   {
+    "type": "organic",
+    "rank": 5,
+    "breadcrumb": "https://cleanpaths.io › privacy"
+   },
+   {
+    "type": "organic",
+    "rank": 6,
+    "breadcrumb": "https://cleanpaths.io › samples"
+   },
+   {
+    "type": "organic",
+    "rank": 7,
+    "breadcrumb": "https://cleanpaths.io › pricing"
+   },
+   {
+    "type": "organic",
+    "rank": 8,
+    "breadcrumb": "https://cleanpaths.io › refund"
+   },
+   {
+    "type": "organic",
+    "rank": 9,
+    "breadcrumb": "https://cleanpaths.io › convertio-alternative"
+   },
+   {
+    "type": "organic",
+    "rank": 10,
+    "breadcrumb": "https://cleanpaths.io › cloudconvert-alternative"
+   },
+   {
+    "type": "organic",
+    "rank": 11,
+    "breadcrumb": "https://cleanpaths.io › for › embroidery"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/bmp-to-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/cloudconvert-alternative/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › cloudconvert-alternative"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › cloudconvert-alternative"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/convertio-alternative/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › convertio-alternative"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › convertio-alternative"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/cookies/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 1,
+  "hits": [
+   "https://cleanpaths.io › cookies"
+  ],
+  "raw": [
+   {
+    "type": "organic",
+    "rank": 1,
+    "breadcrumb": "https://cleanpaths.io › cookies"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/for/cricut-sellers/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › for › cricut-sellers"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › for › cricut-sellers"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/for/embroidery/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › for › embroidery"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › for › embroidery"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/gif-to-jpg/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › gif-to-jpg"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › gif-to-jpg"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/image-to-dxf/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › image-to-dxf"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › image-to-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/jfif-to-jpg/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › jfif-to-jpg"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › jfif-to-jpg"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/jfif-to-png/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 1,
+  "hits": [
+   "https://cleanpaths.io › jfif-to-png"
+  ],
+  "raw": [
+   {
+    "type": "organic",
+    "rank": 1,
+    "breadcrumb": "https://cleanpaths.io › jfif-to-png"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/jpeg-to-dxf/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › jpeg-to-dxf"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › jpeg-to-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/jpeg-to-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/jpg-to-dxf/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › jpg-to-dxf"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › jpg-to-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/photo-to-dxf/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › photo-to-dxf"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › photo-to-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/png-to-dxf-for-laser-cutting/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › png-to-dxf-for-laser-cutting"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › png-to-dxf-for-laser-cutting"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/png-to-dxf/",
+  "indexed": true,
+  "se_results_count": 2,
+  "n_items": 3,
+  "hits": [
+   "https://cleanpaths.io › png-to-dxf"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › png-to-dxf"
+   },
+   {
+    "type": "organic",
+    "rank": 3,
+    "breadcrumb": "https://cleanpaths.io › png-to-dxf-for-laser-cutting"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pricing/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › pricing"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › pricing"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/privacy/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › privacy"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › privacy"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/",
+  "indexed": false,
+  "se_results_count": 9,
+  "n_items": 10,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › ..."
+   },
+   {
+    "type": "organic",
+    "rank": 3,
+    "breadcrumb": "https://cleanpaths.io › svg-para-dxf"
+   },
+   {
+    "type": "organic",
+    "rank": 4,
+    "breadcrumb": "https://cleanpaths.io › webp-para-svg"
+   },
+   {
+    "type": "organic",
+    "rank": 5,
+    "breadcrumb": "https://cleanpaths.io › foto-para-dxf"
+   },
+   {
+    "type": "organic",
+    "rank": 6,
+    "breadcrumb": "https://cleanpaths.io › jpg-para-dxf"
+   },
+   {
+    "type": "organic",
+    "rank": 7,
+    "breadcrumb": "https://cleanpaths.io › jfif-para-png"
+   },
+   {
+    "type": "organic",
+    "rank": 8,
+    "breadcrumb": "https://cleanpaths.io › imagem-para..."
+   },
+   {
+    "type": "organic",
+    "rank": 9,
+    "breadcrumb": "https://cleanpaths.io › jfif-para-jpg"
+   },
+   {
+    "type": "organic",
+    "rank": 10,
+    "breadcrumb": "https://cleanpaths.io › jpeg-para-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/bmp-para-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/foto-para-dxf/",
+  "indexed": false,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › foto-para-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/gif-para-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/imagem-para-dxf/",
+  "indexed": false,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › imagem-para..."
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/jfif-para-jpg/",
+  "indexed": false,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › jfif-para-jpg"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/jfif-para-png/",
+  "indexed": false,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › jfif-para-png"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/jpeg-para-dxf/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/jpeg-para-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/jpg-para-dxf/",
+  "indexed": false,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › jpg-para-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/png-para-dxf/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/svg-para-dxf/",
+  "indexed": false,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › svg-para-dxf"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/svg-para-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/svg-para-png/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/webp-para-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/webp-para-png/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/pt/webp-para-svg/",
+  "indexed": false,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › webp-para-svg"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/refund/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › refund"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › refund"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/samples/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › samples"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › samples"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/screenshot-to-svg/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › screenshot-to-svg"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › screenshot-to-svg"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/svg-to-dxf-converter/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › svg-to-dxf-converter"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › svg-to-dxf-converter"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/svg-to-jpg/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › svg-to-jpg"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › svg-to-jpg"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/svg-to-png/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/terms/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 1,
+  "hits": [
+   "https://cleanpaths.io › terms"
+  ],
+  "raw": [
+   {
+    "type": "organic",
+    "rank": 1,
+    "breadcrumb": "https://cleanpaths.io › terms"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/vector-magic-alternative/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › vector-magic-alternative"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › vector-magic-alternative"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/vectorizer-ai-alternative/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › vectorizer-ai-alternative"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › vectorizer-ai-alternative"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/webp-to-jpg/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/webp-to-png/",
+  "indexed": false,
+  "se_results_count": 0,
+  "n_items": 1,
+  "hits": [],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   }
+  ]
+ },
+ {
+  "url": "https://cleanpaths.io/webp-to-svg/",
+  "indexed": true,
+  "se_results_count": 1,
+  "n_items": 2,
+  "hits": [
+   "https://cleanpaths.io › webp-to-svg"
+  ],
+  "raw": [
+   {
+    "type": "paid",
+    "rank": 1,
+    "breadcrumb": "www.google.com/webmasters/"
+   },
+   {
+    "type": "organic",
+    "rank": 2,
+    "breadcrumb": "https://cleanpaths.io › webp-to-svg"
+   }
+  ]
+ }
+]

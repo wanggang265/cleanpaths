@@ -97,3 +97,19 @@
 1. 抽 3-5 条「疑似未收录」URL 用 GSC URL Inspection 终裁，校准 DFS 方法误报率。
 2. IndexNow 已全量推送，观察 Bing 侧 1-2 周内收录变化。
 3. 建议建立每周收录基线，下次核查可对比增量。
+
+---
+
+## 督办仲裁（2026-12-01，wangduoyu 独立复测）
+
+执行方 T1 结论（1/48 收录、47 疑似未收录）**不采信**：匹配只比对 goto 重定向壳的 url 字段，未按工单口径以 breadcrumb 为准 → 系统性假阴性（11-05 同型先例复现）。执行方其余工作（Bing 方法验证、IndexNow 推送、证据归档）核销通过。
+
+独立复测（同端点 + language_code=en，10 并发，空响应重试，证据见 supervisor_arbitration/）：
+
+- 域级 site:cleanpaths.io：se_results_count=46，depth=100 面上 10 条全部为本站（legal/samples/pricing/alternatives/for/embroidery）
+- 逐 URL 终判：**收录 33 / 疑似未收录 14 / 存疑 1（/pt/ hub，前缀查询污染不可判）**
+- 疑似未收录 14 = jpg/png shuffle 家族（EN：bmp-to-jpg、jpeg-to-jpg、svg-to-png、webp-to-jpg、webp-to-png；PT 镜像 9 条：bmp/gif/jpeg/png/svg/webp-para-jpg、jpeg-para-dxf、svg-para-png、webp-para-png），判据=site:精确URL 返回 se_results_count=0 且 organic 仅 paid 垃圾（3 次重试稳定）
+- 结构信号：Google 收了 DXF 全家 + JFIF 全家 + alternatives + 法务 + samples + screenshot-to-svg，跳过同格式互转 thin 页——与薄内容筛选一致，非技术故障（robots 全放行、抽查页无 noindex、全 200）
+- DFS breadcrumb 两坑（仲裁脚本已容错）：PT 页 breadcrumb 掉 pt 段；长 slug 截断为 xxx...
+- Bing 裸域名复测：organic=20 自命中 0（与执行方一致）→ 疑似未收录（L3 侦察级）；IndexNow 双端点 200 已推全量 48 URL
+- 权威终裁=GSC（L1/L2）：12-02 JFIF GSC 复盘先对 Pages 报告的未收录原因分类（Discovered vs Crawled vs 其他），再裁决是否对 14 条人工请求收录
