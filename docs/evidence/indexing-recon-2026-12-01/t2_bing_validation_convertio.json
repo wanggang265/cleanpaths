@@ -1,0 +1,51 @@
+{
+  "domain": "convertio.co",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "items_count": 20,
+  "organic_count": 20,
+  "organic_domains": [
+    "convert.io",
+    "converti.io",
+    "convertio.co",
+    "convertio.in",
+    "convertio.info",
+    "convertio.pro",
+    "support.convertio.co"
+  ],
+  "self_hits": [
+    {
+      "url": "https://convertio.co/",
+      "title": "Convertio — File Converter"
+    },
+    {
+      "url": "https://convertio.co/pdf-converter/",
+      "title": "PDF Converter — Convert Documents Online — Convertio"
+    },
+    {
+      "url": "https://convertio.co/image-converter/",
+      "title": "Image Converter — Convertio"
+    },
+    {
+      "url": "https://convertio.co/document-converter/",
+      "title": "Document Converter — Convertio"
+    },
+    {
+      "url": "https://convertio.co/",
+      "title": "Convertio — File Converter"
+    },
+    {
+      "url": "https://convertio.co/pdf-converter/",
+      "title": "PDF Converter — Convert Documents Online — Convertio"
+    },
+    {
+      "url": "https://convertio.co/image-converter/",
+      "title": "Image Converter — Convertio"
+    },
+    {
+      "url": "https://convertio.co/document-converter/",
+      "title": "Document Converter — Convertio"
+    }
+  ],
+  "self_hit": true
+}

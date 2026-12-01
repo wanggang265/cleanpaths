@@ -1,0 +1,13 @@
+{
+  "body_sent_urls": 48,
+  "endpoints": {
+    "https://api.indexnow.org/indexnow": {
+      "status_code": 200,
+      "response_text": ""
+    },
+    "https://www.bing.com/indexnow": {
+      "status_code": 200,
+      "response_text": ""
+    }
+  }
+}

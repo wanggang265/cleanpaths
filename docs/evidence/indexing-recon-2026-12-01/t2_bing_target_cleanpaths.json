@@ -1,0 +1,18 @@
+{
+  "domain": "cleanpaths.io",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "items_count": 20,
+  "organic_count": 20,
+  "organic_domains": [
+    "buy.generationtux.com",
+    "davidsbridal.com",
+    "delta.com",
+    "en.wikipedia.org",
+    "generationtux.com",
+    "pro.delta.com",
+    "reddit.com"
+  ],
+  "self_hits": [],
+  "self_hit": false
+}

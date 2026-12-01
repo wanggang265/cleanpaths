@@ -1,0 +1,14 @@
+{
+  "target": "https://cleanpaths.io/",
+  "indexed": true,
+  "status_code": 20000,
+  "items_count": 11,
+  "organic_count": 10,
+  "matched": [
+    {
+      "url": "https://google.com/goto?url=CAESUgHEIkXXcNPOqLUpv9dx9t1i4ha9Sn_hrt_bJgb52E-N-LtwS-Q4QaAE_Zo8U2Y9BwHYXbKKnwJhxy_MfllrjRUD1xsymA0lYVFuaEZY9UoEI9U&gsessionid=-TwoKxeAC8rGRePs1poG4ycLUt2sjTyqdltLapDoZ2e66W4pi8IF-A",
+      "breadcrumb": "https://cleanpaths.io",
+      "title": "CleanPaths: Cut-Ready DXF & SVG from Any Image — Free"
+    }
+  ]
+}
