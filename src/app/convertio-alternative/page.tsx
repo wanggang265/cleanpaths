@@ -6,7 +6,7 @@ import { openGraphFor } from '@/lib/schema';
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: '/convertio-alternative/' },
+  alternates: { canonical: '/convertio-alternative/', languages: { en: '/convertio-alternative/', 'x-default': '/convertio-alternative/' } },
   openGraph: openGraphFor({ title, description, url: '/convertio-alternative/' }),
 };
 

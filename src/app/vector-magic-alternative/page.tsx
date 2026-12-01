@@ -6,7 +6,7 @@ import { openGraphFor } from '@/lib/schema';
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: '/vector-magic-alternative/' },
+  alternates: { canonical: '/vector-magic-alternative/', languages: { en: '/vector-magic-alternative/', 'x-default': '/vector-magic-alternative/' } },
   openGraph: openGraphFor({ title, description, url: '/vector-magic-alternative/' }),
 };
 

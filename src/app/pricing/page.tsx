@@ -7,7 +7,7 @@ import { faqPageFromHtml, jsonLd, pricingProduct, openGraphFor } from '@/lib/sch
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: '/pricing/' },
+  alternates: { canonical: '/pricing/', languages: { en: '/pricing/', 'x-default': '/pricing/' } },
   openGraph: openGraphFor({ title, description, url: '/pricing/' }),
 };
 
@@ -20,7 +20,7 @@ export default function PricingPage() {
   // interceptor to fire — wrap PageShell, don't sibling it.
   return (
     <CheckoutLinks>
-      <PageShell route="/pricing/" mainHtml={html} schemaJson={schema} />
+      <PageShell route="/pricing/" mainHtml={html} schemaJson={schema} breadcrumbName={title} />
     </CheckoutLinks>
   );
 }

@@ -35,6 +35,45 @@ export function openGraphFor(opts: { title: string; description: string; url: st
   };
 }
 
+/* ---------------- Global site schema (SEO batch 2026-12-01) ---------------- */
+
+/**
+ * Organization + WebSite — shared by every page (EN + PT), SSR-injected once
+ * in PageShell so each raw HTML carries them without client JS.
+ */
+export function globalSiteSchema(): Array<Record<string, unknown>> {
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: `${SITE_URL}/assets/logo.svg`,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+  ];
+}
+
+/**
+ * BreadcrumbList for inner pages: Home › Current page (flat, no deeper levels).
+ * Home node uses the language-neutral site name (SITE_NAME) — no new copy.
+ */
+export function breadcrumbList(opts: { route: string; name: string }): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE_NAME, item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: opts.name, item: `${SITE_URL}${opts.route}` },
+    ],
+  };
+}
+
 /* ---------------- SoftwareApplication (tool pages) ---------------- */
 
 export function softwareApplication(opts: {

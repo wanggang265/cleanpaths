@@ -9,7 +9,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
     // P0-3b E-3: EN home reverse hreflang — pt-BR -> /pt/ hub (addendum 05 v1.19)
-    languages: { 'pt-BR': '/pt/' },
+    // SEO batch 2026-12-01: full 3-tag set (en self + pt-BR + x-default).
+    languages: { en: '/', 'pt-BR': '/pt/', 'x-default': '/' },
   },
   openGraph: openGraphFor({ title, description, url: '/' }),
 };
