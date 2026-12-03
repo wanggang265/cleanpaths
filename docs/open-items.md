@@ -37,6 +37,7 @@
 - boss 裁 A（2026-12-03 聊天原句「A」）：暂停建页，5 问链 Q1 现证据不过，不建独立工具页
 - **复活条件**：DFS 账户修复补齐 volume 后复裁——volume <100 毙（Q1 硬闸门）；≥500 且 allintitle 比例过关 → 降级为**切片页**提案（复用母页引擎，同 /for/cricut-sellers 模式）再走派工
 - 连带：DFS 失效卡所有关键词侦察（不止本项）；logo 语境现状维持母页卡2 + OD-12 FAQ13 不变
+- 📌 GEO 观察项（12-03 boss 转 DFS 产品更新公告时登记，低优先级）：DFS 有 Google AI Mode 独立端点（AI Mode 回答引用池监控）。权限修复后第一轮 SERP 复核顺带跑 AI Mode baseline：核心词 3-5 个（png/jpg/svg to dxf 系），看 AI Mode 引用构成有无 cleanpaths vs 竞品份额；JSON 流的 ai_overview.references 即全量来源，expand_citations（HTML 展开）参数对我们零增量不启用。不单开批次，成本美分级
 
 （OI-7/OI-8 之外的 OPEN 项：无——账面其余清零，2026-11-25 起数据观察期并行不冲突。）
 
