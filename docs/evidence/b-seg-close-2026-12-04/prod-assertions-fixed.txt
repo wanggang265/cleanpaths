@@ -1,0 +1,9 @@
+FAIL A.desc meta intact
+FAIL A.desc verbatim (gen-unchanged)  ['Screenshot to editable SVG in seconds — color-separated layers you can recolor, resize and cut. Runs in your browser: free, no upload, no account.']
+PASS PT.pt-jpeg raw==art (untouched serve)  [50301/50301]
+PASS PT.pt-foto raw==art (untouched serve)  [49999/49999]
+PASS sitemap zero old title
+PASS sitemap route count unchanged
+PASS PT git zero-diff
+
+RESULT: 2 FAIL: ['A.desc meta intact', 'A.desc verbatim (gen-unchanged)']
