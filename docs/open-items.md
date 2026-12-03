@@ -42,6 +42,15 @@
 
 （OI-7/OI-8 之外的 OPEN 项：无——账面其余清零，2026-11-25 起数据观察期并行不冲突。）
 
+### OI-9 P0 内容批（png→dxf 簇优化 + svg→jpg 深化；2026-12-04 建，wangduoyu 对齐评估→派单）
+- **对齐评估结论（boss 转发请求，12-04 定稿）**：P0-1 png→dxf 簇（≈330 曝光全站最大；SERP 窗口实测开=DFS 四词 se_results 51/70/54+top10 非英语页/Reddit/how-to 混排）→ 存量两页优化零新页；P0-2 svg→jpg（SERP 为专职工具站集中守门，窗口干净度逊于 png→dxf，但 14-45 带子词多、维持基线第一结论）；P1 gif→jpg 暂缓（rank 69-84 深埋、动作未定义、SERP 未复核）；jfif=基线「title/H1/正文 JPEG 双写」**已核实完成**（12-04 督办线上核查：title/H1 双写+正文 JPEG×17 ✓，B-seg 批顺带核销 PASS）
+- **现状侦察剔除已完成项（派单前必查现状，防派已做功）**：laser→母页 8 链含 2 处正文 contextual ✓（基线「回链」项已在位）；首页→母页 4 链 ✓
+- **真缺口五件（本批全部范围）**：①首页→laser 零入链（首页 4×母页/0×laser=最大内链缺口）②svg-to-jpg 入链仅 footer 级 1 链，无正文 contextual ③laser 页 LightBurn 深化段缺 ④母页 FAQ 变体措辞待审补（converter free/online/no download）⑤laser 页重复 H2（"Convert your PNG to DXF now" ×2）
+- **派单（2026-12-04，转发即 GO）**：①wenshu copy 包 C1-C4（母页 FAQ 补缺/laser 深化段 300-500 词+H2 改串/svg 深化段 300-500 词/首页 contextual link 句），truth-seal 双写+pin ②chilun 落位 Wave1（svg 入链 1-2 处+改前基线留证）→ Wave2（C1-C4 逐字落位+H2 归一+gate+deploy+生产探针）
+- **KPI 口径（基线锚=docs/gsc-baseline-2026-12-03/ commit 2fe7ebf）**：母页 4 周 rank 73→≤55、曝光 289→≥400、点击 1→≥4（CTR≥1%）；laser 页 4 周 rank 33→≤25、曝光 104→≥200、点击 0→≥3（CTR≥1.5%）；svg 页 ≥1 子词进 top10、曝光 169→≥250、点击 0→≥5；gif 6 周 rank 75→≤60、点击 ≥2（01-16 判）；护栏=CTR 破 1% 而排名不进 ≤50 → 转内链/外链不再加内容；复查点 12-18 中检 / 01-02 终判（cron 挂账督办）
+- **Route Contract**：零新页、sitemap/_routes.json/lang 零变化、所有 title 不动（jfif 已完成免动）；扩页红线不触发（本批纯存量优化）
+- 状态：⏳ 派单已出待 boss 转发；DONE≠核销，督办独立复核
+
 ## DONE
 
 ### OD-8 OI-4 P0-4b GA4 服务端 purchase MP 核销（2026-11-27，督办终审·生产实证）
