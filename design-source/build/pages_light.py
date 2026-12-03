@@ -105,7 +105,7 @@ def build_shot():
   </div>
 </section>"""
     body = hero + proof + problem + solution + how + pricing + faq_sec + final
-    return page("Screenshot to SVG Converter — Clean Vectors | CleanPaths",
+    return page("Screenshot to SVG Converter — Free, In-Browser | CleanPaths",
                 "Turn any UI screenshot into a clean, editable SVG — color-separated layers, sharp edges, right in your browser. Free, no upload, no account.",
                 body, active_route="/screenshot-to-svg")
 

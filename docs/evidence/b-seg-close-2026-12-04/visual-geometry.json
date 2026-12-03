@@ -1,0 +1,41 @@
+{
+ "jpeg-1280": {
+  "h2Present": true,
+  "cards": "3/3",
+  "widthsUniform": true,
+  "cardOverflow": false,
+  "h3": 3,
+  "faqs": "8/8",
+  "faqOverflow": false,
+  "horizScrollbar": false,
+  "scrollW": 1280
+ },
+ "photo-1280": {
+  "h2Present": true,
+  "cards": "3/3",
+  "widthsUniform": true,
+  "cardOverflow": false,
+  "h3": 3,
+  "faqs": "7/7",
+  "faqOverflow": false,
+  "horizScrollbar": false,
+  "scrollW": 1280
+ },
+ "photo-390": {
+  "h2Present": true,
+  "cards": "3/3",
+  "widthsUniform": true,
+  "cardOverflow": false,
+  "h3": 3,
+  "faqs": "7/7",
+  "faqOverflow": false,
+  "horizScrollbar": false,
+  "scrollW": 390
+ },
+ "sts": {
+  "docTitle": "Screenshot to SVG Converter — Free, In-Browser | CleanPaths",
+  "h1Visible": true,
+  "oldInDoc": false,
+  "horizScrollbar": false
+ }
+}

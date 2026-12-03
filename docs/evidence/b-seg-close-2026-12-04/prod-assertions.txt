@@ -1,0 +1,51 @@
+PASS A.title <title> tag new x1 raw  [1]
+PASS A.title raw==art  [raw=6 art=6]
+PASS A.old title zero on sts page
+PASS A.H1 intact
+FAIL A.desc intact (free, no upload, no account)
+PASS A.details==5 intact  [5]
+PASS B.raw==art len  [84904/84904]
+PASS B.body x1: What kind of JPEG files end up needing  [1]
+PASS B.body x1: Scans of drawings and templates  [1]
+PASS B.body x1: Screenshots of artwork and diagrams  [1]
+PASS B.body x1: Logos that only exist as JPEG  [1]
+PASS B.body x1: Will the DXF keep the colors in my JPE  [1]
+PASS B.body x1: Can I check the result before cutting   [1]
+PASS B.details==8  [8]
+PASS B.survive: If your JPEG is a photograph, read thi  [1]
+PASS B.survive: JPEG or JPG? Same format  [1]
+PASS B.survive: What a DXF from this page gets used fo  [1]
+PASS B.survive: How to convert JPEG to DXF  [1]
+PASS B.survive: Is JPEG the same as JPG — will my .jpe  [1]
+PASS B.survive: Why does JPEG quality matter for traci  [1]
+PASS B.SCENES grid intact (3 cards)
+PASS B.no new hrefs vs before
+PASS C.raw==art len  [82708/82708]
+PASS C.body x1: What do people actually use photo-to-D  [1]
+PASS C.body x1: Decorative cut pieces from scene photo  [1]
+PASS C.body x1: Stencils and templates from photograph  [1]
+PASS C.body x1: Signage and lettering for reproduction  [1]
+PASS C.body x1: Can I convert a photo of a sketch into  [1]
+PASS C.body x1: What resolution should I shoot at?  [1]
+PASS C.details==7  [7]
+PASS C.survive: Is your photo actually a graphic?  [1]
+PASS C.survive: How to get a better DXF from a photo  [1]
+PASS C.survive: The honest line on photos  [1]
+PASS C.survive: Will my photo come out as a detailed v  [1]
+PASS C.survive: What photos convert best?  [1]
+PASS C.survive: Can I convert a photo to DXF for laser  [1]
+PASS C.TIPS grid intact (4 cards)
+PASS diff: jpeg/photo h3 zero overlap  [set()]
+PASS B.schema Question==8  [8]
+PASS C.schema Question==7  [7]
+PASS PT.pt-jpeg zero EN spill
+PASS PT.pt-foto zero EN spill
+FAIL PT.pt-jpeg details intact  [4]
+Traceback (most recent call last):
+  File "/tmp/bsegclose_assert.py", line 84, in <module>
+    sm = raw("sitemap")
+         ^^^^^^^^^^^^^^
+  File "/tmp/bsegclose_assert.py", line 15, in raw
+    return open(f"{TMP}/{k}.html", encoding="utf-8").read()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/bsegclose-prod/sitemap.html'

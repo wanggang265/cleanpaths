@@ -123,6 +123,7 @@ SENTINELS = {
    "Convert SVG free now",
  ],
  "screenshot-to-svg": [
+   "Screenshot to SVG Converter — Free, In-Browser | CleanPaths",  # b-seg-close 12-04: title pin (Free/In-Browser hook)
    "Screenshot to SVG — Clean Vector from Any UI Screenshot",
    "UI screenshots are the cleanest input a tracer can get",
    "Optimized for screenshots",
@@ -681,6 +682,7 @@ def main():
     STATES["pt-jpg-para-dxf"] = _PT_COMMONS + _B3_TRACE + _B3_DL + ["Esta página aceita .JPG."]
     STATES["pt-svg-para-dxf"] = _PT_COMMONS + _B3_TRACE + _B3_DL + ["Esta página aceita .SVG."]
     NEGATIVE = {
+        "screenshot-to-svg": ["Screenshot to SVG Converter — Clean Vectors | CleanPaths"],  # b-seg-close 12-04: old title zero-residue
         "svg-to-dxf-converter": ["Tracing paths"],
         # (Phase-2 cap-conversion line legitimately mentions "AI HD rescue" as a Pro
         # benefit, 05 v1.6 §D — the functional block descriptor is the precise needle)
