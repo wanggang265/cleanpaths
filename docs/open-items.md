@@ -204,4 +204,11 @@
 
 ### PT 债登记：svg-to-jpg EN 深化未跟随 PT（2026-12-03，chuangkou 按 bseg3-deepen 工单护栏登记，防债回归）
 - bseg3-deepen 批（svg-to-jpg Use cases grid-3 + FAQ 5→7 + audit pin +6 + 全站四条入链 L1-L4）已上生产（deployment 25e191d8）；PT 对应页 `pt-svg-para-jpg`（/pt/svg-para-jpg/）不在本批授权域零改动——生产负向断言过（details=5 不变、无 EN 新串），与 png2dxf-deepen 批「PT 跟随批记债」同口径
+- 跟随批触发条件：下次任何 svg-to-jpg 族文案批顺带（半天批：Use cases 区 PT 对应 3 卡 + FAQ 对应 2 条，冻结串从 EN 机械翻译后走 truth-seal）；不单开批次
 - 跟随批待派：PT 页是否同款深化由总控裁决；派单前本条保持 OPEN 防债回归
+
+### OD-13 bseg3-deepen 批核销（2026-12-03 登记，wangduoyu 独立复测 PASS）
+- 交付：commit 8760700（20 files +125/−14，origin/main..HEAD=0）→ deployment 25e191d8 生产生效。任务A svg-to-jpg Use cases grid-3 ×3（cricut 互惠/1:1 打印/Docs 邮件）+ FAQ 5→7（schema Question=7 生产实证）；任务B L1-L4 四条入链全落（cricut→svg2jpg、jpg→jpeg、jpeg→photo、photo→jpeg），三页入链画像 0/1/1→2/3/3
+- 偏差①终审采信：L2 工单「blurry 段后、FAQ 前」几何不可两立（FAQ@9621 先于 band@12032，工单措辞缺陷）——执行方采主锚解读落 blurry band 内，督办生产复测 L2_zone=in_blurry_band ✓，语境自洽
+- ✅ 核销 PASS（生产 cleanpaths.io raw 落盘 grep -o 口径 30/30）：新 H2/3 h3/FAQ 5→7/既有 5 条抽样幸存/ALPHA 卡在场；L1-L4 byte 锚各 ×1；jpeg/photo 既有 H2 幸存=正文零改动；PT details=5 零泄漏；gate 全绿、git 零漂移；visual 无需重锚（svg-to-jpg 不在 9 张基线像素集）
+- ⚠️ 督办探针教训记档（同日第二起测量假象）：核销首轮误判 L1=0——根因=督办把文件名当路由（curl /for-cricut-sellers/ 拿到 404 fallback 页），真路由=/for/cricut-sellers/（人群页 /for/ 前缀）。连坐教训：**核销探针 URL 必须先对路由真源（audit.py route matrix / sitemap / out/ 目录树），禁止从 ts 文件名推 URL**；「MISS 回源仍旧」的缓存陈旧假设系 404 页误读，未达缓存侧定性即被路径复测推翻——结论落账前先做文件级+路径级双重复测（12-03 上午教训同型再犯风险已闭环）
