@@ -33,7 +33,7 @@
 
 ### OI-8 logo-to-dxf 建页挂起 + DFS 账户失效阻塞（2026-12-03 建，boss 裁 A）
 - 触发：BOFU 扩页提案 #4（/logo-to-dxf/ 用例页）前置审计（红线：扩页先 content-gap-audit，wangduoyu 执行）
-- 审计证据（2026-12-03）：①GSC 内部信号=仅 1 查询「convert logo to dxf」6 展示/月排名 94（远低于 500 展示门槛）②外部 volume/KD/allintitle **缺失**——DataForSEO 全端点 40400（连 /v3/app/user_data 账户探针都拒；env 凭证值干净、网关应答格式正常 → 判账户侧失效，欠费/订阅取消，**boss 侧代办：登录 app.dataforseo.com 查 Billing/订阅**）③竞品 convertio（6.4 万页全格式矩阵）+ vectorizer.ai（png/jpg/gif/bmp/webp-to-dxf 全做）均无 logo→dxf 专页=中性（格式型竞品不做用例词页属常态，非强信号）
+- 审计证据（2026-12-03）：①GSC 内部信号=仅 1 查询「convert logo to dxf」6 展示/月排名 94（远低于 500 展示门槛）②外部 volume/KD/allintitle **缺失**——DataForSEO 付费端点全 40400。**定性（12-03 晚二诊，boss 报余额 $31 后深查）**：非欠费——API 层实测 money.balance=$31.23 在位；错密码打付费端点=40100（端点路由在）、对密码=40400（过认证后业务层拒绝）、免费端点 locations/languages=200；账户 rates.limits.day.serp 全 0 → 判 **SERP/KeywordsData 产品权限被停**（最可能=ToS 更新未重新接受）；**boss 代办**：后台查条款横幅/API Access 产品状态/邮箱通知，均正常则发支持工单（口径见聊天 12-03）③竞品 convertio（6.4 万页全格式矩阵）+ vectorizer.ai（png/jpg/gif/bmp/webp-to-dxf 全做）均无 logo→dxf 专页=中性（格式型竞品不做用例词页属常态，非强信号）
 - boss 裁 A（2026-12-03 聊天原句「A」）：暂停建页，5 问链 Q1 现证据不过，不建独立工具页
 - **复活条件**：DFS 账户修复补齐 volume 后复裁——volume <100 毙（Q1 硬闸门）；≥500 且 allintitle 比例过关 → 降级为**切片页**提案（复用母页引擎，同 /for/cricut-sellers 模式）再走派工
 - 连带：DFS 失效卡所有关键词侦察（不止本项）；logo 语境现状维持母页卡2 + OD-12 FAQ13 不变
