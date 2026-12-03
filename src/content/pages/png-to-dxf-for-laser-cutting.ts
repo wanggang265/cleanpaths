@@ -48,6 +48,15 @@ export const mainHtml = `<section class="section" style="padding-top:64px">
 </section>
 <section class="section section--alt">
   <div class="wrap" style="max-width:820px">
+    <!-- LASER_LB_H2 --><h2>Inside LightBurn: importing, scaling, and layer mapping</h2>
+    <!-- LASER_LB_P1 --><p style="margin-top:12px;color:var(--ink-2)">With the DXF downloaded, the import is the easy half: File → Import in LightBurn, or drag the .dxf straight onto the workspace — both land the art on the bed, layered by color. First habit: select it and read the width and height fields at the top of the screen. That's the file's own size report, read straight from the embedded units — and it's the number every sizing decision downstream starts from.</p>
+    <!-- LASER_LB_P2 --><p style="margin-top:12px;color:var(--ink-2)">If the numbers don't match what you drew, fix them here rather than re-exporting: select the art, set the width to the size you want, and keep the aspect ratio locked so nothing stretches. For a check that beats hoping, draw a rectangle of a known size — 50 mm works — next to the imported art and measure. If the rectangle reads 50 mm and the logo reads 250 mm, the file is honest and you can trust the rest.</p>
+    <!-- LASER_LB_P3 --><p style="margin-top:12px;color:var(--ink-2)">Then the layers — the part where the color separation pays off. Each color in your PNG arrived as its own DXF layer, and LightBurn maps those colors onto its own layer palette at import: open the Cuts / Layers panel and you'll find one row per color, no manual sorting. Assign each row a mode — Line for cuts, Fill or Scan for engraving — then power and speed, and think about the cut order across rows: inner details before outlines, engraving before cutting, so nothing shifts after it's been cut through.</p>
+    <!-- LASER_LB_P4 --><p style="margin-top:12px;color:var(--ink-2)">Where R12 fits in: an R2000 file imports at true size because the units ride inside the file — that's the default export here. An R12 file carries no unit field, so LightBurn applies a default and you set the unit manually at import, or scale afterwards and measure. That's the trade in practice: R12 buys compatibility with legacy controllers and old CAM, and costs you one verification step every single time. Unless the machine on the other end refuses R2000, stay on R2000 and let the file carry its own size.</p>
+  </div>
+</section>
+<section class="section section--alt">
+  <div class="wrap" style="max-width:820px">
     <!-- [PENDING-07-embed] tool-embed placeholder: if 06/07 rule to embed the converter component, mount the dropzone at this card slot and attach §0.2 badges + §0.3 microcopy per 05 v1.13 §E-3. Current ruling = placeholder structure, CTA first. -->
     <div class="card" data-pending="07-embed" style="text-align:center;padding:40px 28px">
       <!-- LASER_CTA_H2 --><h2>Convert your PNG to DXF now</h2>
@@ -65,7 +74,7 @@ export const mainHtml = `<section class="section" style="padding-top:64px">
 </div></div></div></section>
 <section class="section section--alt cta-band">
   <div class="wrap">
-    <h2>Convert your PNG to DXF now</h2>
+    <!-- LASER_CTA2_H2 --><h2>Turn your PNG into a laser-ready DXF</h2>
     <p style="margin:0 auto 20px;max-width:44em;color:var(--ink-2)">The converter is free for 10 conversions a day, runs entirely in your browser, and shows you the result before you download.</p>
     <a class="btn btn--primary btn--lg" href="/png-to-dxf/">Convert PNG to DXF free — open the converter →</a>
   </div>

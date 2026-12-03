@@ -54,6 +54,8 @@ SENTINELS = {
    "Cut-ready — it worked", "Close, but not quite", "Not usable",
    "Send feedback",
    "Files never leave your device · No account",
+   # ---- 12-04 content batch C4: laser-guide contextual link sentence (frozen page, ticket-authorized) ----
+   "If the next stop is the laser, the PNG to DXF for laser cutting guide covers the LightBurn import, the physical-size check and the R12 decision — before you burn any material.",  # HOME_LASER_LINK_P
  ],
  "png-to-dxf": [
    "PNG to DXF Converter — Cut-Ready Output",
@@ -88,6 +90,11 @@ SENTINELS = {
    "Embroidery? You probably want SVG, not DXF",  # PNG2DXF_USE3_H3
    "Can I convert a PNG logo to DXF for laser cutting?",  # PNG2DXF_FAQ13_Q
    "Is a DXF useful for embroidery?",  # PNG2DXF_FAQ14_Q
+   # ---- 12-04 content batch C1 (copy pack wenshu): FAQ variant-coverage x2 (online/no-download/no-install/free) ----
+   "Can I convert PNG to DXF online without downloading or installing anything?",  # PNG2DXF_FAQ15_Q
+   "nothing to download and nothing to install",  # PNG2DXF_FAQ15_A
+   "Is this PNG to DXF converter free to use?",  # PNG2DXF_FAQ16_Q
+   "it removes the daily cap and carries the commercial license",  # PNG2DXF_FAQ16_A
  ],
  "jpg-to-dxf": [
    "JPG to DXF — Turn Client Photos of Logos into Cut Files",
@@ -466,6 +473,12 @@ SENTINELS = {
    "Does the same workflow work for JPGs?",
    "How do I get the physical size right before cutting?",
    "Is this page different from the PNG to DXF converter?",
+   # ---- 12-04 content batch C2: LightBurn deep-dive section + second-CTA H2 rewrite (copy pack wenshu) ----
+   "Inside LightBurn: importing, scaling, and layer mapping",  # LASER_LB_H2
+   "draw a rectangle of a known size",  # LASER_LB_P2
+   "open the Cuts / Layers panel",  # LASER_LB_P3
+   "costs you one verification step every single time",  # LASER_LB_P4
+   "Turn your PNG into a laser-ready DXF",  # LASER_CTA2_H2
  ],
 }
 
@@ -511,6 +524,14 @@ def main():
         "Docs, email and slides",  # SVG2JPG_USE3_H3
         "Will the JPG work for Cricut Print Then Cut?",  # SVG2JPG_FAQ6_Q
         "Can I turn the JPG back into SVG or DXF?",  # SVG2JPG_FAQ7_Q
+    ])
+    # ---- 12-04 content batch C3: output-quality deep-dive section (copy pack wenshu; presence pins) ----
+    SENTINELS["svg-to-jpg"].extend([
+        "Getting the output right: resolution, quality, and the filled background",  # SVG2JPG_QUALITY_H2
+        "work backwards from 300 DPI at the physical size",  # SVG2JPG_QUALITY_P1
+        "a smaller render at full sharpness beats a large one squeezed soft",  # SVG2JPG_QUALITY_P2
+        "Marketplaces like Amazon require the main photo on plain white",  # SVG2JPG_QUALITY_P3
+        "re-render bigger rather than sharpening the JPG afterwards",  # SVG2JPG_QUALITY_P4
     ])
     for slug, sents in SENTINELS.items():
         t = strip(read(slug))

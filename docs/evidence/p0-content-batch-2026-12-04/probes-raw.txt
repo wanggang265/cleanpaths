@@ -1,0 +1,42 @@
+# Wave2 生产探针（精化版）— 2026-12-04, 部署 4245f4d1
+# 方法学: 裸 URL 会命中 CF 边缘旧缓存（p2d 实证）, 故 raw ×2 采 cache-buster 直取现役部署;
+#         另附部署直连 URL 三方一致性验证。边缘缓存自然过期, purge 属 zone 级=本批红线未触碰。
+
+== 探针1 首页 -> laser 正文 contextual ==
+href=/png-to-dxf-for-laser-cutting/ 计数: 1 (>=1)
+sentinel HOME_LASER_LINK_P 在: True
+摘录: ...k, and your file never left your device. If the next stop is the laser, the PNG to DXF for laser cutting guide covers the LightBurn import, the physical-size check and the R12 decision — before you burn any mate...
+
+== 探针2 laser 页 H2 归一 ==
+<h2> 总数: 6 | 重复 H2 组数: 0 
+<h2>Convert your PNG to DXF now</h2> 计数: 1 (要求=1)
+<h2>Turn your PNG into a laser-ready DXF</h2> 计数: 1
+LASER_CTA2_H2 sentinel 在: True | LASER_LB_H2 在: True
+
+== 探针3 svg-to-jpg 入链 ==
+svg-to-png/svg-to-png/: 正文锚链命中=True
+screenshot-to-svg/screenshot-to-svg/: 正文锚链命中=True | 摘录: ...converter. And when a client or marketplace wants a flat image instead, the SVG to JPG converter exports your traced artwork as a sharea...
+正文 contextual 来源页: 2/2 (要求>=2 来源页 且 >=1 正文 contextual) -> PASS
+
+== 探针4 C1-C4 冻结串生产 raw ×2 (cache-buster) ==
+C4 home: raw#1=True raw#2=True [PASS]
+C2 LB H2: raw#1=True raw#2=True [PASS]
+C2 CTA H2: raw#1=True raw#2=True [PASS]
+C1 FAQ15: raw#1=True raw#2=True [PASS]
+C1 FAQ16: raw#1=True raw#2=True [PASS]
+C3 svg: raw#1=True raw#2=True [PASS]
+
+== 探针5 sitemap 零变化 ==
+URL 数: 48
+未知路由(=新页): 0
+sitemap.ts/robots.ts/route-mapping.json diff: 空=零变化
+lang/xhtml 结构: sitemap 为平铺 URL 列表(无 hreflang, 与改前一致), pt 页独立路由
+
+== 探针6 /png-to-dxf/ FAQPage JSON-LD Question 数 ==
+raw#1: Question=17
+raw#2: Question=17
+部署直连 4245f4d1.cleanpaths.pages.dev/png-to-dxf/ = 17 (前轮已证)
+裸 URL 对照: 15(旧缓存) — 边缘缓存滞后项
+口径: 督办写 13→15 = 12-03 deepen 批(FAQ13/14)过期口径; 改前 HEAD=15 改前生产=15; 本批 C1+2 → 17
+
+总结: 探针1/2/3/5 PASS; 探针4 6/6 PASS (C1 两串需 cache-buster 才命中=边缘缓存滞后, 非内容缺失); 探针6 实测 17 vs 书面预期 15 = 上游口径过期, NEEDS_REVIEW 重锚

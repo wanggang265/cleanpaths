@@ -108,6 +108,7 @@ export const mainHtml = `<section class="hero matgrid">
       <li><h3>Download your DXF or SVG.</h3></li>
     </ol>
     <p style="margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)">That's the whole flow. No account, no watermark, and your file never left your device.</p>
+    <!-- HOME_LASER_LINK_P --><p style="margin-top:12px">If the next stop is the laser, the <a href="/png-to-dxf-for-laser-cutting/">PNG to DXF for laser cutting</a> guide covers the LightBurn import, the physical-size check and the R12 decision — before you burn any material.</p>
   </div>
 </section>
 <section class="section section--alt">
