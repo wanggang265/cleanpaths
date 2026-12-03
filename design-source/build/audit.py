@@ -129,6 +129,15 @@ SENTINELS = {
    "Your CAM software called. It wants POLYLINEs.",
    "Convert SVG free now",
  ],
+ "pt-svg-para-jpg": [  # pt-follow-svg2jpg 2026-12-04: EN bseg3 + C3 mirror pins
+   "Para que as pessoas realmente usam SVG para JPG?",
+   "Fotos de anúncios em marketplaces e folhas de Print Then Cut",
+   "Modelos para impressão e estênceis de corte manual",
+   "Docs, e-mail e apresentações",
+   "Acertando o resultado: resolução, qualidade e o fundo preenchido",
+   "O JPG funciona para o Print Then Cut da Cricut?",
+   "Dá para transformar o JPG de volta em SVG ou DXF?",
+ ],
  "screenshot-to-svg": [
    "Screenshot to SVG Converter — Free, In-Browser | CleanPaths",  # b-seg-close 12-04: title pin (Free/In-Browser hook)
    "Screenshot to SVG — Clean Vector from Any UI Screenshot",
