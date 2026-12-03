@@ -1,0 +1,17 @@
+== HSTS 三页 header（12-04 复测）==
+-- / --
+HTTP/2 103 
+HTTP/2 200 
+strict-transport-security: max-age=2592000
+-- /pricing/ --
+HTTP/2 200 
+strict-transport-security: max-age=2592000
+-- /pt/jfif-para-jpg/ --
+HTTP/2 200 
+strict-transport-security: max-age=2592000
+
+== 反向+S4 探针（12-04 复测）==
+GPTBot->home: 403  (11-27=200, 今=403 更新)
+normal->home: 200
+GPTBot POST /api/webhooks/creem: 401
+GPTBot GET /api/checkout: 405
