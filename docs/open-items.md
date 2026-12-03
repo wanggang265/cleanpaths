@@ -200,3 +200,4 @@
 - ✅ 核销 PASS（2026-12-03，wangduoyu 独立复测，生产 cleanpaths.io raw 落盘 grep -o 口径）：新 H2/h3×3 body 各在场、FAQ 13→15 且既有 13 条抽样幸存、schema Question=15、3 条新出链在场、PT/logo-to-dxf 负向断言过；npm run gate 全绿（新 pin AUDIT PASS）、git bd6d124 零漂移（boss GSC 导出 untracked 禁碰正确）；visual 基线重锚 9 张→回归 22 pass/0 fail（P1-5 先例）
 - 观察：母页排名 73 → 复评挂下次 GSC 导出复盘（预估 2-3 周数据面可见）；点击是否从 0 启动同口径对照
 - 待裁决（chuangkou 建议）：docs/deployment-manifest.md 补建——单 Pages 项目、deploy.sh 自洽，督办初判低优先级，随下批部署类工单顺带或否决，boss 裁
+- ✅ 12-03 boss 裁「补」当日完成：docs/deployment-manifest.md 首建（字段=skill 拓扑速查 2026-10-27 实证 + 9109 token env/curl 截断/visual 重锚三教训合并；Functions bindings 未声明状态如实标注），commit 见本行后
