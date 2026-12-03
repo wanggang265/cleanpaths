@@ -1,0 +1,15 @@
+== pricing: ld+json open_tags=3
+   offer price=59 policy=https://schema.org/MerchantReturnFiniteReturnWindow days=30 ship=0 USD
+   offer price=29 policy=https://schema.org/MerchantReturnFiniteReturnWindow days=30 ship=0 USD
+   offer price=29 policy=https://schema.org/MerchantReturnFiniteReturnWindow days=30 ship=0 USD
+   offer price=10 policy=https://schema.org/MerchantReturnNotPermitted days=None ship=0 USD
+== svg-to-jpg: ld+json open_tags=3
+   offer price=0 policy=https://schema.org/MerchantReturnNotPermitted days=None ship=0 USD
+== cloudconvert-alternative: ld+json open_tags=3
+   offer price=0 policy=https://schema.org/MerchantReturnNotPermitted days=None ship=0 USD
+== convertio-alternative: ld+json open_tags=3
+   offer price=0 policy=https://schema.org/MerchantReturnNotPermitted days=None ship=0 USD
+== vectorizer-ai-alternative: ld+json open_tags=3
+   offer price=0 policy=https://schema.org/MerchantReturnNotPermitted days=None ship=0 USD
+== vector-magic-alternative: ld+json open_tags=3
+   offer price=0 policy=https://schema.org/MerchantReturnNotPermitted days=None ship=0 USD

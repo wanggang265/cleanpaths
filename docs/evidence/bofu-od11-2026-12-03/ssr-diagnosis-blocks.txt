@@ -1,0 +1,2 @@
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CleanPaths","url":"https://cleanpaths.io/","desc
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"CleanPaths","url":"https://cleanpaths.io","logo":"https
