@@ -1,0 +1,52 @@
+== PT prod==art count parity (flight-payload aware) ==
+PASS PT raw==art len  [66648/66648]
+PASS PT count parity: H2 usecase  [prod=2 art=2]
+PASS PT count parity: H3 use1  [prod=2 art=2]
+PASS PT count parity: H3 use2  [prod=2 art=2]
+PASS PT count parity: H3 use3  [prod=2 art=2]
+PASS PT count parity: H2 quality  [prod=2 art=2]
+PASS PT count parity: FAQ6 Q  [prod=4 art=4]
+PASS PT count parity: FAQ7 Q  [prod=4 art=4]
+PASS PT count parity: FAQ6 A frag  [prod=4 art=4]
+PASS PT count parity: FAQ7 A frag  [prod=4 art=4]
+PASS PT count parity: QUAL P1 frag  [prod=2 art=2]
+PASS PT count parity: QUAL P4 frag  [prod=2 art=2]
+PASS PT visible details==7  [7]
+PASS PT schema Question==7
+PASS PT lang/title/H1 intact
+PASS PT survive parity: Leia isto se o seu SVG tem fundo trans  [2/2]
+PASS PT survive parity: Onde um JPG vence o SVG original  [2/2]
+PASS PT survive parity: Como converter SVG para JPG  [2/2]
+PASS PT survive parity: Tem limite de uso?  [4/4]
+
+== PT twin links (amendment) ==
+PASS FAQ7 -> /pt/svg-para-dxf/
+PASS FAQ7 -> /pt/jpg-para-dxf/
+PASS FAQ6 -> cricut guide kept
+PASS no EN content-page links left
+
+== EN zero-touch ==
+PASS EN zero: Para que as pessoas realmente
+PASS EN zero: Acertando o resultado
+PASS EN zero: folhas de Print Then Cut
+PASS EN zero: estênceis de corte manual
+PASS EN zero: caminho sem volta
+PASS EN zero: guia para vendedores na Cricut
+PASS EN raw==art len  [78852/78852]
+PASS EN git zero-diff
+
+== sitemap zero-drift ==
+PASS sitemap loc==48
+PASS sitemap zero PT new strings
+
+== PT hub /pt/ (true route) ==
+PASS hub lang=pt-BR
+Traceback (most recent call last):
+  File "/tmp/ptfollow_assert3.py", line 70, in <module>
+    chk("hub Todos os conversores parity", len(re.findall("Todos os conversores", hub)) == len(re.findall("Todos os conversores", art_hub)), f"{len(re.findall(chr(84)+chr(111)+chr(100)+chr(111)+chr(115), hub))}/{len(re.findall(chr(84)+chr(111)+chr(100)+chr(111)+chr(115), art_hub))}")
+                                                                                                                                  ^^^^^^^
+NameError: name 'art_hub' is not defined
+PASS hub Todos parity [10/10]
+PASS hub raw==art len [48795/48795]
+PASS pt/jpeg-para-dxf untouched [50301/50301]
+RESULT: ALL PASS

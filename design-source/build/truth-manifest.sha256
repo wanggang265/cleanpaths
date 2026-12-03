@@ -1,6 +1,6 @@
 0dca2e3525d57a2cda46742860e50b517d1ec4eb96e620ba2ce40aba10c38d5d  route-mapping.json
 6257c3afb1a298b7eea9cea03ba5eb1932c571eac2de8231ebc2119ea671e24d  DESIGN.md
-66b9cbf68cb4407099ffa5110fa164bfa9a99937b83a0f6a575cddb062ff460d  build/audit.py
+1eb3bba066151cb8b6d7ae280a4e6805c94e8c43c97d7d12b248dd3c46bddae3  build/audit.py
 c1387ebfcdf39a4aef90fa6a2a46a963f407dc45163b17b79c964a2fc766874d  pages/bmp-to-jpg/code.html
 9d76a0d518d3400a9acd95b3c14bbcd8cb69bf413db508b41fc71dd12847c787  pages/cloudconvert-alternative/code.html
 e86970bdd97d66cf42102e848f9a8304eb17ed08ce8bbc82906e4541b9832ae2  pages/convertio-alternative/code.html
@@ -32,7 +32,7 @@ d4b920e319a056507beed01b886547556eae2c5be65e5a31b55ebaecfebe3fe1  pages/pt-jfif-
 0822f2060ff5d1ee74067bac34d7e7ef1c792ff6b52ae7c30a0047412657358f  pages/pt-jpg-para-dxf/code.html
 d0af0a3b066ff60307f0ca2cd4d2d7381802c31e80a7741d3cc403b4a667de16  pages/pt-png-para-dxf/code.html
 51563c7243ddee713a3d0382fe3478a7c75a99f6f79dfde9a654ca5c292ee36d  pages/pt-svg-para-dxf/code.html
-bef6766e1a443e5892f394f7a1c99768b34f44ae53821f2bf6599872bb82a0b4  pages/pt-svg-para-jpg/code.html
+7bbe17bb847b32277932409f4a867ab8798a92ea568a9390b436b24852cd444b  pages/pt-svg-para-jpg/code.html
 a983994756b4e39af958be66b503338237f7a6b2b0f28783049035f7d7c35388  pages/pt-svg-para-png/code.html
 17a8d347b577060e4541d9b1f453ef80067504e66814fd55086a4918894d5b6d  pages/pt-webp-para-jpg/code.html
 86a4b2f5ffa6c837703f3f890252237ccd5d6745073535f144c01f4b58dc9344  pages/pt-webp-para-png/code.html

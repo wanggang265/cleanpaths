@@ -50,8 +50,9 @@
 - **KPI 口径（基线锚=docs/gsc-baseline-2026-12-03/ commit 2fe7ebf）**：母页 4 周 rank 73→≤55、曝光 289→≥400、点击 1→≥4（CTR≥1%）；laser 页 4 周 rank 33→≤25、曝光 104→≥200、点击 0→≥3（CTR≥1.5%）；svg 页 ≥1 子词进 top10、曝光 169→≥250、点击 0→≥5；gif 6 周 rank 75→≤60、点击 ≥2（01-16 判）；护栏=CTR 破 1% 而排名不进 ≤50 → 转内链/外链不再加内容；复查点 12-18 中检 / 01-02 终判（cron 挂账督办）
 - **Route Contract**：零新页、sitemap/_routes.json/lang 零变化、所有 title 不动（jfif 已完成免动）；扩页红线不触发（本批纯存量优化）
 - **✅ Wave1 核销 PASS（2026-12-04 00:05，督办独立复测）**：commit abe9816（CI Deploy Gate success，run 47133206360）。复测七项全绿：①diff 范围=7 文件零越界（sitemap/_routes/lang/PT/title 零触碰）②两句锚文 src verbatim + 锚文本逐字 "SVG to JPG converter" → /svg-to-jpg/（svg-to-png ALPHA_P 段内 + screenshot-to-svg editable 卡内，均正文 contextual 非 footer）③truth-seal receipt log 逐字对上（authorized_drift=2/changed_files=2/zip 0f24aa33，manifest 73e25441）④基线证据 links-baseline.txt 在位（首页→laser=0 与督办 12-04 侦察一致）⑤生产未部署纪律 ✓（svg-to-png 新句生产 0 命中=上线正确推迟到 T5 单次 deploy）⑥svg-to-dxf-converter 弃用裁定=接受（无 JPG 语境）⑦skill 踩坑回写（canonical 444 需 sudo 同步）=好实践登记
-- **wenshu C1-C4 seal 预审 PASS（2026-12-04 00:05，receipt log 23:00:56，⏳ 尚未 commit/push/报 [DONE]）**：工作树 6 文件未提交态（design-source 4 页 + audit.py +21 行 13 pins + manifest）。预审内容：C4 首页锚句逐字（锚文本 "PNG to DXF for laser cutting" → laser 页，HOME_LASER_LINK_P 正文位）✓；C2 laser 深化段 ~364 词（300-500 带内）+ 重复 H2 "Convert your PNG to DXF now" 已重写 ✓；C1 母页 FAQ15/16 变体覆盖（online/no downloading/installing/free）✓；C3 svg 深化段在位 ✓。**防混 commit 纪律：wenshu 先自行 commit+push+[DONE]，chilun 才可启动 Wave2（extract→落位→gate→deploy→探针）**——两 Agent 工作不得混入同一 commit（P1-5 单独记账先例）
-- 状态：⏳ Wave1 已核销；Wave2 等 wenshu commit+[DONE]（预计分钟级）；生产上线单点=T5 deploy
+- **wenshu C1-C4 seal 预审 PASS（2026-12-04 00:05，receipt log 23:00:56）→ 独立复测 PASS（同夜，wangduoyu）**：pin 实数 15（receipt note "+13" 系笔误，wenshu 自曝）；C1 FAQ 插入位与 FAQ15/16 新增 ✓；C2 旧 H2 残留归一 1 处 ✓；序列级精确词量 132/351/326/33 全 ≤500 ✓；镜像双副本 + manifest 51 PASS ✓。~~防混 commit 纪律：wenshu 先自行 commit~~ **→ 该令已收回（督办对 P1-5 先例误读）**：本仓 ledger 惯例=落位批单 commit（Wave1 实证），wenshu 留树不 commit 是正确操作，chilun Wave2 批内单 commit 署名分工
+- **✅ Wave2 核销 PASS（2026-12-04 01:00 前后，督办独立复测）→ OI-9 全批闭环**：批内单 commit 3f0cb7e（copy:wenshu 封链 6 文件 + src 落位 4 文件 + 证据 +128/-11）+ VR 取证 847416d，均已 push；deploy 4245f4d1（145 files）。复测：探针 1-5 全过（首页→laser contextual / laser H2 归一 / svg 入链 2/2 / 冻结串 raw 6/6 / sitemap 48 零漂移）；**裁定①探针6 口径重锚=17**（改前 HEAD details=17=15FAQ+2 非FAQ、生产 schemaQuestion=17 三方一致；"13→15" 系 12-03 deepen 批过期增量，责任在申报链；wenshu 两处标签漂移记档不返工：批次报告基线应 15→17、pin 标签 FAQ15/16 实为页面第 16/17 题）；**裁定②VR 基线重锚授权**（A 溢出 9/9 + B 挤压 3/3 零真实破坏，像素纯纵向增高与 C1/C2/C4 内容增量一一对应；工单漏写 home 重锚系督办遗漏；范围 3 路由 9 张全量，`--update-baseline` 后补录 evidence）；裸 URL 旧边缘缓存=自然过期不 purge（zone 级红线维持，生产真值三方锁定）。收尾：chilun VR 重锚 [DONE] 待报（机械步骤，不再核销轮）
+- 状态：✅ 全批闭环；KPI 观察 12-18 中检 / 01-02 终判（口径见上）；**衍生：svg-to-jpg PT 债范围扩大**（本批 C3 +325 词 EN 深化段追加进 12-03 已登记 PT 债，跟随批触发条件「下次 svg-to-jpg 族文案批」当晚已满足，工单另发）
 
 ## DONE
 
@@ -226,6 +227,7 @@
 - bseg3-deepen 批（svg-to-jpg Use cases grid-3 + FAQ 5→7 + audit pin +6 + 全站四条入链 L1-L4）已上生产（deployment 25e191d8）；PT 对应页 `pt-svg-para-jpg`（/pt/svg-para-jpg/）不在本批授权域零改动——生产负向断言过（details=5 不变、无 EN 新串），与 png2dxf-deepen 批「PT 跟随批记债」同口径
 - 跟随批触发条件：下次任何 svg-to-jpg 族文案批顺带（半天批：Use cases 区 PT 对应 3 卡 + FAQ 对应 2 条，冻结串从 EN 机械翻译后走 truth-seal）；不单开批次
 - 跟随批待派：PT 页是否同款深化由总控裁决；派单前本条保持 OPEN 防债回归
+- ✅ 12-04 跟随批已执行核销待督办（见下条 b 段登记）：P1 三卡 + P2 FAQ 5→7 全落，P3 QUALITY 段同步落地；本债 CLOSED
 
 ### OD-13 bseg3-deepen 批核销（2026-12-03 登记，wangduoyu 独立复测 PASS）
 - 交付：commit 8760700（20 files +125/−14，origin/main..HEAD=0）→ deployment 25e191d8 生产生效。任务A svg-to-jpg Use cases grid-3 ×3（cricut 互惠/1:1 打印/Docs 邮件）+ FAQ 5→7（schema Question=7 生产实证）；任务B L1-L4 四条入链全落（cricut→svg2jpg、jpg→jpeg、jpeg→photo、photo→jpeg），三页入链画像 0/1/1→2/3/3
@@ -240,3 +242,9 @@
 ### PT 债登记：jpeg-to-dxf / photo-to-dxf EN 深化与 screenshot-to-svg title 变更未跟随 PT（2026-12-04，chuangkou 按 b-seg-close 工单登记，防债回归）
 - b-seg-close 批已上生产；PT 对应页 `pt-jpeg-para-dxf`（/pt/jpeg-para-dxf/）`pt-foto-para-dxf`（/pt/foto-para-dxf/）不在授权域零改动——生产 raw==art 等价断言 + git 零 diff 双证过；screenshot-to-svg 无 PT 页，title 变更零波及（PT 全站 0 命中新旧 title）；svg-to-jpg 既有 PT 债（OD-13 登记）继续挂，触发条件不变
 - 跟随批触发条件：下次任何 jpeg/photo 族文案批顺带（半天批：Use cases 区 PT 对应 3 卡 + FAQ 对应 +2 条，冻结串从 EN 机械翻译后走 truth-seal）；不单开批次；派单前本条保持 OPEN 防债回归
+
+### pt-follow-svg2jpg 批核销待督办（2026-12-04，chuangkou，svg-to-jpg PT 跟随批半天批）
+- 交付（deployment b91cfa9e 主批 + 164fad08 链接修正批，commit 见后行，单批单 commit）：/pt/svg-para-jpg/ P1 Use cases grid-3（PT_SVG2JPG_USE1-3，镜像 bseg3 EN 冻结串）+ P2 FAQ 5→7（FAQ6 Print Then Cut / FAQ7 回转 DXF，schema Question=7 生产实证）+ P3 QUALITY 4 段（镜像 OI-9 wave1 后 EN C3 段，结构逐段对齐，含 1920px/300DPI/6×4in/1800×1200 机械镜像数字）+ audit SENTINELS 新增 pt-svg-para-jpg 条目 +7 针。title/H1/lang=pt-BR 零动，路由/sitemap 48 零变化，truth-seal 全链（authorized_drift=2→1 两轮 receipt）
+- 生产实证（docs/evidence/pt-follow-svg2jpg-2026-12-04/）：PT raw==art len 66648/66648；7 冻结串 prod==art count parity 全 PASS（可见+flight 双序列化 ×2/×4 口径，README 记档）；details 5→7；既有区/FAQ 抽样幸存；EN 负向断言 8 针 0 命中 + EN raw==art 78852/78852 + svg-to-jpg git 零 diff 三证；PT hub /pt/（真路由=pt-hub 页）与 /pt/jpeg-para-dxf/ 抽样 raw==art 不受扰
+- 偏差①FAQ7 链接改判：初版半 EN 半 PT 混合（svg→/svg-to-dxf-converter/ EN 页 + jpg→/pt/jpeg-para-dxf/），复核 sitemap 发现两格式 PT 双子页均在（/pt/svg-para-dxf/、/pt/jpg-para-dxf/）→ 第二轮 deployment 164fad08 改齐 twin 惯例（cricut guide 无 PT 子页保持 EN 链，2 链有意新增记档）；②工单 P2 口径 5→7 符合实况（PT 页 5 条无漂移，jpeg 页 6→8 类漂移本次未重现）；③visual 9 像素红**非本批回归**：与 OI-9 wave2 commit 847416d 已定性同源（wave2 C1-C4 落 home/p2d/laser 合法增高，re-anchor 已挂待督办批），PT 页不在像素集，本批 A/B 溢出挤压 12/12 PASS 未自行重锚；④探针教训补记：静态导出页正文双序列化（可见+flight payload），prod 计数必须对 art parity 而非硬编码 ×1；curl size_download=gzip 线上字节≠解码文件大小，勿混用；PT hub 探针 404 系文件名推 URL 违反 12-03 教训（真路由=/pt/），hub 首探 /pt/ 撞部署传播窗口瞬时 CF 500，复测 200+页体验证——三起测量假象记档防核销误读
+- jpeg/photo 族 PT 债未触发零顺手 ✓；svg-to-jpg PT 债（OD-13 登记）本批关闭（见上条 ✅ 标记）
