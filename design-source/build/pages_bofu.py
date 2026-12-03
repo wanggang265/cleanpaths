@@ -3,8 +3,8 @@
 from bofu_template import *
 
 VM = dict(
-    meta_title="Vector Magic Alternative for Cut-Ready DXF | CleanPaths",
-    meta_desc="Vector Magic alternative in your browser: image to DXF/SVG with cleanup for bad images. No upload, no account. Pro $59 one-time — no subscriptions.",
+    meta_title="Vector Magic Alternative — Free DXF Exports, No Signup",
+    meta_desc="Vector Magic needs desktop installs. CleanPaths runs in your browser and exports cut-ready DXF (R2000/R12) — free tier, no upload, no signup.",
     route="/vector-magic-alternative", eyebrow="Vector Magic alternative",
     h1="A Vector Magic Alternative That Runs in Your Browser — and Exports Cut-Ready DXF",
     sub="CleanPaths turns flat-color graphics into cut files — DXF in two versions, closed paths, color-separated layers — processed entirely on your device. No install, no upload, no account.",
@@ -61,8 +61,8 @@ VM = dict(
 )
 
 CC = dict(
-    meta_title="CloudConvert Alternative for Cut-Ready DXF | CleanPaths",
-    meta_desc="CloudConvert alternative for makers: image to DXF/SVG with bad-image cleanup, all in your browser. No upload. Pro $59 one-time.",
+    meta_title="Free CloudConvert Alternative — Cut-Ready DXF, No Upload",
+    meta_desc="Switching from CloudConvert? CleanPaths turns images into cut-ready DXF in your browser — free tier, no upload, no account. R2000 + R12 DXF.",
     route="/cloudconvert-alternative", eyebrow="CloudConvert alternative",
     h1="A CloudConvert Alternative That Never Uploads Your File",
     sub="CloudConvert converts hundreds of formats on its servers. CleanPaths does exactly one job — image to cut-ready DXF/SVG — entirely in your browser. No upload, no account, no watermark.",
@@ -131,8 +131,8 @@ CC_EXTRA = """
 </section>"""
 
 VAI = dict(
-    meta_title="Vectorizer.ai Alternative with DXF Export | CleanPaths",
-    meta_desc="Browser-based vectorizer with cut-ready DXF (R2000 + R12) and bad-image cleanup. No upload, no account. Pro $59 one-time — no subscriptions.",
+    meta_title="Vectorizer.ai Alternative With Cut-Ready DXF Export — Free",
+    meta_desc="Vectorizer.ai outputs vectors; CleanPaths outputs cut files: R2000 + R12 DXF, color-separated paths, bad-image cleanup. In-browser, free to start.",
     route="/vectorizer-ai-alternative", eyebrow="Vectorizer.ai alternative",
     h1="A Vectorizer.ai Alternative That Outputs Cut-Ready DXF",
     sub="Vectorizer.ai makes high-quality general-purpose vectors. CleanPaths makes cut files: DXF in two versions, closed color-separated paths, cleanup for bad images — all in your browser, with no upload.",
@@ -198,8 +198,8 @@ VAI_EXTRA = """
 </section>"""
 
 CV = dict(
-    meta_title="Convertio Alternative for Cut-Ready DXF | CleanPaths",
-    meta_desc="Convertio alternative built for makers: image to DXF/SVG in your browser, with cleanup for bad images. No upload, no account. Pro $59 one-time.",
+    meta_title="Free Convertio Alternative — Cut-Ready DXF, No Upload",
+    meta_desc="Convertio converts 300+ formats on its servers. CleanPaths makes cut-ready DXF from your images right in the browser — free to start, nothing uploaded.",
     route="/convertio-alternative", eyebrow="Convertio alternative",
     h1="A Convertio Alternative Built for Cut Files, Not Just Conversions",
     sub="Convertio converts everything, on its servers. CleanPaths does one job — image to cut-ready DXF/SVG — entirely on your device. No upload, no account, no watermark.",

@@ -1,0 +1,7 @@
+ => 2
+pricing/ => 3
+svg-to-jpg/ => 3
+cloudconvert-alternative/ => 3
+convertio-alternative/ => 3
+vectorizer-ai-alternative/ => 3
+vector-magic-alternative/ => 3

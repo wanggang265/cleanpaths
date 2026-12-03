@@ -3,8 +3,12 @@
  *
  * Rules enforced here:
  * - Product/SoftwareApplication always carry `image` as ABSOLUTE URL.
- * - Digital download product: Offers carry NO hasMerchantReturnPolicy /
- *   shippingDetails logistics fields (audit ruling 2026-11, stage-1 purefix).
+ * - Digital delivery, nothing shipped: offers now DO carry
+ *   hasMerchantReturnPolicy / shippingDetails (boss ruling 2026-12-03, OD-11 —
+ *   overturns the 2026-11 audit ruling that omitted them). Return categories
+ *   must mirror /refund/ verbatim: one-time purchases = 30-day full refund
+ *   (MerchantReturnFiniteReturnWindow, merchantReturnDays 30); Monthly Pass and
+ *   the $0 free tier = MerchantReturnNotPermitted; shipping = 0 USD digital.
  * - No review / aggregateRating anywhere — no real data (03 / open-items).
  * - FAQPage is generated from the page's own frozen FAQ markup.
  */
@@ -74,6 +78,29 @@ export function breadcrumbList(opts: { route: string; name: string }): Record<st
   };
 }
 
+/* ---------------- Digital-delivery offer mixins (OD-11, 2026-12-03) -------- */
+
+/** shippingDetails: digital delivery — nothing is shipped, 0 USD. */
+function digitalShipping(): Record<string, unknown> {
+  return {
+    '@type': 'OfferShippingDetails',
+    shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'USD' },
+  };
+}
+
+/** hasMerchantReturnPolicy: category must mirror /refund/ terms verbatim. */
+function returnPolicy(returnWindowDays: number | null): Record<string, unknown> {
+  return {
+    '@type': 'MerchantReturnPolicy',
+    applicableCountry: 'US',
+    returnPolicyCategory:
+      returnWindowDays === null
+        ? 'https://schema.org/MerchantReturnNotPermitted'
+        : 'https://schema.org/MerchantReturnFiniteReturnWindow',
+    ...(returnWindowDays === null ? {} : { merchantReturnDays: returnWindowDays }),
+  };
+}
+
 /* ---------------- SoftwareApplication (tool pages) ---------------- */
 
 export function softwareApplication(opts: {
@@ -98,6 +125,9 @@ export function softwareApplication(opts: {
       price: '0',
       priceCurrency: 'USD',
       description: 'Free tier: 10 conversions per day, full quality, no watermark.',
+      // $0 free tier: nothing to return (OD-11; mirrors /refund/ scope)
+      hasMerchantReturnPolicy: returnPolicy(null),
+      shippingDetails: digitalShipping(),
     },
   };
 }
@@ -148,7 +178,7 @@ export function webPage(opts: { name: string; url: string; description: string }
 
 /* ---------------- Product + Offers (pricing, open-items #6) ---------------- */
 
-function offer(name: string, price: string, summary: string): Record<string, unknown> {
+function offer(name: string, price: string, summary: string, returnWindowDays: number | null): Record<string, unknown> {
   return {
     '@type': 'Offer',
     name,
@@ -158,6 +188,9 @@ function offer(name: string, price: string, summary: string): Record<string, unk
     url: `${SITE_URL}/pricing/`,
     itemCondition: 'https://schema.org/NewCondition',
     description: summary,
+    // OD-11: per-offer return policy mirrors /refund/ verbatim; digital 0-USD shipping
+    hasMerchantReturnPolicy: returnPolicy(returnWindowDays),
+    shippingDetails: digitalShipping(),
   };
 }
 
@@ -171,10 +204,12 @@ export function pricingProduct(): Record<string, unknown> {
     image: [DEFAULT_IMAGE],
     brand: { '@type': 'Brand', name: SITE_NAME },
     offers: [
-      offer('CleanPaths Pro — one-time license', '59', 'No daily cap, works offline after activation, AI HD rescue included. One-time payment.'),
-      offer('Batch Pack add-on', '29', 'One-time add-on for high-volume conversion sessions.'),
-      offer('Precision Pack add-on', '29', 'One-time add-on for maximum-detail tracing presets.'),
-      offer('Monthly Pass', '10', 'Monthly access, credits toward the one-time purchase.'),
+      // one-time purchases: /refund/ 30-day no-questions-asked full refund
+      offer('CleanPaths Pro — one-time license', '59', 'No daily cap, works offline after activation, AI HD rescue included. One-time payment.', 30),
+      offer('Batch Pack add-on', '29', 'One-time add-on for high-volume conversion sessions.', 30),
+      offer('Precision Pack add-on', '29', 'One-time add-on for maximum-detail tracing presets.', 30),
+      // Monthly Pass: current billing month is non-refundable (/refund/)
+      offer('Monthly Pass', '10', 'Monthly access, credits toward the one-time purchase.', null),
     ],
   };
 }

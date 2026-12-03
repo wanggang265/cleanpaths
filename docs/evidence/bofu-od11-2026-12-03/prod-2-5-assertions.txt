@@ -1,0 +1,29 @@
+=== 断言 2: 四页 H1 pin 原串幸存 + PT 页零波及 ===
+2
+2
+2
+2
+--- PT 抽样 /pt/jpg-para-dxf/ (title 应为 PT 原串)
+<title>JPG para DXF — Conversor Grátis, sem Upload</title>
+
+=== 断言 3: pricing 渲染态 schema offers 新字段 ===
+offer 59 https://schema.org/MerchantReturnFiniteReturnWindow 30 {'@type': 'MonetaryAmount', 'value': '0', 'currency': 'USD'}
+offer 29 https://schema.org/MerchantReturnFiniteReturnWindow 30 {'@type': 'MonetaryAmount', 'value': '0', 'currency': 'USD'}
+offer 29 https://schema.org/MerchantReturnFiniteReturnWindow 30 {'@type': 'MonetaryAmount', 'value': '0', 'currency': 'USD'}
+offer 10 https://schema.org/MerchantReturnNotPermitted None {'@type': 'MonetaryAmount', 'value': '0', 'currency': 'USD'}
+--- 工具页 svg-to-jpg 免费 offer
+offer 0 https://schema.org/MerchantReturnNotPermitted {'@type': 'MonetaryAmount', 'value': '0', 'currency': 'USD'}
+
+=== 断言 4: SSR 开标签计数 after ===
+/ => 2
+/pricing/ => 3
+/svg-to-jpg/ => 3
+
+=== 断言 5: 静态资源 200 + MIME ===
+HTTP/2 200 
+content-type: image/png
+content-length: 1197
+x-content-type-options: nosniff
+HTTP/2 200 
+content-type: application/manifest+json
+x-content-type-options: nosniff

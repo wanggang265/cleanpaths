@@ -1,0 +1,36 @@
+== /
+link: <https://static.cloudflareinsights.com/beacon.min.js>; as=script; rel=preload, <https://www.googletagmanager.com/gtag/js?id=G-9T8XY5EB0Y>; as=script; rel=preload
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JSpqZ66gzM5nXqPLY1oSzbB1ueVNOF42w0YJxO3IcK47XzGbfgnBaeGeO2Lc48mQvKRZJQZXLp08jHX1HBpo9PLGm4FFAafsVygNg3tYNtl5T4b34H%2FIW3ETYyVuEh6U"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cache-control: public, max-age=0, must-revalidate
+link: <https://static.cloudflareinsights.com/beacon.min.js>; rel="preload"; as=script, <https://www.googletagmanager.com/gtag/js?id=G-9T8XY5EB0Y>; rel="preload"; as=script
+strict-transport-security: max-age=2592000
+age: 288
+cf-cache-status: HIT
+raw(no-decompress)=2 compressed=2
+== /pricing/
+link: <https://static.cloudflareinsights.com/beacon.min.js>; as=script; rel=preload, <https://www.googletagmanager.com/gtag/js?id=G-9T8XY5EB0Y>; as=script; rel=preload
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4ijZC4%2BbxqiFzJkZ5DNTDCxjBGQXWZ3qHuHdQQma3SPyHvrRhdYQQAbXNG%2FSo2pf4uE03olDMGr66%2FWDh9zew4YhZ6SLNlNKh%2F2QTsffS8E1sOnP5FL0Jk1HYvhJBogC"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cache-control: public, max-age=0, must-revalidate
+link: <https://static.cloudflareinsights.com/beacon.min.js>; rel="preload"; as=script, <https://www.googletagmanager.com/gtag/js?id=G-9T8XY5EB0Y>; rel="preload"; as=script
+strict-transport-security: max-age=2592000
+age: 10
+cf-cache-status: HIT
+raw(no-decompress)=3 compressed=3
+== /svg-to-jpg/
+link: <https://static.cloudflareinsights.com/beacon.min.js>; as=script; rel=preload, <https://www.googletagmanager.com/gtag/js?id=G-9T8XY5EB0Y>; as=script; rel=preload
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=x0QwDB0l3B9WNEx1YW4rYJhad814DzzAbwK8c2SpAGlVOi98i0groc9Y24kyh6CcSejBrc0DMkM4Cb8%2FiNQwWFt%2FF9TqVHn4tGAV5K63pn2DOkp4n1IeyHrNFOtl6Ufn"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cache-control: public, max-age=0, must-revalidate
+link: <https://static.cloudflareinsights.com/beacon.min.js>; rel="preload"; as=script, <https://www.googletagmanager.com/gtag/js?id=G-9T8XY5EB0Y>; rel="preload"; as=script
+strict-transport-security: max-age=2592000
+age: 10
+cf-cache-status: HIT
+raw(no-decompress)=3 compressed=3

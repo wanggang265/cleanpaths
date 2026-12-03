@@ -1,0 +1,13 @@
+=== 生产断言 1: 四页 title + meta description = 冻结串逐字 ===
+--- /cloudconvert-alternative/
+<title>Free CloudConvert Alternative — Cut-Ready DXF, No Upload</title>
+<meta name="description" content="Switching from CloudConvert? CleanPaths turns images into cut-ready DXF in your browser — free tier, no upload, no account. R2000 + R12 DXF."
+--- /convertio-alternative/
+<title>Free Convertio Alternative — Cut-Ready DXF, No Upload</title>
+<meta name="description" content="Convertio converts 300+ formats on its servers. CleanPaths makes cut-ready DXF from your images right in the browser — free to start, nothing uploaded."
+--- /vectorizer-ai-alternative/
+<title>Vectorizer.ai Alternative With Cut-Ready DXF Export — Free</title>
+<meta name="description" content="Vectorizer.ai outputs vectors; CleanPaths outputs cut files: R2000 + R12 DXF, color-separated paths, bad-image cleanup. In-browser, free to start."
+--- /vector-magic-alternative/
+<title>Vector Magic Alternative — Free DXF Exports, No Signup</title>
+<meta name="description" content="Vector Magic needs desktop installs. CleanPaths runs in your browser and exports cut-ready DXF (R2000/R12) — free tier, no upload, no signup."
