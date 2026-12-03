@@ -31,7 +31,14 @@
 
 - **SEO 批（2026-12-01，chuangkou，EN hreflang 补全 + 全局 Schema 已落站+线上实证，待核销）**：commit 96e8342（14 files +79/-17：11 个 EN page.tsx metadata + PageShell/ToolPage/schema.ts，可见文案/样式/组件结构零改动）+ wrangler deploy（deploy.sh，token 源=api-token.pages 项目惯例，工单写的 api-token 缺 Pages 权限系已知坑）→ deployment 88b0a4d0。①T1：11 页线上 curl 全过——首页 3 标签（en 自指+pt-BR→/pt/+x-default），其余 10 页 en 自指+x-default（sitemap 17 PT URL 逐一核对，10 页无 PT 对应故不自造 PT URL）；回归 3 完好 EN 工具页 3 标签无损。②T2：全局 Organization/WebSite 经 PageShell SSR 注入全站共享（首页 2 块/内页 3 块并存）；BreadcrumbList（CleanPaths › 当前页，冻结 title 为 name）11 内页线上全过，首页//pt//法律页正确缺席；未按旧审计报告误报执行（JSON-LD SSR 化、PT hreflang 未触碰）。③T3：5 页 FAQ 可见 vs schema 计数+文案逐条一致，零修复。④注：部署后 ~1min 首页裸 URL 曾见旧缓存条目（CF R1 HTML 300s TTL 预期过渡窗），cache-bust+稳定态复测证实新版生效。证据：`docs/evidence/seo-hreflang-schema-2026-12-01/prod-verification.md`。核销权 zhongshu。**✅ 核销 PASS（2026-12-01，zhongshu 独立复测全过）**：git HEAD==origin/main==adaa854（96e8342 实现在案，工作区 clean）；生产 curl 复测——`/` hreflang 3/3（en 自指+pt-BR→/pt/+x-default）、首页 ldjson=2 块含 Organization+WebSite；`/pricing/` hreflang=2（en+x-default，无 PT 对应经 PT sitemap 17 URL 全量核对成立）、ldjson=3 含 BreadcrumbList；回归 `/png-to-dxf/` 3 标签无损且 PT→/pt/png-para-dxf/ 本地化 slug 正确；PT 抽查 `/pt/png-para-dxf/` 零波及（3 hreflang+3 ldjson）；10 页「无 PT 对应」声明经 sitemap 全量对照全部成立；FAQ `/jpg-to-dxf/` 9 summary=2 导航（More tools/☰）+7 FAQ，schema Question=7 逐条一致——chuangkou T3 声明独立证实。token 偏差（api-token.pages）裁定=接受，项目惯例先例在案。
 
-（OI-7 之外的 OPEN 项：无——账面其余清零，2026-11-25 起数据观察期并行不冲突。）
+### OI-8 logo-to-dxf 建页挂起 + DFS 账户失效阻塞（2026-12-03 建，boss 裁 A）
+- 触发：BOFU 扩页提案 #4（/logo-to-dxf/ 用例页）前置审计（红线：扩页先 content-gap-audit，wangduoyu 执行）
+- 审计证据（2026-12-03）：①GSC 内部信号=仅 1 查询「convert logo to dxf」6 展示/月排名 94（远低于 500 展示门槛）②外部 volume/KD/allintitle **缺失**——DataForSEO 全端点 40400（连 /v3/app/user_data 账户探针都拒；env 凭证值干净、网关应答格式正常 → 判账户侧失效，欠费/订阅取消，**boss 侧代办：登录 app.dataforseo.com 查 Billing/订阅**）③竞品 convertio（6.4 万页全格式矩阵）+ vectorizer.ai（png/jpg/gif/bmp/webp-to-dxf 全做）均无 logo→dxf 专页=中性（格式型竞品不做用例词页属常态，非强信号）
+- boss 裁 A（2026-12-03 聊天原句「A」）：暂停建页，5 问链 Q1 现证据不过，不建独立工具页
+- **复活条件**：DFS 账户修复补齐 volume 后复裁——volume <100 毙（Q1 硬闸门）；≥500 且 allintitle 比例过关 → 降级为**切片页**提案（复用母页引擎，同 /for/cricut-sellers 模式）再走派工
+- 连带：DFS 失效卡所有关键词侦察（不止本项）；logo 语境现状维持母页卡2 + OD-12 FAQ13 不变
+
+（OI-7/OI-8 之外的 OPEN 项：无——账面其余清零，2026-11-25 起数据观察期并行不冲突。）
 
 ## DONE
 
