@@ -502,6 +502,15 @@ def main():
     for _s, _short in {"png-to-dxf": "PNG para DXF", "jpg-to-dxf": "JPG para DXF",
                        "svg-to-dxf-converter": "SVG para DXF"}.items():
         SENTINELS.setdefault(_s, []).append(f"Versão em português: {_short} →")
+    # ---- 12-03 bseg3-deepen: svg-to-jpg use-case section + FAQ x2 (PROMPT_chuangkou_2026-12-03_bseg3-deepen; presence pins) ----
+    SENTINELS["svg-to-jpg"].extend([
+        "What do people actually use SVG to JPG for?",  # SVG2JPG_USECASE_H2
+        "Marketplace listing photos and Print Then Cut sheets",  # SVG2JPG_USE1_H3
+        "Printable templates and hand-cut stencils",  # SVG2JPG_USE2_H3
+        "Docs, email and slides",  # SVG2JPG_USE3_H3
+        "Will the JPG work for Cricut Print Then Cut?",  # SVG2JPG_FAQ6_Q
+        "Can I turn the JPG back into SVG or DXF?",  # SVG2JPG_FAQ7_Q
+    ])
     for slug, sents in SENTINELS.items():
         t = strip(read(slug))
         texts[slug] = t

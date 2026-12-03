@@ -91,7 +91,7 @@ export const mainHtml = `<section class="hero matgrid">
 <section class="section">
   <div class="wrap">
     <!-- PHOTO2DXF_GRAPHIC_H2 --><h2>Is your photo actually a graphic?</h2>
-    <!-- PHOTO2DXF_GRAPHIC_P --><p style="margin-top:12px;max-width:62em;color:var(--ink-2)">There's a useful difference between a photo OF a graphic and a photo of a scene. A phone shot of a logo, a sign or a printed design has flat colors underneath the camera noise — the cleanup pipeline removes that noise before tracing, and the output is designed to be cut-ready. That's also exactly what our <a href="/jpg-to-dxf/">JPG to DXF converter</a> is built around. A photo of your dog has no flat colors to recover — it becomes posterized art instead. Both are worth doing. They're just different results, and this page tells you which one you're holding.</p>
+    <!-- PHOTO2DXF_GRAPHIC_P --><p style="margin-top:12px;max-width:62em;color:var(--ink-2)">There's a useful difference between a photo OF a graphic and a photo of a scene. A phone shot of a logo, a sign or a printed design has flat colors underneath the camera noise — the cleanup pipeline removes that noise before tracing, and the output is designed to be cut-ready. That's also exactly what our <a href="/jpg-to-dxf/">JPG to DXF converter</a> is built around. A photo of your dog has no flat colors to recover — it becomes posterized art instead. Both are worth doing. They're just different results, and this page tells you which one you're holding.</p><p style="margin-top:8px">A graphic saved as .jpeg still traces the same way — the <a href="/jpeg-to-dxf/">JPEG to DXF converter</a> runs the identical cleanup on that extension.</p>
   </div>
 </section>
 <section class="section section--alt">

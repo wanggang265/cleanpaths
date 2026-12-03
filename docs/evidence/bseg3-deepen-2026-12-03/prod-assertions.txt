@@ -1,0 +1,32 @@
+PASS A.raw==art H2-usecase  [raw=2 art=2]
+PASS A.body H2-usecase x1  [1]
+PASS A.body h3 Marketplace listing photos a x1  [1]
+PASS A.body h3 Printable templates and hand x1  [1]
+PASS A.body h3 Docs, email and slides x1  [1]
+PASS A.body details x7  [7]
+PASS A.body FAQ6 full-form x1
+PASS A.body FAQ7 full-form x1
+PASS A.schema Question==7 raw==art  [raw=7 art=7]
+PASS A.body cricut link x2  [2]
+PASS A.body anchor Cricut sellers' guide x2  [0+2]
+PASS B1 cricut->svg full form x1  [1]
+PASS B2 jpg->jpeg full form x1  [1]
+PASS B3 jpeg->photo full form x1  [1]
+PASS B4 photo->jpeg full form x1  [1]
+PASS B1 sentence
+PASS B2 sentence
+PASS B3 sentence
+PASS B4 sentence
+PASS C.raw==art svg-to-jpg  [len 73968/73968]
+PASS C.raw==art for-cricut-sellers  [len 68784/68784]
+PASS C.raw==art jpg-to-dxf  [len 72993/72993]
+PASS C.raw==art jpeg-to-dxf  [len 78650/78650]
+PASS C.raw==art photo-to-dxf  [len 76487/76487]
+PASS D.PT zero EN strings
+PASS D.PT details count==5 intact  [5]
+PASS E.jpg PT-pair link intact
+PASS E.jpeg SAMEFMT section intact
+PASS home 200 + content marker
+PASS feedback reachable(400=functions online)
+
+RESULT: ALL PASS
