@@ -1,0 +1,47 @@
+# links-baseline.txt — P0 content batch 2026-12-04 (OI-9 Wave1) 改前基线
+# captured_at: 2026-12-03T22:54:39.412971 (pre-change, zero edits made)
+# HEAD: fec4080e18feee3f5df2057353dbdcda5e829e5d
+# 层级说明: 页面正文真源=design-source/pages/<slug>/code.html (seal 51-file manifest);
+#   src/content/pages/<slug>.ts 为 GENERATED (npm run extract), 二者本批改动前一致。
+# 共享导航/页脚在每个 code.html 内重复出现 (site-header/site-footer 模板)。
+
+## A. 三页 href 计数 + 首页 (工单 T3 要求)
+### png-to-dxf-for-laser-cutting
+- code.html <main> hrefs: 7 | full-file hrefs: 54
+- code.html hrefs -> png-to-dxf-for-laser-cutting: 0 (main) / 0 (full)
+- generated .ts hrefs: 7 | -> png-to-dxf-for-laser-cutting: 0
+### png-to-dxf
+- code.html <main> hrefs: 11 | full-file hrefs: 56
+- code.html hrefs -> png-to-dxf-for-laser-cutting: 3 (main) / 3 (full)
+- generated .ts hrefs: 11 | -> png-to-dxf-for-laser-cutting: 3
+### svg-to-jpg
+- code.html <main> hrefs: 14 | full-file hrefs: 59
+- code.html hrefs -> png-to-dxf-for-laser-cutting: 0 (main) / 0 (full)
+- generated .ts hrefs: 14 | -> png-to-dxf-for-laser-cutting: 0
+### home
+- code.html <main> hrefs: 18 | full-file hrefs: 63
+- code.html hrefs -> png-to-dxf-for-laser-cutting: 0 (main) / 0 (full)
+- generated .ts hrefs: 18 | -> png-to-dxf-for-laser-cutting: 0
+
+## B. 首页对 laser=0 证据 (工单 T3 要求)
+$ grep -c 'png-to-dxf-for-laser-cutting' design-source/pages/home/code.html -> 0
+$ grep -c 'png-to-dxf-for-laser-cutting' src/content/pages/home.ts -> 0
+-> 首页对 laser 页 0 href（对照: 首页对母页 /png-to-dxf/ 4 链, 见账本 OI-9 现状侦察）= 最大内链缺口, Wave2 C4 修复项
+
+
+## D. svg-to-png 页既有 svg-to-jpg 链接形态说明 (2 链均非正文 contextual)
+- 1x main 内 'More converters' 裸卡片链接 (非段落内锚文本)
+- 1x footer 工具列表 (导航位)
+## C. /svg-to-jpg/ 全站入链现状 (Wave1 T2 改前; 深度感知+绝对路径双形态扫描)
+EN 站 code.html 全 33 页: 每页 nav/footer=1 (共享页脚工具列表=导航位)。
+main 级非零页:
+- pt-svg-para-jpg: main=2 (PT 页正文级, href="../svg-to-jpg/code.html" x2)
+- svg-to-png: main=1 (main 内 'More converters' 裸卡片链接, 非段落 prose 锚文本) + footer=1
+- for-cricut-sellers: main=1 (正文 contextual prose 链, href="/svg-to-jpg/" 绝对路径形态, extractor 不改写) + footer=1
+- 其余 30 页: main=0
+汇总: main 级合计=4, nav/footer 级合计=33 (含 SiteFooter.tsx 单引号数组项 '/svg-to-jpg/' 1)
+=> EN 工具页正文 prose contextual 入链=0 处 = Wave1 T2 真缺口, 本批补 2 处
+
+## D. svg-to-png 页既有 svg-to-jpg 链接形态说明 (2 链均非正文 contextual)
+- 1x main 内 'More converters' 裸卡片链接 (非段落内锚文本)
+- 1x footer 工具列表 (导航位)
