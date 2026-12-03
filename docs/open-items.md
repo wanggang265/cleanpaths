@@ -180,7 +180,7 @@
 - 顺手捞到真实小尾巴（P2 搭车批，不单开）：/apple-touch-icon.png 与 /site.webmanifest 404（浏览器自动请求的标准资源；favicon.ico/robots.txt/sitemap.xml 均 200 正常）——下次任何需要部署的批次顺带补两文件
 - 教训入档：UA 可伪造，真伪浏览器判定以路径行为为准（打 /.env 的"Chrome"是假的）；未来分诊勿以 UA 字符串单独定性流量来源
 
-### OD-11 结构化数据 P3 补齐批（2026-12-03 登记，boss GO，随下次扩页批次搭车，未开工）
+### OD-11 结构化数据 P3 补齐批（2026-12-03 登记，boss GO，已派工执行中）
 - 输入：boss 12-03 GSC 警告通报「offers 缺 hasMerchantReturnPolicy/shippingDetails，P3 并入扩页批次」；wangduoyu 改前核对（只读侦察）完毕后 boss「同意」搭车修 SSR 断点
 - 归属修正（实测）：警告实体非首页——首页 raw HTML 无 offers；实体在 ①工具页 SoftwareApplication 免费 offers（schema.ts L96）②pricing Product 付费 offers×4（L173）；builder 级一处修全站生效
 - 修法（Terms 核对已毕，boss 红线「returnPolicyCategory 与 Terms 一致」满足）：一次性 offers（$59/$29/$29）→ MerchantReturnFiniteReturnWindow + merchantReturnDays=30（/refund/ 30 天全退条款）；Monthly Pass（$10，当月不可退）+ 免费层 $0 offers → MerchantReturnNotPermitted；shippingDetails=shippingRate 0 USD（与「Digital delivery — nothing is shipped」文案语义一致）
