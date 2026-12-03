@@ -1,0 +1,29 @@
+{
+ "desktop": {
+  "h2Present": true,
+  "cards": 3,
+  "cardWidthsUniform": true,
+  "cardWidth": 341,
+  "cardOverflow": false,
+  "h3Count": 3,
+  "faqCount": 7,
+  "faqOverflow": false,
+  "horizScrollbar": false
+ },
+ "mobile": {
+  "horizScrollbar": false,
+  "scrollW": 390,
+  "cardMinWidth": 358,
+  "cardsStacked": true,
+  "faqCount": 7,
+  "faqOverflow": false
+ },
+ "cricut": {
+  "sentenceP": true,
+  "display": "block",
+  "inSection": true,
+  "linkN": 1,
+  "linkHref": "/svg-to-jpg/",
+  "horizScrollbar": false
+ }
+}

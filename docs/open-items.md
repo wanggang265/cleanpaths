@@ -201,3 +201,7 @@
 - 观察：母页排名 73 → 复评挂下次 GSC 导出复盘（预估 2-3 周数据面可见）；点击是否从 0 启动同口径对照
 - 待裁决（chuangkou 建议）：docs/deployment-manifest.md 补建——单 Pages 项目、deploy.sh 自洽，督办初判低优先级，随下批部署类工单顺带或否决，boss 裁
 - ✅ 12-03 boss 裁「补」当日完成：docs/deployment-manifest.md 首建（字段=skill 拓扑速查 2026-10-27 实证 + 9109 token env/curl 截断/visual 重锚三教训合并；Functions bindings 未声明状态如实标注），commit 见本行后
+
+### PT 债登记：svg-to-jpg EN 深化未跟随 PT（2026-12-03，chuangkou 按 bseg3-deepen 工单护栏登记，防债回归）
+- bseg3-deepen 批（svg-to-jpg Use cases grid-3 + FAQ 5→7 + audit pin +6 + 全站四条入链 L1-L4）已上生产（deployment 25e191d8）；PT 对应页 `pt-svg-para-jpg`（/pt/svg-para-jpg/）不在本批授权域零改动——生产负向断言过（details=5 不变、无 EN 新串），与 png2dxf-deepen 批「PT 跟随批记债」同口径
+- 跟随批待派：PT 页是否同款深化由总控裁决；派单前本条保持 OPEN 防债回归

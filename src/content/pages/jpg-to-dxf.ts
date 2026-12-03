@@ -103,6 +103,6 @@ export const mainHtml = `<section class="hero matgrid">
   <div class="wrap">
     <h2>The blurry JPG is not the problem. Waiting to fix it is.</h2>
     <a class="btn btn--primary btn--lg" href="#convert">Convert JPG free now</a>
-    <p class="sub" style="margin-top:16px"><a href="/pt/jpg-para-dxf/">Versão em português: JPG para DXF →</a></p>
+    <p class="sub" style="margin-top:16px"><a href="/pt/jpg-para-dxf/">Versão em português: JPG para DXF →</a></p> <p style="margin-top:8px">Working from a .jpeg file? Same flow, same on-device processing — the <a href="/jpeg-to-dxf/">JPEG to DXF converter</a> accepts the extension natively.</p>
   </div>
 </section>`;
