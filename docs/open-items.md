@@ -180,11 +180,13 @@
 - 顺手捞到真实小尾巴（P2 搭车批，不单开）：/apple-touch-icon.png 与 /site.webmanifest 404（浏览器自动请求的标准资源；favicon.ico/robots.txt/sitemap.xml 均 200 正常）——下次任何需要部署的批次顺带补两文件
 - 教训入档：UA 可伪造，真伪浏览器判定以路径行为为准（打 /.env 的"Chrome"是假的）；未来分诊勿以 UA 字符串单独定性流量来源
 
-### OD-11 结构化数据 P3 补齐批（2026-12-03 登记，boss GO，已派工执行中）
+### OD-11 结构化数据 P3 补齐批（2026-12-03 登记，boss GO，当日派工执行+核销 PASS，GSC 消账观察中）
 - 输入：boss 12-03 GSC 警告通报「offers 缺 hasMerchantReturnPolicy/shippingDetails，P3 并入扩页批次」；wangduoyu 改前核对（只读侦察）完毕后 boss「同意」搭车修 SSR 断点
 - 归属修正（实测）：警告实体非首页——首页 raw HTML 无 offers；实体在 ①工具页 SoftwareApplication 免费 offers（schema.ts L96）②pricing Product 付费 offers×4（L173）；builder 级一处修全站生效
 - 修法（Terms 核对已毕，boss 红线「returnPolicyCategory 与 Terms 一致」满足）：一次性 offers（$59/$29/$29）→ MerchantReturnFiniteReturnWindow + merchantReturnDays=30（/refund/ 30 天全退条款）；Monthly Pass（$10，当月不可退）+ 免费层 $0 offers → MerchantReturnNotPermitted；shippingDetails=shippingRate 0 USD（与「Digital delivery — nothing is shipped」文案语义一致）
 - ⚠️ 裁定翻转记档：schema.ts L6-7 注释系 2026-11 audit ruling「Offers carry NO hasMerchantReturnPolicy/shippingDetails」，本批依 boss 12-03 裁决推翻之；执行时须同步改写该注释，防未来 agent 按旧裁定「纠正回去」
 - ⚠️ 搭车项（SSR 断点，boss 同意）：实测 raw HTML JSON-LD 首页=0、pricing=0、svg-to-jpg=1（仅 RSC flight 数据，靠客户端 hydration 补插）；schema.ts L42 注释宣称「SSR-injected in PageShell so each raw HTML carries them」与实测矛盾；GSC 渲染后可见故有警告，但非 JS 消费者（AITDK SSR 检测等）见零 schema——执行方须定位注入断点一并修，验收含 raw HTML JSON-LD 计数恢复
 - ⚠️ 12-01 SEO 批核销口径缺陷记档：该轮「首页 ldjson=2 块/pricing ldjson=3 块」系纯子串计数（= RSC flight 引用数，非真实 `<script type="application/ld+json">` 开标签，实数 0/0）——SSR 注入声明当时的核销即未闭环。执行方定位断点时须区分「从未生效」vs「后续批次回归」两种可能；验收口径一律以真实开标签计数为准（同「已存在≠生效」教训同型）
+- ✅ 12-03 核销更正（督办独立复测定谳，原判撤销）：上两条 ⚠️ 记档系督办测量假象——改前部署别名 342d23cf 文件级实测 raw 开标签首页=2/pricing=3/svg-to-jpg=3，与改后 7d1831fa 逐一相同，**SSR 自始未断**，12-01 核销「2 块/3 块」口径正确。假象根因=①curl 大页 HTML 经 terminal stdout 50KB 截断（schema 标签居 82KB 页尾被切；svg 页标签位靠前故「幸存」1 个）②grep -c 数行不数次复发（单行 HTML 恒 ≤1，grep -o|wc -l 才是次数）。执行方「br 压缩假象」结论对、机制解释错（plain 请求 enc=identity 与 br 无关）。教训：大页测量必须 curl -o 落盘后 grep；结论落账前先做文件级复测
+- ✅ 核销 PASS（2026-12-03，wangduoyu 独立复测，生产 cleanpaths.io 口径）：任务 A 四页冻结串 title/desc 逐字 ✓ + H1 pin 四串幸存 ✓ + PT 页 jpg-para-dxf title 零波及 ✓；任务 B schema 生产渲染实证——pricing 4 offers 全带 MerchantReturnPolicy+OfferShippingDetails（$59/$29/$29=FiniteReturnWindow+merchantReturnDays:"30" ×3、Monthly=NotPermitted ×1；raw 计数含 flight 转义副本 ×2 已折算核对）、工具页免费 offers=NotPermitted+shippingDetails ✓、schema.ts 头 2026-11 旧裁定注释已改写 ✓、SSR 断点=无断点零代码改动（诊断报告 ssr-diagnosis.md 在证据目录）；任务 C apple-touch-icon.png 200 image/png + site.webmanifest 200 application/manifest+json ✓；commit 749fb05（22 文件全在本批域，零 PT/零 shell）、npm run gate 全绿、truth-seal receipt 在案、deployment 7d1831fa。验收口径勘误：工单「subscription 全局零命中」系督办写宽——audit.py L1042 实规=仅否定式/FAQ 问句/竞品事实陈述允许，页面命中均为「No subscriptions.」否定式合规；新 title/meta 串本身零 subscription ✓。GSC 富结果两警告消账留数据面观察（挂 12-05 cron 检查点）
 - 验收口径：①GSC 富结果两警告消账（渲染态）②raw HTML JSON-LD 计数恢复且与页面 schema 构成一致③returnPolicyCategory 与 /refund/ 条款逐字对齐④audit pin 补齐⑤随扩页批次 gate 全绿
