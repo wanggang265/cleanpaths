@@ -1,0 +1,1 @@
+{"result":{"id":"security_header","modified_on":"2026-11-27T14:12:41.720657Z","value":{"strict_transport_security":{"enabled":true,"max_age":2592000,"include_subdomains":false,"preload":false,"nosniff":false}},"editable":true},"success":true,"errors":[],"messages":[]}
