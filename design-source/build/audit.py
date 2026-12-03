@@ -81,6 +81,13 @@ SENTINELS = {
    "How do I open a DXF file in LightBurn?",
    "Why is my DXF the wrong scale in LightBurn?",
    "Why won't my DXF file open in LightBurn?",
+   # ---- 12-03 png2dxf-deepen batch: use-case section + FAQ x2 (PROMPT_chuangkou_2026-12-03_png2dxf-deepen; pins = frozen-string presence) ----
+   "What are people actually cutting with a PNG to DXF converter?",  # PNG2DXF_USECASE_H2
+   "Laser cutting and CNC: artwork to a test cut",  # PNG2DXF_USE1_H3
+   "Logo cutting: vinyl, stencils and sign work",  # PNG2DXF_USE2_H3
+   "Embroidery? You probably want SVG, not DXF",  # PNG2DXF_USE3_H3
+   "Can I convert a PNG logo to DXF for laser cutting?",  # PNG2DXF_FAQ13_Q
+   "Is a DXF useful for embroidery?",  # PNG2DXF_FAQ14_Q
  ],
  "jpg-to-dxf": [
    "JPG to DXF — Turn Client Photos of Logos into Cut Files",
