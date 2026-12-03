@@ -49,7 +49,9 @@
 - **派单（2026-12-04，转发即 GO）**：①wenshu copy 包 C1-C4（母页 FAQ 补缺/laser 深化段 300-500 词+H2 改串/svg 深化段 300-500 词/首页 contextual link 句），truth-seal 双写+pin ②chilun 落位 Wave1（svg 入链 1-2 处+改前基线留证）→ Wave2（C1-C4 逐字落位+H2 归一+gate+deploy+生产探针）
 - **KPI 口径（基线锚=docs/gsc-baseline-2026-12-03/ commit 2fe7ebf）**：母页 4 周 rank 73→≤55、曝光 289→≥400、点击 1→≥4（CTR≥1%）；laser 页 4 周 rank 33→≤25、曝光 104→≥200、点击 0→≥3（CTR≥1.5%）；svg 页 ≥1 子词进 top10、曝光 169→≥250、点击 0→≥5；gif 6 周 rank 75→≤60、点击 ≥2（01-16 判）；护栏=CTR 破 1% 而排名不进 ≤50 → 转内链/外链不再加内容；复查点 12-18 中检 / 01-02 终判（cron 挂账督办）
 - **Route Contract**：零新页、sitemap/_routes.json/lang 零变化、所有 title 不动（jfif 已完成免动）；扩页红线不触发（本批纯存量优化）
-- 状态：⏳ 派单已出待 boss 转发；DONE≠核销，督办独立复核
+- **✅ Wave1 核销 PASS（2026-12-04 00:05，督办独立复测）**：commit abe9816（CI Deploy Gate success，run 47133206360）。复测七项全绿：①diff 范围=7 文件零越界（sitemap/_routes/lang/PT/title 零触碰）②两句锚文 src verbatim + 锚文本逐字 "SVG to JPG converter" → /svg-to-jpg/（svg-to-png ALPHA_P 段内 + screenshot-to-svg editable 卡内，均正文 contextual 非 footer）③truth-seal receipt log 逐字对上（authorized_drift=2/changed_files=2/zip 0f24aa33，manifest 73e25441）④基线证据 links-baseline.txt 在位（首页→laser=0 与督办 12-04 侦察一致）⑤生产未部署纪律 ✓（svg-to-png 新句生产 0 命中=上线正确推迟到 T5 单次 deploy）⑥svg-to-dxf-converter 弃用裁定=接受（无 JPG 语境）⑦skill 踩坑回写（canonical 444 需 sudo 同步）=好实践登记
+- **wenshu C1-C4 seal 预审 PASS（2026-12-04 00:05，receipt log 23:00:56，⏳ 尚未 commit/push/报 [DONE]）**：工作树 6 文件未提交态（design-source 4 页 + audit.py +21 行 13 pins + manifest）。预审内容：C4 首页锚句逐字（锚文本 "PNG to DXF for laser cutting" → laser 页，HOME_LASER_LINK_P 正文位）✓；C2 laser 深化段 ~364 词（300-500 带内）+ 重复 H2 "Convert your PNG to DXF now" 已重写 ✓；C1 母页 FAQ15/16 变体覆盖（online/no downloading/installing/free）✓；C3 svg 深化段在位 ✓。**防混 commit 纪律：wenshu 先自行 commit+push+[DONE]，chilun 才可启动 Wave2（extract→落位→gate→deploy→探针）**——两 Agent 工作不得混入同一 commit（P1-5 单独记账先例）
+- 状态：⏳ Wave1 已核销；Wave2 等 wenshu commit+[DONE]（预计分钟级）；生产上线单点=T5 deploy
 
 ## DONE
 
