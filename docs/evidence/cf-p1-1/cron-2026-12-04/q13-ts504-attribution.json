@@ -1,0 +1,168 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   p: httpRequestsAdaptiveGroups(limit: 20,\n     filter: {datetime_geq: $from, datetime_leq: $to, edgeResponseStatus: 504,\n              clientRequestPath_like: \"%/\"}) {\n     count dimensions { clientRequestPath } }\n   d: httpRequestsAdaptiveGroups(limit: 100,\n     filter: {datetime_geq: $from, datetime_leq: $to, edgeResponseStatus: 504,\n              clientRequestPath_like: \"%/\"}) {\n     count dimensions { date } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:04:32Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "d": [
+       {
+        "count": 28,
+        "dimensions": {
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 208,
+        "dimensions": {
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 5,
+        "dimensions": {
+         "date": "2026-12-04"
+        }
+       },
+       {
+        "count": 186,
+        "dimensions": {
+         "date": "2026-12-01"
+        }
+       }
+      ],
+      "p": [
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-svg/"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/pt/"
+        }
+       },
+       {
+        "count": 4,
+        "dimensions": {
+         "clientRequestPath": "/pt/jfif-para-png/"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-dxf-converter/"
+        }
+       },
+       {
+        "count": 26,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-jpg/"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/pt/jfif-para-jpg/"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/image-to-dxf/"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/wp-admin/css/"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/pt/jpg-para-dxf/"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/pt/svg-para-jpg/"
+        }
+       },
+       {
+        "count": 4,
+        "dimensions": {
+         "clientRequestPath": "/pt/gif-para-jpg/"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/wp-admin/css/colors/midnight/"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/pt/bmp-para-jpg/"
+        }
+       },
+       {
+        "count": 5,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-png/"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/pt/jpeg-para-jpg/"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/screenshot-to-svg/"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/pt/svg-para-dxf/"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/pt/png-para-dxf/"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/jpeg-to-jpg/"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/for-cricut-sellers/"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

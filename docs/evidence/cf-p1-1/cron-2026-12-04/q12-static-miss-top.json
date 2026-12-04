@@ -1,0 +1,322 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   m: httpRequestsAdaptiveGroups(limit: 50,\n     filter: {datetime_geq: $from, datetime_leq: $to, cacheStatus: \"miss\",\n              clientRequestPath_like: \"/_next/static%\"}) {\n     count dimensions { clientRequestPath } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:04:32Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "m": [
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/gif-to-jpg/page-307cc3edf32aca02.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/screenshot-to-svg/page-31874c57932fdb7a.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/pt/png-para-dxf/page-5b97f1b30fbf500b.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/pt/jfif-para-jpg/page-9031f6a2206f9a47.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/cloudconvert-alternative/page-f4cec30d7db21238.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/screenshot-to-svg/page-d908e448477b276e.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/for/cricut-sellers/page-40860124f14cb6e1.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/jfif-to-jpg/page-8c7eb11be4b2d9b9.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/pt/bmp-para-jpg/page-038458a0e52bfdfc.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/samples/page-b0bdb7950d96b1b1.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/image"
+        }
+       },
+       {
+        "count": 18,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/1419-b8f49f48dd15a2eb.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/png-to-dxf-for-laser-cutting/page-49848f8833520912.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/page-1d2e82ce3cf7a862.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/webp-to-jpg/page-ac5e7b6b472a1aee.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/png-to-dxf/page-45015120cf31c3cd.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/photo-to-dxf/page-12066ea280c1cfac.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/jfif-to-jpg/page-25c632e8f5f9143e.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/privacy/page-e0405ff1e896e73b.js"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/3017-d6482f89d51fe26e.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/webp-to-png/page-d35d1571807a3b4e.js"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/main-app-7d688d22d0277b50.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/convertio-alternative/page-ce613370abf908fc.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/convertio-alternative/page-a3eec0671189651a.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/pt/webp-para-png/page-8c0e6da7890e2e1f.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/svg-to-dxf-converter/page-3731a07942c2ae2f.js"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/image-to-dxf/page-ffa8a9bcc9fbb1a4.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/svg-to-dxf-converter/page-a9cc0d2d41cf7b29.js"
+        }
+       },
+       {
+        "count": 5,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/page-0bcf113aaa244a5a.js"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/jfif-to-jpg/page-6bc16e7c331000fc.js"
+        }
+       },
+       {
+        "count": 3,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/svg-to-jpg/page-c60088a166c39adf.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/pt/imagem-para-dxf/page-5027307cc86cd726.js"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/polyfills-42372ed130431b0a.js"
+        }
+       },
+       {
+        "count": 5,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/samples/page-e19b0c79911e958d.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/webp-to-jpg/page-5903060dbf9cc626.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/page-8affcaa08251a7af.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/pt/jfif-para-jpg/page-eb4c70fde116dab0.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/vector-magic-alternative/page-a5389913fa1c658b.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/jfif-to-png/page-8fd3abee6c58f520.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/jpg-to-dxf/page-9a490d7a8a1493cd.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/webp-to-svg/page-fa12e5189e2ac43f.js"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/fd9d1056-1f2a79a06dcef285.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/svg-to-jpg/page-d891f0b6149ed28d.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/bmp-to-jpg/page-1df2aa74afd1bcb7.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/pt/jpeg-para-jpg/page-5b50fc1f730d8a7b.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/refund/page-e763a1ecd945a748.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/svg-to-png/page-8e5cb4d45af7970e.js"
+        }
+       },
+       {
+        "count": 1,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/vectorizer-ai-alternative/page-1edd620c5e26f171.js"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/app/vectorizer-ai-alternative/page-5fb56e5a6f210d69.js"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

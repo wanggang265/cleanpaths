@@ -1,0 +1,112 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   p: httpRequestsAdaptiveGroups(limit: 15,\n     filter: {datetime_geq: $from, datetime_leq: $to, clientRequestPath_like: \"%index.txt\"}) {\n     count dimensions { clientRequestPath } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:03:42Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "p": [
+       {
+        "count": 20,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 20,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-png/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/cloudconvert-alternative/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-png/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/terms/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/privacy/index.txt"
+        }
+       },
+       {
+        "count": 20,
+        "dimensions": {
+         "clientRequestPath": "/screenshot-to-svg/index.txt"
+        }
+       },
+       {
+        "count": 20,
+        "dimensions": {
+         "clientRequestPath": "/jpeg-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "clientRequestPath": "/samples/index.txt"
+        }
+       },
+       {
+        "count": 40,
+        "dimensions": {
+         "clientRequestPath": "/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-svg/index.txt"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "clientRequestPath": "/pricing/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/convertio-alternative/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/refund/index.txt"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

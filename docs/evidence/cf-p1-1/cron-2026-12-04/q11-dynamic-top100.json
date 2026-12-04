@@ -1,0 +1,622 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   httpRequestsAdaptiveGroups(limit: 100,\n     filter: {datetime_geq: $from, datetime_leq: $to, cacheStatus: \"dynamic\"},\n     orderBy: [count_DESC]) {\n     count dimensions { clientRequestPath } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:04:32Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "httpRequestsAdaptiveGroups": [
+       {
+        "count": 53,
+        "dimensions": {
+         "clientRequestPath": "/cookies/index.txt"
+        }
+       },
+       {
+        "count": 50,
+        "dimensions": {
+         "clientRequestPath": "/for/cricut-sellers/index.txt"
+        }
+       },
+       {
+        "count": 43,
+        "dimensions": {
+         "clientRequestPath": "/png-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 42,
+        "dimensions": {
+         "clientRequestPath": "/index.txt"
+        }
+       },
+       {
+        "count": 41,
+        "dimensions": {
+         "clientRequestPath": "/for/embroidery/index.txt"
+        }
+       },
+       {
+        "count": 40,
+        "dimensions": {
+         "clientRequestPath": "/samples/index.txt"
+        }
+       },
+       {
+        "count": 40,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-dxf-converter/index.txt"
+        }
+       },
+       {
+        "count": 39,
+        "dimensions": {
+         "clientRequestPath": "/jpg-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 37,
+        "dimensions": {
+         "clientRequestPath": "/pricing/index.txt"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "clientRequestPath": "/api/beacon"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/.env"
+        }
+       },
+       {
+        "count": 15,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 14,
+        "dimensions": {
+         "clientRequestPath": "/photo-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/.gitlab-ci.yml"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/screenshot-to-svg/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/client_secret.json"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-svg/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-png/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/image-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.aws/ecs-task-credentials.json"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.ssh/id_rsa"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.git/config"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.env.anthropic"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.env-dev"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.env.local"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/jpeg-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/vector-magic-alternative/index.txt"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/wp-login.php"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/privacy/index.txt"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/vendor/vectorizer/vectorizer.wasm32-wasi.wasm"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/cloudconvert-alternative/index.txt"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-png/index.txt"
+        }
+       },
+       {
+        "count": 11,
+        "dimensions": {
+         "clientRequestPath": "/jpeg-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/secrets"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/production.sql"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/vectorizer-ai-alternative/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/api/.env"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/k8s/.env"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/.bash_history"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/phpinfo.php"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/bmp-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/.env.preprod"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/appspec.yml"
+        }
+       },
+       {
+        "count": 10,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-png/index.txt"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/.env.old"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/google-credentials.json"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/.env.backup"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/.env.bak"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/convertio-alternative/index.txt"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/aws_credentials"
+        }
+       },
+       {
+        "count": 9,
+        "dimensions": {
+         "clientRequestPath": "/gif-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/.svn/wc.db"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/terms/index.txt"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/.env.local.orig"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/backup.tgz"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/.idea/workspace.xml"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/old/.env"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/.elasticbeanstalk/config.yml"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/register"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/.env.ci"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/aws_config.properties"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/.env.stage"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/aws/.env"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/example.env.txt"
+        }
+       },
+       {
+        "count": 8,
+        "dimensions": {
+         "clientRequestPath": "/_profiler/phpinfo"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.env.email"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-dxf/%E9%87%8D%E5%AE%9A%E5%90%91%E9%94%99%E8%AF%AF"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.git/index"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/v1/.env"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.env.production"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.env.development"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.env.development.local"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/refund/index.txt"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.github/workflows/ci.yml"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.env_hlg"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/wp-config.bak"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/buildspec.yml"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/firebase-debug.log"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/crm/.env"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/livewire/update"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.s3cfg"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/login"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/docker-compose.yml"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/config.yaml"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/lib/.env"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/db.sqlite"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/server-status"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/qa/.env"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/app/etc/env.php"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.git/COMMIT_EDITMSG"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/.env.vercel"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "clientRequestPath": "/actuator/heapdump"
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "clientRequestPath": "/config/.env"
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "clientRequestPath": "/credentials.yaml"
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "clientRequestPath": "/credentials.json"
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "clientRequestPath": "/.config/gcloud/access_tokens.db"
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "clientRequestPath": "/.pgpass"
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "clientRequestPath": "/core"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}
