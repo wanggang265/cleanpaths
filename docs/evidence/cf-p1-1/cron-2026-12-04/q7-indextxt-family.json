@@ -1,0 +1,42 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   t: httpRequestsAdaptiveGroups(limit: 100,\n     filter: {datetime_geq: $from, datetime_leq: $to, clientRequestPath_like: \"%index.txt\"}) {\n     count dimensions { cacheStatus } }\n   s: httpRequestsAdaptiveGroups(limit: 100,\n     filter: {datetime_geq: $from, datetime_leq: $to, clientRequestPath_like: \"%index.txt\"}) {\n     count dimensions { edgeResponseStatus } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:03:42Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "s": [
+       {
+        "count": 85,
+        "dimensions": {
+         "edgeResponseStatus": 304
+        }
+       },
+       {
+        "count": 535,
+        "dimensions": {
+         "edgeResponseStatus": 200
+        }
+       }
+      ],
+      "t": [
+       {
+        "count": 620,
+        "dimensions": {
+         "cacheStatus": "dynamic"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

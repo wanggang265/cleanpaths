@@ -1,0 +1,22 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   h: httpRequestsAdaptiveGroups(limit: 100,\n     filter: {datetime_geq: $from, datetime_leq: $to, clientRequestPath_like: \"%/\",\n              clientRequestPath_nlike: \"/api/%\", clientRequestPath_nlike2: \"/_next/static%\"}) {\n     count dimensions { cacheStatus } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:02:11Z"
+ },
+ "response": {
+  "data": null,
+  "errors": [
+   {
+    "message": "error parsing args for \"httpRequestsAdaptiveGroups\": filter: unknown arg clientRequestPath_nlike",
+    "path": null,
+    "extensions": {
+     "timestamp": "2026-12-04T02:02:26.821045679Z",
+     "ray_id": "a6473a9d6d562c47-SJC"
+    }
+   }
+  ]
+ }
+}

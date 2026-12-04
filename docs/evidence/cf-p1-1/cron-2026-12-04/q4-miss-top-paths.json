@@ -1,0 +1,172 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   m: httpRequestsAdaptiveGroups(limit: 25,\n     filter: {datetime_geq: $from, datetime_leq: $to, cacheStatus: \"miss\"},\n     orderBy: [count_DESC]) {\n     count dimensions { clientRequestPath } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:02:11Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "m": [
+       {
+        "count": 95,
+        "dimensions": {
+         "clientRequestPath": "/"
+        }
+       },
+       {
+        "count": 41,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-jpg/"
+        }
+       },
+       {
+        "count": 35,
+        "dimensions": {
+         "clientRequestPath": "/pricing/"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "clientRequestPath": "/png-to-dxf/"
+        }
+       },
+       {
+        "count": 27,
+        "dimensions": {
+         "clientRequestPath": "/for/cricut-sellers/"
+        }
+       },
+       {
+        "count": 26,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-dxf-converter/"
+        }
+       },
+       {
+        "count": 22,
+        "dimensions": {
+         "clientRequestPath": "/jpeg-to-dxf/"
+        }
+       },
+       {
+        "count": 22,
+        "dimensions": {
+         "clientRequestPath": "/vector-magic-alternative/"
+        }
+       },
+       {
+        "count": 22,
+        "dimensions": {
+         "clientRequestPath": "/gif-to-jpg/"
+        }
+       },
+       {
+        "count": 22,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-svg/"
+        }
+       },
+       {
+        "count": 22,
+        "dimensions": {
+         "clientRequestPath": "/pt/jfif-para-jpg/"
+        }
+       },
+       {
+        "count": 21,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/2972-f1a449330a438744.js"
+        }
+       },
+       {
+        "count": 21,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-png/"
+        }
+       },
+       {
+        "count": 21,
+        "dimensions": {
+         "clientRequestPath": "/bmp-to-jpg/"
+        }
+       },
+       {
+        "count": 21,
+        "dimensions": {
+         "clientRequestPath": "/screenshot-to-svg/"
+        }
+       },
+       {
+        "count": 21,
+        "dimensions": {
+         "clientRequestPath": "/png-to-dxf-for-laser-cutting/"
+        }
+       },
+       {
+        "count": 20,
+        "dimensions": {
+         "clientRequestPath": "/jpeg-to-jpg/"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/samples/"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/convertio-alternative/"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/photo-to-dxf/"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/vectorizer-ai-alternative/"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/3017-d6482f89d51fe26e.js"
+        }
+       },
+       {
+        "count": 18,
+        "dimensions": {
+         "clientRequestPath": "/_next/static/chunks/1419-b8f49f48dd15a2eb.js"
+        }
+       },
+       {
+        "count": 18,
+        "dimensions": {
+         "clientRequestPath": "/jpg-to-dxf/"
+        }
+       },
+       {
+        "count": 18,
+        "dimensions": {
+         "clientRequestPath": "/pt/"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

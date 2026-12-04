@@ -1,0 +1,172 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   d: httpRequestsAdaptiveGroups(limit: 25,\n     filter: {datetime_geq: $from, datetime_leq: $to, cacheStatus: \"dynamic\"},\n     orderBy: [count_DESC]) {\n     count dimensions { clientRequestPath } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:02:11Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "d": [
+       {
+        "count": 53,
+        "dimensions": {
+         "clientRequestPath": "/cookies/index.txt"
+        }
+       },
+       {
+        "count": 50,
+        "dimensions": {
+         "clientRequestPath": "/for/cricut-sellers/index.txt"
+        }
+       },
+       {
+        "count": 43,
+        "dimensions": {
+         "clientRequestPath": "/png-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 42,
+        "dimensions": {
+         "clientRequestPath": "/index.txt"
+        }
+       },
+       {
+        "count": 41,
+        "dimensions": {
+         "clientRequestPath": "/for/embroidery/index.txt"
+        }
+       },
+       {
+        "count": 40,
+        "dimensions": {
+         "clientRequestPath": "/samples/index.txt"
+        }
+       },
+       {
+        "count": 40,
+        "dimensions": {
+         "clientRequestPath": "/svg-to-dxf-converter/index.txt"
+        }
+       },
+       {
+        "count": 39,
+        "dimensions": {
+         "clientRequestPath": "/jpg-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 37,
+        "dimensions": {
+         "clientRequestPath": "/pricing/index.txt"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "clientRequestPath": "/api/beacon"
+        }
+       },
+       {
+        "count": 19,
+        "dimensions": {
+         "clientRequestPath": "/.env"
+        }
+       },
+       {
+        "count": 15,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-jpg/index.txt"
+        }
+       },
+       {
+        "count": 14,
+        "dimensions": {
+         "clientRequestPath": "/photo-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/screenshot-to-svg/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/.gitlab-ci.yml"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-svg/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/client_secret.json"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/jfif-to-png/index.txt"
+        }
+       },
+       {
+        "count": 13,
+        "dimensions": {
+         "clientRequestPath": "/image-to-dxf/index.txt"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.env-dev"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.git/config"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.env.local"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.aws/ecs-task-credentials.json"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/.env.anthropic"
+        }
+       },
+       {
+        "count": 12,
+        "dimensions": {
+         "clientRequestPath": "/webp-to-jpg/index.txt"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}

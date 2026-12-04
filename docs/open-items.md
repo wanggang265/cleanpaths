@@ -248,3 +248,12 @@
 - 生产实证（docs/evidence/pt-follow-svg2jpg-2026-12-04/）：PT raw==art len 66648/66648；7 冻结串 prod==art count parity 全 PASS（可见+flight 双序列化 ×2/×4 口径，README 记档）；details 5→7；既有区/FAQ 抽样幸存；EN 负向断言 8 针 0 命中 + EN raw==art 78852/78852 + svg-to-jpg git 零 diff 三证；PT hub /pt/（真路由=pt-hub 页）与 /pt/jpeg-para-dxf/ 抽样 raw==art 不受扰
 - 偏差①FAQ7 链接改判：初版半 EN 半 PT 混合（svg→/svg-to-dxf-converter/ EN 页 + jpg→/pt/jpeg-para-dxf/），复核 sitemap 发现两格式 PT 双子页均在（/pt/svg-para-dxf/、/pt/jpg-para-dxf/）→ 第二轮 deployment 164fad08 改齐 twin 惯例（cricut guide 无 PT 子页保持 EN 链，2 链有意新增记档）；②工单 P2 口径 5→7 符合实况（PT 页 5 条无漂移，jpeg 页 6→8 类漂移本次未重现）；③visual 9 像素红**非本批回归**：与 OI-9 wave2 commit 847416d 已定性同源（wave2 C1-C4 落 home/p2d/laser 合法增高，re-anchor 已挂待督办批），PT 页不在像素集，本批 A/B 溢出挤压 12/12 PASS 未自行重锚；④探针教训补记：静态导出页正文双序列化（可见+flight payload），prod 计数必须对 art parity 而非硬编码 ×1；curl size_download=gzip 线上字节≠解码文件大小，勿混用；PT hub 探针 404 系文件名推 URL 违反 12-03 教训（真路由=/pt/），hub 首探 /pt/ 撞部署传播窗口瞬时 CF 500，复测 200+页体验证——三起测量假象记档防核销误读
 - jpeg/photo 族 PT 债未触发零顺手 ✓；svg-to-jpg PT 债（OD-13 登记）本批关闭（见上条 ✅ 标记）
+
+### OD-14 静态缓存 T+7 验收（2026-12-04，督办 cron 自包含执行，只读零规则改动）
+- 判定：**FAIL**——spec §6 zone 级口径 `hit+revalidated+expired` = 2,205/7,577 = **29.1%** vs ≥80%（基线 28%，窗口 12-01~12-04T02Z，R2 上线 11-27 起算 T+7）。daily：12-01 24.5% → 12-02 34.4% → 12-03 33.1% → 12-04(partial) 53.2%
+- 结构归因（深钻证据 docs/evidence/cf-p1-1/cron-2026-12-04/，acceptance-notes.md 全表）：①扫描器 404 ≈2,248 占 zone ~30%（OD-10 追记同源生态，结构性不可缓存非本规则域）②**index.txt 家族（Next RSC payload）620 次 100% DYNAMIC 占 ~8%——真实覆盖缺口**：R1 实现表达式 `ends_with("/")` 盖不住带点路径（W1 语法改 contains→ends_with 的附带伤），live 探针 `/cookies/index.txt` 200 DYNAMIC 实证 ③HTML 尾斜杠桶 good=46.5%，R1 生效正面实证：HTML dynamic 从基线 55% → proxy 桶 0.3%，miss/expired 主导系低流量×多 colo×300s TTL 结构性结果（cf-ray 佐证 6 连探命中 LAX/PDX/BOS 三 colo 各自独立缓存，HIT+age≤TTL 行为正常）④static 桶 good=65.2%，R2 生效实证：revalidated 26%→0（immutable 迁移达成），miss 主因=窗口内 6 次部署触发 Pages 资产清缓存全量冷填充
+- 探针口径（§6 HTML 三页×3）：/ 1/3、/pricing/ 1/3、/pt/jfif-para-jpg/ 0/3 严格 HIT——全未达 2/3 线；EXPIRED=stale-while-revalidate 在场（缓存管道工作，是 TTL vs 请求间隔错配非资格缺失）
+- 附带发现（移交 OD-10 线不裁）：trailing-slash 504 簇 427 次（12-03 峰值 208）落真实内容页，与 12-03 三连部署传播窗口重合，建议 OD-10 12-04 新口径验收交叉核对
+- 口径修订提案（归 boss/督办裁决）：A 剔除 404/扫描器流量复算；B 静态桶单列 ≥80% + HTML 探针为主；C 修 index.txt 覆盖缺口（预计 zone +8pp，规则改动需另单）。zone-wide ≥80% 在当前流量结构下不可达
+- token 事实：api-token.pages（944f32f6）系 7 月旧 token 无 zone scope；实际用 api-token（9775632c）= spec 前置校验同一把 ✓
+- 遗留：四规则本体零异常零回滚需求；index.txt 覆盖缺口与口径修订待派单；spec §6 静态线 T+7 未达，保持开单状态待口径裁决后复测

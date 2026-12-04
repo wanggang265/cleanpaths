@@ -1,0 +1,211 @@
+{
+ "status": 200,
+ "query": "query($z: string, $from: Time, $to: Time) {\n viewer { zones(filter: {zoneTag: $z}) {\n   httpRequestsAdaptiveGroups(limit: 1000,\n     filter: {datetime_geq: $from, datetime_leq: $to}) {\n     count dimensions { date cacheStatus } }\n} }}",
+ "variables": {
+  "z": "cc6a8a96f62674d19476eafc3b0ae57c",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-04T02:02:11Z"
+ },
+ "response": {
+  "data": {
+   "viewer": {
+    "zones": [
+     {
+      "httpRequestsAdaptiveGroups": [
+       {
+        "count": 40,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 788,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 94,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 215,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 98,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 151,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 359,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 142,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 329,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 157,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 14,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-12-04"
+        }
+       },
+       {
+        "count": 7,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-12-04"
+        }
+       },
+       {
+        "count": 1871,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 14,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-12-04"
+        }
+       },
+       {
+        "count": 510,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 655,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 4,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-12-04"
+        }
+       },
+       {
+        "count": 949,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 6,
+        "dimensions": {
+         "cacheStatus": "dynamic",
+         "date": "2026-12-04"
+        }
+       },
+       {
+        "count": 66,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-12-03"
+        }
+       },
+       {
+        "count": 123,
+        "dimensions": {
+         "cacheStatus": "expired",
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 313,
+        "dimensions": {
+         "cacheStatus": "miss",
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 2,
+        "dimensions": {
+         "cacheStatus": "none",
+         "date": "2026-12-04"
+        }
+       },
+       {
+        "count": 105,
+        "dimensions": {
+         "cacheStatus": "revalidated",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 30,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-12-02"
+        }
+       },
+       {
+        "count": 69,
+        "dimensions": {
+         "cacheStatus": "bypass",
+         "date": "2026-12-01"
+        }
+       },
+       {
+        "count": 466,
+        "dimensions": {
+         "cacheStatus": "hit",
+         "date": "2026-12-01"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "errors": null
+ }
+}
