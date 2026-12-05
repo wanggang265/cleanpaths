@@ -33,14 +33,14 @@ export const PAGES = [
     "route": "/jfif-to-jpg",
     "type": "tool-light",
     "h1": "JFIF to JPG Converter — Free, No Upload",
-    "schema": "SoftwareApplication"
+    "schema": "SoftwareApplication + FAQPage"
   },
   {
     "slug": "pt-jfif-para-jpg",
     "route": "/pt/jfif-para-jpg",
     "type": "tool-light-neutral",
     "h1": "Conversor de JFIF para JPG — Grátis, sem Upload",
-    "schema": "SoftwareApplication"
+    "schema": "SoftwareApplication + FAQPage"
   },
   {
     "slug": "screenshot-to-svg",

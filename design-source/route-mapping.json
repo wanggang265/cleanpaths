@@ -105,7 +105,7 @@
         "states.png"
       ],
       "h1": "JFIF to JPG Converter — Free, No Upload",
-      "schema": "SoftwareApplication",
+      "schema": "SoftwareApplication + FAQPage",
       "states": "7-state set (05 §11.12-1: no Precision slider, no AI HD rescue)",
       "notes": "06f C-group: copy-only changes pending via 07 (C1-C4: JPEG synonym title/H1/FAQ#5 + keywords) — NOT applied to this package per 06f work order"
     },
@@ -121,7 +121,7 @@
         "states.png"
       ],
       "h1": "Conversor de JFIF para JPG — Grátis, sem Upload",
-      "schema": "SoftwareApplication",
+      "schema": "SoftwareApplication + FAQPage",
       "states": "7-state set, full PT wording (05 §11.3 PT table), cap state = §11.2 PT neutral variant, no $59",
       "notes": "neutral tool page: no brand story, no persona cards, no pricing block; hreflang pair with /jfif-to-jpg"
     },
