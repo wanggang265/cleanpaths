@@ -20,7 +20,7 @@
 - [SVG to JPG Converter — Free, No Upload | CleanPaths](https://cleanpaths.io/svg-to-jpg/): Convert SVG to JPG free, right in your browser. Ready for print and documents — no upload, no account, no watermark.
 - [GIF to JPG Converter — First Frame, Free | CleanPaths](https://cleanpaths.io/gif-to-jpg/): Convert GIF to JPG free, in your browser. Animated GIFs are converted using their first frame — no upload, no account.
 - [BMP to JPG Converter — Free, No Upload | CleanPaths](https://cleanpaths.io/bmp-to-jpg/): Convert BMP to JPG free, right in your browser. Shrink bulky Windows bitmaps into files anything opens — no upload.
-- [JPEG to DXF Converter — Cut-Ready &amp; Free | CleanPaths](https://cleanpaths.io/jpeg-to-dxf/): Convert JPEG to DXF with closed paths, color-separated layers and units embedded — in your browser. No upload, no account.
+- [JPEG to DXF Converter — Cut-Ready & Free | CleanPaths](https://cleanpaths.io/jpeg-to-dxf/): Convert JPEG to DXF with closed paths, color-separated layers and units embedded — in your browser. No upload, no account.
 
 ## Scenario guides
 - [PNG to DXF for Laser Cutting: LightBurn Guide | CleanPaths](https://cleanpaths.io/png-to-dxf-for-laser-cutting/): How to convert a PNG to DXF for laser cutting: cleanup, tracing, LightBurn import, size checks and R12 vs R2000 — in your browser, no upload.
