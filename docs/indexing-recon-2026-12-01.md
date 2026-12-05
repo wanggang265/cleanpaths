@@ -157,3 +157,32 @@
 - **方向**（谷歌收录投票给的信号）：扩 ✅ 差异化用例页（DXF 家族模式，用例长尾：材料/机器/场景）、✅ BOFU 竞品替代页、✅ /for/ 人群页；不扩 ❌ 同格式薄互转页（shuffle 家族已被降级验证）。
 - **提案原料**：boss 的 GSC 28 天效果报告导出（「有展示没点击」查询）+ DFS 长尾核查 → 12-05 分支落地时出扩页提案（候选词 × 页面类型 × 优先级）供 boss 拍板。
 - 存量背景：OD-5 三波（outline 功能+EN 文案+PT 文案）已于 11-30 全闭环，无内容债。
+
+---
+
+## 12-05 复测 · 对照实验 D+4（cron 自动执行）
+
+- 方法：DFS google organic live advanced，keyword=site:<url去scheme>，location_code=2840，language_code=en，depth=10；红线遵守（仅触 api.dataforseo.com + cleanpaths.io，零直连 Google/Bing 抓取）。
+- 事故记录：DATAFORSEO_BASE_URL 已含 `/v3`，首跑拼成 `/v3/v3/...` 全 404（重试 3 次耗尽），修正拼接后一次成功（status_code=20000，零重试）。凭据全程仅内存使用，未打印未落盘。
+
+### 结果：2/2 已收录（对照实验命中「已爬+已收」分支）
+
+**EN https://cleanpaths.io/bmp-to-jpg/ → 已收录**
+- se_results_count=1；organic 唯一命中本站。url 字段为 goto 重定向壳，按仲裁口径以 breadcrumb 为准：「https://cleanpaths.io › bmp-to-jpg」归一化后与目标精确相等。
+- SERP title 与线上 title 核心逐字一致；description 带「4 days ago」新鲜度信号（12-05−4=12-01，与 GSC 人工请求时间吻合，L3 级佐证）。
+- 页面体检：200 / `<html lang="en">` / canonical 自指 / 无 noindex。
+
+**PT https://cleanpaths.io/pt/bmp-para-jpg/ → 已收录**
+- se_results_count=1；breadcrumb「https://cleanpaths.io › bmp-para-jpg」掉 pt 段（12-01 已登记的 DFS 已知坑，已容错）。三重交叉证实为 PT 目标页：slug bmp-para-jpg 全站仅存在于 /pt/ 下；SERP title 为葡语原文与线上 title 逐字一致；site: 精确 URL 查询仅返回此 1 条 organic。
+- **lang 修复核验：生产 `<html lang="pt-BR">` 仍在位（deploy 342d23cf 未回退）**。
+- 页面体检：200 / canonical 自指 / 无 noindex。
+
+### 裁决与下一步
+
+- **裁决分支命中「已爬+已收」**：GSC 人工「请求编入索引」有效触发爬取并转收录（EN 纯请求生效；PT = lang 修复 342d23cf + 请求叠加生效，12-01 的 PT 假设——非纯 lang 问题而是爬取优先级——得到验证）。
+- DFS 为 L3 侦察级，权威=GSC URL Inspection；boss 可顺手在 GSC 看这两条「上次抓取时间」是否已从「不适用」变为具体日期以确权（非必需，不阻塞）。
+- **下一步（按 12-01 预案执行）：剩余 12 条 shuffle 家族低频排队人工请求收录，~2-3 条/日**：
+  - EN（4）：/jpeg-to-jpg/、/svg-to-png/、/webp-to-jpg/、/webp-to-png/
+  - PT（8）：/pt/gif-para-jpg/、/pt/jpeg-para-jpg/、/pt/png-para-jpg/、/pt/svg-para-jpg/、/pt/webp-para-jpg/、/pt/jpeg-para-dxf/、/pt/svg-para-png/、/pt/webp-para-png/
+- **扩页闸门（12-01 决议）随之解锁**：收录瓶颈证实可解锁，可启动扩页提案（差异化用例页 / BOFU 替代页 / for 人群页）供 boss 拍板。
+- 证据：docs/evidence/indexing-recon-2026-12-01/retest-2026-12-05.json（DFS 原始 items、归一化匹配明细、页面体检）。

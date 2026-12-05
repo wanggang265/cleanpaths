@@ -1,0 +1,87 @@
+{
+ "run_date": "2026-12-05",
+ "experiment": "GSC 请求编入索引对照实验 D+4 复测（12-01 发起）",
+ "method": "DFS google organic live advanced, keyword=site:<url去scheme>, location_code=2840, language_code=en, depth=10",
+ "red_line_compliance": "仅触 api.dataforseo.com + cleanpaths.io；未直连 google/bing 抓取（SERP 数据全部来自 DFS API；DFS 返回的 goto 壳 URL 未做任何访问）",
+ "credentials": "未打印、未落盘（仅在进程内存使用）",
+ "verdicts": {
+  "EN_bmp-to-jpg": {
+   "status": "已收录",
+   "match_via": "breadcrumb 归一化精确相等（url 字段为 goto 重定向壳，按仲裁口径以 breadcrumb 为准）",
+   "breadcrumb_normalized": "cleanpaths.io/bmp-to-jpg",
+   "serp_title": "BMP to JPG Converter — Free, No Upload - CleanPaths",
+   "freshness_signal": "4 days ago — Convert BMP to JPG free, right in your browser. Shrink bulky Window",
+   "live_page": {
+    "http_status": 200,
+    "html_lang": "en",
+    "canonical_self": true,
+    "noindex": false,
+    "title": "BMP to JPG Converter — Free, No Upload | CleanPaths"
+   }
+  },
+  "PT_bmp-para-jpg": {
+   "status": "已收录",
+   "match_via": "breadcrumb slug 精确相等 + 葡语 title 交叉证实（breadcrumb 掉 pt 段 = 12-01 仲裁已登记的 DFS 已知坑；slug bmp-para-jpg 全站仅存在于 /pt/ 下，无歧义）",
+   "breadcrumb_normalized": "cleanpaths.io/bmp-para-jpg（pitfall: 掉 pt 段）",
+   "serp_title": "BMP para JPG — Conversor Grátis, sem Upload - CleanPaths",
+   "live_page": {
+    "http_status": 200,
+    "html_lang": "pt-BR",
+    "canonical_self": true,
+    "noindex": false,
+    "title": "BMP para JPG — Conversor Grátis, sem Upload"
+   }
+  }
+ },
+ "se_results_count": {
+  "EN": 1,
+  "PT": 1
+ },
+ "dfs_response_notes": "两查询均 se_results_count=1（1 paid GSC 广告垃圾 + 1 organic 本站目标页）；DFS 重试未触发（首查即成功，status_code=20000）",
+ "raw_dfs_items": {
+  "site:cleanpaths.io/bmp-to-jpg": [
+   {
+    "type": "paid",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "url": "https://www.google.com/webmasters/tools/home#utm_source=en-wmxmsg&utm_medium=wmxmsg&utm_campaign=bm&authuser=0",
+    "breadcrumb": "www.google.com/webmasters/",
+    "title": "Try Google Search Console",
+    "description": "Do you own cleanpaths.io/bmp-to-jpg ? Get indexing and ranking data from Google.",
+    "domain": "www.google.com"
+   },
+   {
+    "type": "organic",
+    "rank_group": 1,
+    "rank_absolute": 2,
+    "url": "https://google.com/goto?url=CAESXQHEIkXXuJLR2Vq9ikMMOkNkkvjOBI2bAA7teGv_SB91CaEHcbG97ffNAyC4ZaNLZ61M3j_5brM3kAUb9HniSbCWuUEs6jBFTJrjxQtyrXTVQKiTi55EMw3XlutrIw&gsessionid=wOyczzsk7TTRhvCPq9d_pc27DAzbPoUVu--EcqiJVH7ooumxfLaSCw",
+    "breadcrumb": "https://cleanpaths.io › bmp-to-jpg",
+    "title": "BMP to JPG Converter — Free, No Upload - CleanPaths",
+    "description": "4 days ago — Convert BMP to JPG free, right in your browser. Shrink bulky Windows bitmaps into files",
+    "domain": "google.com"
+   }
+  ],
+  "site:cleanpaths.io/pt/bmp-para-jpg": [
+   {
+    "type": "paid",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "url": "https://www.google.com/webmasters/tools/home#utm_source=en-wmxmsg&utm_medium=wmxmsg&utm_campaign=bm&authuser=0",
+    "breadcrumb": "www.google.com/webmasters/",
+    "title": "Try Google Search Console",
+    "description": "Do you own cleanpaths.io/pt/bmp-para-jpg ? Get indexing and ranking data from Google.",
+    "domain": "www.google.com"
+   },
+   {
+    "type": "organic",
+    "rank_group": 1,
+    "rank_absolute": 2,
+    "url": "https://google.com/goto?url=CAESYgHEIkXXypZyPmcVFRcRB-TXvFfMp2_Uxs7lIneJlmqIAVEy6R78t6l2B3WlDyVl-RDKzSQDxljZp86XlH5sRZscfL3vPuc-ktw6OImvt-qMdna_f_CHWFIMfTExVsW16yyy&gsessionid=QVTUByGP7LnhLqUFAr_tv1btTFCqWHVh5c43Zn2hdFvdftr8oQlg6g",
+    "breadcrumb": "https://cleanpaths.io › bmp-para-jpg",
+    "title": "BMP para JPG — Conversor Grátis, sem Upload - CleanPaths",
+    "description": "Arraste seu BMP e baixe um JPG com uma fração do tamanho, que abre em tudo. A conversão acontece 100",
+    "domain": "google.com"
+   }
+  ]
+ }
+}
