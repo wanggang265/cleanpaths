@@ -9,6 +9,28 @@
 - [SVG to DXF Converter](https://cleanpaths.io/svg-to-dxf-converter/): Convert SVG to DXF in R12 & R2000 formats, units included
 - [Screenshot to SVG](https://cleanpaths.io/screenshot-to-svg/): Clean vector output from any UI screenshot
 - [JFIF to JPG Converter](https://cleanpaths.io/jfif-to-jpg/): Repackage JFIF images as standard JPG, free, no upload
+- [JFIF to PNG Converter — Fix .jfif Free | CleanPaths](https://cleanpaths.io/jfif-to-png/): Stuck with a .jfif an editor or form won't take? Convert JFIF to PNG free in your browser — no upload, lossless PNG, files never leave your device.
+- [WebP to SVG Converter — Cut-Ready & Free | CleanPaths](https://cleanpaths.io/webp-to-svg/): Convert WebP to SVG with closed paths and color-separated layers. Free, in your browser — no upload, no account, no watermark.
+- [WebP to PNG Converter — Free, No Upload | CleanPaths](https://cleanpaths.io/webp-to-png/): Convert WebP to PNG free, right in your browser. Keeps transparency, works offline — no upload, no account, no watermark.
+- [WebP to JPG Converter — Free, No Upload | CleanPaths](https://cleanpaths.io/webp-to-jpg/): Convert WebP to JPG free, right in your browser. Small files that open everywhere — no upload, no account, no watermark.
+- [Image to DXF Converter — Cut-Ready & Free | CleanPaths](https://cleanpaths.io/image-to-dxf/): Convert images to DXF with closed paths, color-separated layers and units embedded — in your browser. No upload, no account, no watermark.
+- [Photo to DXF Converter — Honest & Free | CleanPaths](https://cleanpaths.io/photo-to-dxf/): Convert photos to DXF with honest expectations: posterized for scenes, designed for cut-ready on flat-color subjects. Free, in your browser.
+- [SVG to PNG Converter — Free, No Upload | CleanPaths](https://cleanpaths.io/svg-to-png/): Convert SVG to PNG free, right in your browser. Transparent background preserved — no upload, no account, no watermark.
+- [JPEG to JPG Converter — Lossless, Free | CleanPaths](https://cleanpaths.io/jpeg-to-jpg/): Convert JPEG to JPG with zero quality loss: same pixels, new extension. Free, in your browser — no upload, no account.
+- [SVG to JPG Converter — Free, No Upload | CleanPaths](https://cleanpaths.io/svg-to-jpg/): Convert SVG to JPG free, right in your browser. Ready for print and documents — no upload, no account, no watermark.
+- [GIF to JPG Converter — First Frame, Free | CleanPaths](https://cleanpaths.io/gif-to-jpg/): Convert GIF to JPG free, in your browser. Animated GIFs are converted using their first frame — no upload, no account.
+- [BMP to JPG Converter — Free, No Upload | CleanPaths](https://cleanpaths.io/bmp-to-jpg/): Convert BMP to JPG free, right in your browser. Shrink bulky Windows bitmaps into files anything opens — no upload.
+- [JPEG to DXF Converter — Cut-Ready &amp; Free | CleanPaths](https://cleanpaths.io/jpeg-to-dxf/): Convert JPEG to DXF with closed paths, color-separated layers and units embedded — in your browser. No upload, no account.
+
+## Scenario guides
+- [PNG to DXF for Laser Cutting: LightBurn Guide | CleanPaths](https://cleanpaths.io/png-to-dxf-for-laser-cutting/): How to convert a PNG to DXF for laser cutting: cleanup, tracing, LightBurn import, size checks and R12 vs R2000 — in your browser, no upload.
+
+## Comparisons
+- [Vector Magic Alternative — Free DXF Exports, No Signup](https://cleanpaths.io/vector-magic-alternative/): Vector Magic needs desktop installs. CleanPaths runs in your browser and exports cut-ready DXF (R2000/R12) — free tier, no upload, no signup.
+- [Free CloudConvert Alternative — Cut-Ready DXF, No Upload](https://cleanpaths.io/cloudconvert-alternative/): Switching from CloudConvert? CleanPaths turns images into cut-ready DXF in your browser — free tier, no upload, no account. R2000 + R12 DXF.
+- [Vectorizer.ai Alternative With Cut-Ready DXF Export — Free](https://cleanpaths.io/vectorizer-ai-alternative/): Vectorizer.ai outputs vectors; CleanPaths outputs cut files: R2000 + R12 DXF, color-separated paths, bad-image cleanup. In-browser, free to start.
+- [Free Convertio Alternative — Cut-Ready DXF, No Upload](https://cleanpaths.io/convertio-alternative/): Convertio converts 300+ formats on its servers. CleanPaths makes cut-ready DXF from your images right in the browser — free to start, nothing uploaded.
+
 
 ## Portuguese / Português
 
