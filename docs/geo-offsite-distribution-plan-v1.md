@@ -10,7 +10,10 @@
 > ⑤ §3 选题范围 boss 裁定 C 口径：仅执行 DXF 域 T1-T6，PDF 域 T7-T10 留档待 W2 复盘；
 > ⑥ 原 §6 W1-W4 排期作废：养号期 2 周（W1 无关版评论 → W2 进目标版 → W3 起正式
 >   回答），首发单条 T2 试跑全链路后再排周 2-3 条节奏；
-> ⑦ a1 每日抓取池（scrape.js）对 GEO-3 复用为粮食线，B 线 archive 复扫仅作选题补充。
+> ⑦ a1 每日抓取池（scrape.js）对 GEO-3 复用为粮食线，B 线 archive 复扫仅作选题补充；
+> ⑧ 披露句式按锚点品牌分流（boss 定稿 2026-12-06）：DXF 域 = "Full disclosure:
+>   I build CleanPaths"；PDF 域启用时 = "I build RemovePDFPages"；账号 bio 与披露
+>   同源按当前批次单品牌，PDF 域启用时 bio 是否加 RPP 一并重裁。
 
 - 批次：GEO-3-draft（PROMPT_wenshu_GEO3_offsite_distribution，2026-12-05）
 - 执行：wenshu（文案/内容）
