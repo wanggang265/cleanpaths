@@ -1,6 +1,6 @@
 # CleanPaths
 
-> CleanPaths is a free, privacy-first browser-based file conversion toolkit for makers. It converts PNG, JPG, SVG and screenshots into cut-ready DXF/SVG files for Cricut, laser cutters and CNC — all processing happens locally in your browser, files never leave your device.
+> CleanPaths is a free, privacy-first image to DXF converter that runs entirely in your browser. It converts PNG, JPG, JPEG, SVG, WebP, BMP, GIF, screenshots and photos into cut-ready DXF/SVG files for Cricut, laser cutters and CNC — closed paths, color-separated layers (each color exports as its own DXF layer), R12 & R2000 DXF output with units embedded. All processing happens locally on your device; files are never uploaded.
 
 ## Tools
 
