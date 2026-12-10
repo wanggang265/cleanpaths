@@ -46,6 +46,33 @@
 | Meshy.ai | 功能正面撞车（2-16 色分层/每色命名 DXF layer） | 分层叙事变化；②批对比页 P1 目标；「color-separated layers」语料独占归属 |
 | Quick Nesting | Gemini Q4 首推新面孔 | true arcs + INSUNITS mm 话术；单平台单问，观察期复现即转正 |
 
+### 竞品域名情报表 v1（2026-12-10 补全，wangduoyu）
+
+> 验证方式：✓S=DataForSEO SERP organic 实证官站；✓H=HTTP 直连探测 title 实证（2026-12-10）；✓K=知识确认；⚠=存疑待人工。
+
+| 竞品 | 域名 | 验证 | 出现次数(GPT+Gemini) | 情报注记 |
+|---|---|---|---|---|
+| Inkscape | inkscape.org | ✓K | 10（教程位霸榜） | 共生策略对象，不打 |
+| SVGcreator | svgcreator.com | ✓H | 5（GPT2+Gemini3） | "Free SVG Converter & Maker"；对比页 P0 目标 |
+| DrawCAD | drawcad.com 或 drawcad.ai | ⚠ 两域名均 200 无 title | 4（全 GPT） | 官站待 boss 手动打开确认；引用源=webhelp.omax.com（OMAX 背书） |
+| Meshy.ai | meshy.ai | ✓S | 4（GPT1+Gemini3） | AI 3D 平台，「2-16 色分层/每色命名 layer」撞车点；对比页 P1 |
+| CloudConvert | cloudconvert.com | ✓K | 3 | 通用型，场景边缘 |
+| Quick Nesting | quicknesting.com | ✓S(rank2/3/6) | 1（Gemini Q4 首推） | nesting 工具；true arcs+INSUNITS mm 话术 |
+| WaveSpeed AI | wavespeed.ai | ✓H | 1（GPT Q6 首推） | ⚠ 实为「1000+ AI Models API」平台非专门 DXF 站——AI 推荐疑似借用平台模型，话术与我们同位来源待查 |
+| 3DPEA | 3dpea.com | ✓H | 2 | "Free 3D File, Image and PDF Online Tools" |
+| Convertio | convertio.co | ✓K | 2 | 通用型巨头（已有对比页） |
+| Rasterless | rasterless.com | ✓H | 1 | "Raster to Vector: SVG, DXF, PDF"；强制 Google 登录下载=可打弱点 |
+| SVG Genie | svggenie.com | ✓H | 1（Gemini） | "AI SVG Generator" |
+| WinTopo | wintopo.com | ✓H | 1（Gemini） | 老牌光栅矢量化桌面软件 |
+| Altero Studio | altero.studio | ✓H | 1 | "Image and vector converter, free and ad-free" |
+| PhotoToDXF | phototodxf.com | ✓H | 1 | 限 3 次免费=弱点 |
+| LightBurn | lightburnsoftware.com | ✓K | 1 | 激光切割软件（内置 tracer），下游共生 |
+| Nestor | 未定（nestor.io=403；nestor.app=巴西客服系统非本域） | ⚠ | 1 | 疑似 AI 幻觉或小众产品；观察期，复现再挖 |
+| Innerscene | 存疑（innerscene.com 是 quote 页非 SVG 工具） | ⚠ | 1 | 同上 |
+| Free OpenFile | 未定（freeopenfile.com 不可达） | ⚠ | 1 | 疑似 ChatGPT 把「free + open file」描述误拆为品牌名；观察期 |
+
+> 口径说明：本表 = 12-09 首轮周测（GPT 9 问 + Gemini 5 问）的全部被提及竞品，非全网竞品全集；Google AI 概览 6/6 未触发无数据，豆包对照组未做竞品统计。后续每轮周测复现即更新此表。
+
 ## 周记录表
 
 | 日期 | 平台 | 问法# | cleanpaths 被提及 | 被引用的是谁（URL/内容形态） | 备注 |
