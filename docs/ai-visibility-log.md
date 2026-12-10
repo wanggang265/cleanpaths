@@ -54,7 +54,7 @@
 |---|---|---|---|---|
 | Inkscape | inkscape.org | ✓K | 10（教程位霸榜） | 共生策略对象，不打 |
 | SVGcreator | svgcreator.com | ✓H | 5（GPT2+Gemini3） | "Free SVG Converter & Maker"；对比页 P0 目标 |
-| DrawCAD | drawcad.com 或 drawcad.ai | ⚠ 两域名均 200 无 title | 4（全 GPT） | 官站待 boss 手动打开确认；引用源=webhelp.omax.com（OMAX 背书） |
+| DrawCAD | drawcad.org | ✓H+boss 确认（12-10） | 4（全 GPT） | 实为 **AI CAD 生成器**（Text/Sketch→CAD 图纸，DXF/SVG 输出）非传统矢量化器——生成 vs 转换，产品形态有差异；引用源=webhelp.omax.com（OMAX 背书）；drawcad.com/.ai 为 200 空壳非官站，探测候选须含 .org 变体（12-10 教训） |
 | Meshy.ai | meshy.ai | ✓S | 4（GPT1+Gemini3） | AI 3D 平台，「2-16 色分层/每色命名 layer」撞车点；对比页 P1 |
 | CloudConvert | cloudconvert.com | ✓K | 3 | 通用型，场景边缘 |
 | Quick Nesting | quicknesting.com | ✓S(rank2/3/6) | 1（Gemini Q4 首推） | nesting 工具；true arcs+INSUNITS mm 话术 |
