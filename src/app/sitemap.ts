@@ -18,6 +18,9 @@ const ROUTES = [
   '/pt/jfif-para-png/',
   '/webp-to-svg/',
   '/pt/webp-para-svg/',
+  // E2 work order (2026-12-11, B1): 2 new EN SVG-output routes — no PT twins this batch
+  '/jpg-to-svg/',
+  '/image-to-svg/',
   '/image-to-dxf/',
   '/pt/imagem-para-dxf/',
   '/photo-to-dxf/',
@@ -56,9 +59,9 @@ const ROUTES = [
   '/refund/',
 ];
 
-// 数字一致性断言：路由合同 48 条（route-mapping v1.10 与本表必须同步增删）。
-if (ROUTES.length !== 48) {
-  throw new Error(`sitemap: route contract drift — expected 48 routes, got ${ROUTES.length}`);
+// 数字一致性断言：路由合同 50 条（route-mapping v1.11 与本表必须同步增删）。
+if (ROUTES.length !== 50) {
+  throw new Error(`sitemap: route contract drift — expected 50 routes, got ${ROUTES.length}`);
 }
 
 /**

@@ -1,0 +1,326 @@
+{
+  "date_utc": "2026-12-10 02:02 UTC",
+  "method": "DFS organic live advanced (array-of-tasks POST), keyword=cleanpaths.io bare domain (Bing no site: support), location_code=2840, language_code=en, depth=20",
+  "normalization": "strip scheme/www/trailing-slash, lowercase; url + breadcrumb fallback for redirect-shell urls",
+  "baseline_2026_12_01": {
+    "bing_self_hits": 0,
+    "google_note": "46 results all self-site"
+  },
+  "results": {
+    "bing": {
+      "se_results_count": 2270000,
+      "organic_count": 20,
+      "self_hits": 0,
+      "hit_details": [],
+      "all_items": [
+        {
+          "rank": 1,
+          "url": "https://coinmarketcap.com/currencies/bitcoin/",
+          "breadcrumb": "https://coinmarketcap.com › currencies › bitcoin",
+          "title": "Bitcoin price today, BTC to USD live price, marketcap and chart ...",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 2,
+          "url": "https://www.coindesk.com/price/bitcoin",
+          "breadcrumb": "https://www.coindesk.com › price › bitcoin",
+          "title": "Bitcoin price today, BTC to USD live price, marketcap and chart | CoinDesk",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 3,
+          "url": "https://finance.yahoo.com/quote/BTC-USD/",
+          "breadcrumb": "https://finance.yahoo.com › quote › BTC-USD",
+          "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 4,
+          "url": "https://www.tradingview.com/symbols/BTCUSD/",
+          "breadcrumb": "https://www.tradingview.com › symbols › BTCUSD",
+          "title": "BTC USD — Bitcoin Price and Chart — TradingView",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 5,
+          "url": "https://www.binance.com/en/price/bitcoin",
+          "breadcrumb": "https://www.binance.com › en › price › bitcoin",
+          "title": "$50,923.2 Bitcoin Price (BTC/USD) Today | Live Chart - Binance",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 6,
+          "url": "https://www.coinbase.com/price/bitcoin",
+          "breadcrumb": "https://www.coinbase.com › price › bitcoin",
+          "title": "Bitcoin (BTC) Price USD Today, News, Charts, Market Cap | Coinbase",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 7,
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "breadcrumb": "https://www.coingecko.com › en › coins › bitcoin",
+          "title": "Bitcoin Price: BTC/USD Live Price Chart, Market Cap & News Today ...",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 8,
+          "url": "https://robinhood.com/us/en/crypto/BTC/",
+          "breadcrumb": "https://robinhood.com › us › en › crypto › BTC",
+          "title": "Buy Bitcoin - BTC Price Today, Live Charts and News - Robinhood",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 9,
+          "url": "https://www.investing.com/crypto/bitcoin/chart",
+          "breadcrumb": "https://www.investing.com › crypto › bitcoin › chart",
+          "title": "Bitcoin Price Chart Live - Investing.com",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 10,
+          "url": "https://crypto.com/en/price/bitcoin",
+          "breadcrumb": "https://crypto.com › en › price › bitcoin",
+          "title": "Bitcoin (BTC) Price Today: BTC Live Price, Charts, News",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 11,
+          "url": "https://www.microsoft.com/en-us/?msockid=32606bab3f4467920f5f73803e3d66cc",
+          "breadcrumb": "https://www.microsoft.com › en-us",
+          "title": "Microsoft - Official Home Page",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 12,
+          "url": "https://www.microsoft.com/?msockid=32606bab3f4467920f5f73803e3d66cc",
+          "breadcrumb": "https://www.microsoft.com",
+          "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 13,
+          "url": "https://account.microsoft.com/account",
+          "breadcrumb": "https://account.microsoft.com › account",
+          "title": "Microsoft account | Sign In or Create Your Account Today – Microsoft",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 14,
+          "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+          "breadcrumb": "https://support.microsoft.com › en-us › accounts...",
+          "title": "Sign in to Microsoft 365",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 15,
+          "url": "https://myaccount.microsoft.com/login",
+          "breadcrumb": "https://myaccount.microsoft.com › login",
+          "title": "Sign in to your account",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 16,
+          "url": "https://m365.cloud.microsoft/",
+          "breadcrumb": "https://m365.cloud.microsoft",
+          "title": "Microsoft 365 - Sign into Copilot",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 17,
+          "url": "https://account.microsoft.com/account-checkup",
+          "breadcrumb": "https://account.microsoft.com › account-checkup",
+          "title": "Sign in - account.microsoft.com",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 18,
+          "url": "https://myaccount.microsoft.com/",
+          "breadcrumb": "https://myaccount.microsoft.com",
+          "title": "Sign in to your account",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 19,
+          "url": "https://support.microsoft.com/en-us/",
+          "breadcrumb": "https://support.microsoft.com",
+          "title": "Microsoft Support",
+          "normalized": null,
+          "is_self": false
+        },
+        {
+          "rank": 20,
+          "url": "https://apps.microsoft.com/",
+          "breadcrumb": "https://apps.microsoft.com",
+          "title": "Microsoft Store - Download apps, games & more for your Windows PC",
+          "normalized": null,
+          "is_self": false
+        }
+      ],
+      "datetime": "2026-12-10 02:04:32 +00:00"
+    },
+    "google": {
+      "status_code": 20000,
+      "api_attempts": 1,
+      "task_status": "Ok.",
+      "se_results_count": 0,
+      "items_count": 1,
+      "organic_count": 0,
+      "non_organic_items": 1,
+      "self_hits": 0,
+      "hit_details": [],
+      "elapsed_s": 40.1
+    }
+  },
+  "google_anomaly_note": "bare-domain keyword returned se_results_count=0 with only an empty ai_overview item (asynchronous=true); task status Ok. Baseline 12-01 was 46 self-site organic. Diagnostic site:cleanpaths.io run added below.",
+  "google_site_diagnostic": {
+    "keyword": "site:cleanpaths.io",
+    "depth": 20,
+    "datetime": "2026-12-10 02:04:08 +00:00",
+    "se_results_count": 76,
+    "organic_count": 20,
+    "self_hits_breadcrumb_authoritative": 10,
+    "note": "all url fields are google.com/goto redirect shells (DFS known issue); breadcrumb used as authoritative per 12-05 arbitration convention",
+    "items": [
+      {
+        "breadcrumb": "https://cleanpaths.io",
+        "title": "CleanPaths: Cut-Ready DXF & SVG from Any Image — Free",
+        "normalized": "cleanpaths.io",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › terms",
+        "title": "Terms of Service - CleanPaths",
+        "normalized": "cleanpaths.io/terms",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › cookies",
+        "title": "Cookie Policy | CleanPaths",
+        "normalized": "cleanpaths.io/cookies",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › privacy",
+        "title": "Privacy Policy | CleanPaths",
+        "normalized": "cleanpaths.io/privacy",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › samples",
+        "title": "Before & After: See Cut-Ready Results - CleanPaths",
+        "normalized": "cleanpaths.io/samples",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › pricing",
+        "title": "Pricing: Free Tier + Pro $59 One-Time - CleanPaths",
+        "normalized": "cleanpaths.io/pricing",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › refund",
+        "title": "Refund Policy | CleanPaths",
+        "normalized": "cleanpaths.io/refund",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › ...",
+        "title": "Conversores DXF e SVG em Português — Grátis - CleanPaths",
+        "normalized": "cleanpaths.io/...",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › convertio-alternative",
+        "title": "Free Convertio Alternative — Cut-Ready DXF, No Upload",
+        "normalized": "cleanpaths.io/convertio-alternative",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://cleanpaths.io › cloudconvert-alternative",
+        "title": "Free CloudConvert Alternative — Cut-Ready DXF, No Upload",
+        "normalized": "cleanpaths.io/cloudconvert-alternative",
+        "is_self": true
+      },
+      {
+        "breadcrumb": "https://www.carpet-wholesale.com › item-477030 › carpet",
+        "title": "Shaw Floors Clever Design Simply The Best Worn Path",
+        "normalized": "carpet-wholesale.com/item-477030/carpet",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://clearpathplanning.us › login › AdvisorResources",
+        "title": "ClearPath",
+        "normalized": "clearpathplanning.us/login/advisorresources",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://www.facebook.com › ... › Cleaning Service",
+        "title": "Clean Path Pressure Washing & Soft Wash | Riverview FL",
+        "normalized": "facebook.com/.../cleaning service",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://play.google.com › store › apps › details",
+        "title": "Clear Path Trail - Apps on Google Play",
+        "normalized": "play.google.com/store/apps/details",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://brainquestdesigners.wixstudio.com › book-online",
+        "title": "Services | CleanPath - Wix Studio",
+        "normalized": "brainquestdesigners.wixstudio.com/book-online",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://www.facebook.com › fb-answers › clean-path-re...",
+        "title": "Clean Path Recovery Reviews",
+        "normalized": "facebook.com/fb-answers/clean-path-re...",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://www.facebook.com › ... › Cleaning Service",
+        "title": "Clear Path Exterior Cleaning | Gonzales LA",
+        "normalized": "facebook.com/.../cleaning service",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://www.facebook.com › Clear-Path-Striping-61590...",
+        "title": "Clear Path Striping",
+        "normalized": "facebook.com/clear-path-striping-61590...",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://www.facebook.com › ... › Cleaning Service",
+        "title": "Clear Path Cleaning",
+        "normalized": "facebook.com/.../cleaning service",
+        "is_self": false
+      },
+      {
+        "breadcrumb": "https://www.facebook.com › ... › Home Improvement",
+        "title": "Clean Path Pros",
+        "normalized": "facebook.com/.../home improvement",
+        "is_self": false
+      }
+    ],
+    "matcher_note": "recomputed 12-10 with breadcrumb \" > \" -> \"/\" normalization (initial run undercounted to 1)"
+  },
+  "method_note": "breadcrumbs use \" > \" as path separator; matching checks url then breadcrumb, both normalized"
+}

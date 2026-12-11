@@ -10,6 +10,9 @@ const TOOLS_MENU: Array<[string, string]> = [
   ['/jfif-to-jpg/', 'JFIF to JPG'],
   ['/jfif-to-png/', 'JFIF to PNG'],
   ['/webp-to-svg/', 'WebP to SVG'],
+  // E2 work order (2026-12-11, B1): EN footer Tools group +2 — after WebP to SVG
+  ['/jpg-to-svg/', 'JPG to SVG'],
+  ['/image-to-svg/', 'Image to SVG'],
   // design-handoff v1.7 (06 laser batch): EN footer Tools group +2,
   // position verbatim — after WebP to SVG, before Samples gallery.
   ['/image-to-dxf/', 'Image to DXF'],

@@ -186,3 +186,30 @@
   - PT（8）：/pt/gif-para-jpg/、/pt/jpeg-para-jpg/、/pt/png-para-jpg/、/pt/svg-para-jpg/、/pt/webp-para-jpg/、/pt/jpeg-para-dxf/、/pt/svg-para-png/、/pt/webp-para-png/
 - **扩页闸门（12-01 决议）随之解锁**：收录瓶颈证实可解锁，可启动扩页提案（差异化用例页 / BOFU 替代页 / for 人群页）供 boss 拍板。
 - 证据：docs/evidence/indexing-recon-2026-12-01/retest-2026-12-05.json（DFS 原始 items、归一化匹配明细、页面体检）。
+
+---
+
+## 12-10 Bing 复查 · IndexNow 推送 D+9（cron 自动执行）
+
+- 背景：12-01 已向 api.indexnow.org 和 bing 双端点推送 sitemap 全量 48 条 URL，基线=裸域名自命中 0 条，观察窗 1-2 周。
+- 方法（沿用 12-01 实证过的裸域名自查法）：DFS bing organic live advanced，keyword=cleanpaths.io（裸域名，Bing 端点不支持 site:），location_code=2840，language_code=en，depth=20；红线遵守（仅触 api.dataforseo.com，零直连 Google/Bing 抓取），凭据全程内存使用未打印未落盘。归一化沿用仲裁口径：url 与 breadcrumb 双字段检查，去 scheme/www/尾斜杠，breadcrumb「 › 」按路径分隔符处理（防 goto 重定向壳假阴性）。
+- 执行备注（供下次复用）：① BASE_URL 已含 /v3，直接拼 /serp/...（12-05 已登记的同型坑，本次未复发）；② DFS live/advanced 端点 POST 体必须是**任务数组**（裸对象报 40503 "An ARRAY of tasks is expected"，消耗一轮重试后修正）。
+
+### 结果：Bing 自命中 0 条（两次独立运行一致）→ IndexNow 暂未见生效信号
+
+**Bing 裸域名词=cleanpaths.io**
+- 02:03 UTC 与 02:04 UTC 两次独立运行：各 20 条 organic，**自命中均 0 条**（匹配器已含 breadcrumb 容错，非匹配口径问题）。
+- 佐证观察：第二次运行返回的 20 条与查询完全无关（Bitcoin 行情页、Microsoft 账号页等），即 Bing 未将该查询关联到任何 cleanpaths.io 页面，视为普通关键词组处理。
+- se_results_count 波动大（19,600 / 2,270,000），Bing 端计数参考价值低，以 organic 面上自命中为准。
+- 对照基线：12-01 自命中 0 条 → **12-10 仍 0 条，Bing 侧仍未见收录**。原因不臆测。
+
+**Google 对照（同参数 bare-domain + site: 诊断）**
+- bare-domain keyword=cleanpaths.io：两次运行均 se_results_count=0、organic=0，仅一个空 ai_overview 元素（asynchronous=true，任务状态 Ok 非接口错误）。注意：12-01 的 Google 基线「46 条全部本站」实为**域级 site: 查询**（督办仲裁节），裸域名查询 12-01 未做过，两者口径不同，不可直接对比。
+- site:cleanpaths.io（depth=20）诊断：organic 20 条中 **10 条本站**（/、/terms、/cookies、/privacy、/samples、/pricing、/refund、/pt/ hub（截断显示 "...")、/convertio-alternative、/cloudconvert-alternative），另 10 条为 site: 宽松匹配噪音（facebook 同名商家等）。→ **Google 侧收录盘面无恶化信号**，与 12-05 复测（2/2 已收录）连续。
+- site: 的 se_results_count 两次运行波动（153 / 76），DFS SERP 计数波动性已知，不作为趋势信号。
+
+### 结论与下一步
+
+- **一句话结论：IndexNow 推送 D+9，Bing 裸域名自命中仍为 0，暂未见收录生效信号；Google 对照侧收录盘面正常。**
+- 观察窗按原计划走到 12-15（D+14）再复查一次；若届时仍 0，IndexNow 路径基本可判无效，Bing 收录转「主动验证 + 内容/外链路径」讨论（届时报 boss 决策，不在本单范围）。
+- 证据：docs/evidence/indexing-recon-2026-12-01/recheck-2026-12-10.json（两次 Bing 运行全量 items、Google bare-domain 异常记录、site: 诊断逐条 breadcrumb 明细及匹配口径修正说明）。

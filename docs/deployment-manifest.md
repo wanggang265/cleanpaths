@@ -40,6 +40,7 @@
 2. `/api/feedback` 405/可达（Functions 在线）；`/admin/feedback` 需 X-Admin-Key（key 在 boss 侧 `~/.cleanpaths/admin.env`）
 3. PT 抽 1 页零波及；visual:regression 若因页面高度变化预期红 → 核销后 `visual:update-baseline` 重锚（P1-5 先例）
 4. 回报带 deployment ID（`<hash>.cleanpaths.pages.dev`）
+5. **IndexNow 推送新增 URL**（工单 2026-12-09）：扩页上线后跑 `node scripts/push-indexnow.mjs <新URL1> <新URL2> ...` 增量推送（key 在 docs/indexnow.env；聚合端点对 Bing/Yandex/Naver 同时生效；验收 200/202，证据落 docs/evidence/）。全量重推也可（`node scripts/push-indexnow.mjs` 读 out/sitemap.xml，幂等无害）。
 
 ## 更新记录
 

@@ -155,6 +155,20 @@ export const PAGES = [
     "schema": "SoftwareApplication + FAQPage"
   },
   {
+    "slug": "jpg-to-svg",
+    "route": "/jpg-to-svg",
+    "type": "tool",
+    "h1": "JPG to SVG Converter",
+    "schema": "SoftwareApplication + FAQPage"
+  },
+  {
+    "slug": "image-to-svg",
+    "route": "/image-to-svg",
+    "type": "tool",
+    "h1": "Image to SVG Converter",
+    "schema": "SoftwareApplication + FAQPage"
+  },
+  {
     "slug": "pt-webp-para-svg",
     "route": "/pt/webp-para-svg",
     "type": "tool-neutral",
