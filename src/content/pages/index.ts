@@ -176,24 +176,10 @@ export const PAGES = [
     "schema": "SoftwareApplication + FAQPage"
   },
   {
-    "slug": "image-to-dxf",
-    "route": "/image-to-dxf",
-    "type": "tool",
-    "h1": "Image to DXF Converter — Cut-Ready Output",
-    "schema": "SoftwareApplication + FAQPage"
-  },
-  {
     "slug": "pt-imagem-para-dxf",
     "route": "/pt/imagem-para-dxf",
     "type": "tool-neutral",
     "h1": "Conversor de Imagem para DXF — Grátis, sem Upload",
-    "schema": "SoftwareApplication + FAQPage"
-  },
-  {
-    "slug": "photo-to-dxf",
-    "route": "/photo-to-dxf",
-    "type": "tool",
-    "h1": "Photo to DXF Converter — Honest, Stylized Results",
     "schema": "SoftwareApplication + FAQPage"
   },
   {
@@ -306,13 +292,6 @@ export const PAGES = [
     "route": "/pt/bmp-para-jpg",
     "type": "tool-neutral",
     "h1": "Conversor de BMP para JPG — Grátis, sem Upload",
-    "schema": "SoftwareApplication + FAQPage"
-  },
-  {
-    "slug": "jpeg-to-dxf",
-    "route": "/jpeg-to-dxf",
-    "type": "tool",
-    "h1": "JPEG to DXF Converter — Cut-Ready Output",
     "schema": "SoftwareApplication + FAQPage"
   },
   {
