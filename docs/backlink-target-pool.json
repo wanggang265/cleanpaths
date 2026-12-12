@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "name": "cleanpaths 外链目标池（SEMrush 反向链接差异池分诊结果）",
+    "version": "1.0",
+    "date": "2026-12-12",
+    "source": "SEMrush Backlink Gap vs svgai.org / svgmaker.io 等 4 竞品，两批共 1200 域，剔除 PBN 农场/赌博站/不可复制头部媒体后 48 个白帽目标",
+    "owner": "wangduoyu 执行 / zhongshu 闸门",
+    "rules": "同域 ≤3 条后弃投；禁买链接/禁 PBN/禁 PR 通稿；每周五回报 已提交/已收录/已拒绝/新增引用域",
+    "status_enum": ["pending", "submitted", "listed", "rejected", "deferred"]
+  },
+  "lines": {
+    "line1_self_serve": {
+      "label": "线1 自助发布（本周）",
+      "targets": [
+        {"domain": "producthunt.com", "as": 51, "action": "正式发布（素材：截图/tagline/首评），需 boss 人工注册提交", "priority": "P0", "status": "pending", "owner": "boss 人工"},
+        {"domain": "tinylaunch.com", "as": null, "action": "注册后提交，需 boss 人工", "priority": "P0", "status": "pending", "owner": "boss 人工"},
+        {"domain": "toolhunt.io", "as": null, "action": "无账号直提，表单已填 80%，待联系人字段拍板后提交；分类首选 Graphic Design，备选 Developer Tools/Productivity", "priority": "P0", "status": "submitted", "owner": "wangduoyu"},
+        {"domain": "buildornot.io", "as": null, "action": "contact 投稿", "priority": "P1", "status": "pending", "owner": "wangduoyu"},
+        {"domain": "101convert.com", "as": 28, "action": "contact 投稿（转换工具导航，竞品4有144条链）", "priority": "P1", "status": "pending", "owner": "wangduoyu"},
+        {"domain": "allsvgicons.com", "as": null, "action": "curl 403，浏览器深查提交入口", "priority": "P1", "status": "pending", "owner": "wangduoyu"},
+        {"domain": "svglab.app", "as": null, "action": "无明显入口，浏览器深查", "priority": "P2", "status": "pending", "owner": "wangduoyu"},
+        {"domain": "uicomet.com", "as": null, "action": "无明显入口，浏览器深查", "priority": "P2", "status": "pending", "owner": "wangduoyu"},
+        {"domain": "dev.to", "as": 70, "action": "【已由 lengqidong cron dc96dd1efec5 覆盖】新文章挂 B 线滩头词，不重复派", "priority": "merged", "status": "listed", "owner": "lengqidong"},
+        {"domain": "hashnode.com", "as": null, "action": "【lengqidong cron 覆盖】改写平台轮换第2位", "priority": "merged", "status": "listed", "owner": "lengqidong"},
+        {"domain": "medium.com", "as": null, "action": "【lengqidong cron 覆盖】改写平台轮换第3位", "priority": "merged", "status": "listed", "owner": "lengqidong"},
+        {"domain": "csdn.net", "as": 55, "action": "轮换第4位，注册需手机号=boss 动作，未注册前任务卡不排", "priority": "P3", "status": "deferred", "owner": "boss 注册后 lengqidong"}
+      ]
+    },
+    "line2_niche_community": {
+      "label": "线2 利基社区金矿（下周启动，单条价值最高）",
+      "targets": [
+        {"domain": "sawmillcreek.org", "as": 40, "action": "CNC/木工论坛。Reddit runbook 同打法：养号1周（签到/答问）再发教程帖自然带链。与 lengqidong Reddit 线错开日期", "priority": "P0", "status": "pending", "owner": "wangduoyu 派 lengqidong"},
+        {"domain": "atomm.com", "as": 36, "action": "xTool 激光雕刻官方社区。同养号打法，教程主题=image-to-DXF for xTool", "priority": "P0", "status": "pending", "owner": "wangduoyu 派 lengqidong"},
+        {"domain": "itch.io", "as": 83, "action": "独立开发者社区，可挂工具页。优先级次于两个 CNC 社区", "priority": "P2", "status": "pending", "owner": "wangduoyu"}
+      ]
+    },
+    "line3_media_outreach": {
+      "label": "线3 媒体 outreach（下周，模板起草 duoshou / 发信 boss）",
+      "targets": [
+        {"domain": "wondershare.com", "as": 74, "action": "榜单收录请求（附简介+截图），一封模板走全家族", "priority": "P0", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.fr", "as": 55, "action": "同组", "priority": "P0", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.it", "as": 46, "action": "同组", "priority": "P0", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.tw", "as": 39, "action": "同组", "priority": "P1", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.cn", "as": 38, "action": "同组", "priority": "P1", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.de", "as": 54, "action": "同组", "priority": "P1", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.es", "as": 54, "action": "同组", "priority": "P1", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.com.br", "as": 49, "action": "同组", "priority": "P1", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.com.ru", "as": 45, "action": "同组", "priority": "P2", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.kr", "as": 42, "action": "同组", "priority": "P2", "status": "pending", "group": "wondershare"},
+        {"domain": "wondershare.ae", "as": 39, "action": "同组", "priority": "P2", "status": "pending", "group": "wondershare"},
+        {"domain": "media.io", "as": 61, "action": "万兴系产品站，随 wondershare 组同模板", "priority": "P1", "status": "pending", "group": "wondershare"},
+        {"domain": "iskysoft.com", "as": 46, "action": "万兴系产品站，同组", "priority": "P2", "status": "pending", "group": "wondershare"},
+        {"domain": "cssauthor.com", "as": 34, "action": "设计榜单站投稿/收录申请", "priority": "P0", "status": "pending"},
+        {"domain": "makeuseof.com", "as": 62, "action": "免费软件推荐媒体，投稿 pitch", "priority": "P1", "status": "pending"},
+        {"domain": "ilovefreesoftware.com", "as": 29, "action": "免费软件评测站，收录申请", "priority": "P1", "status": "pending"},
+        {"domain": "fixthephoto.com", "as": 54, "action": "图像工具评测媒体，投稿 pitch", "priority": "P1", "status": "pending"},
+        {"domain": "moyens.net", "as": 33, "action": "软件推荐媒体，投稿 pitch", "priority": "P2", "status": "pending"},
+        {"domain": "aranzulla.it", "as": 66, "action": "意大利语教程媒体，投稿 pitch（英文站，低优先）", "priority": "P2", "status": "pending"},
+        {"domain": "habr.com", "as": 73, "action": "俄文技术社区发文，暂缓", "priority": "P3", "status": "deferred"},
+        {"domain": "newsletter(substack/beehiiv/ghost)", "as": "88/50/50", "action": "找 SVG/前端/CNC 主题通讯作者，每周 5-10 封推荐邮件", "priority": "P1", "status": "pending", "recurring": "weekly"}
+      ]
+    },
+    "line4_ai_directories": {
+      "label": "线4 AI 工具目录（待 boss 产品决策：是否加轻量 AI 功能换入场券）",
+      "targets": [
+        {"domain": "topai.tools", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "aitoolnet.com", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "mossai.org", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "getaitool.in", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "aiwizard.ai", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "aidive.org", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "navtools.ai", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "meetnewai.com", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "thejoai.com", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "aiaxio.com", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "visionaryhub.ai", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "uselumen.ai", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "aisignalbase.com", "as": null, "action": "待决策", "priority": "blocked", "status": "deferred"},
+        {"domain": "glarity.app", "as": 33, "action": "待决策", "priority": "blocked", "status": "deferred"}
+      ]
+    },
+    "midterm_stats_sites": {
+      "label": "中期 统计引用站（依赖数据资产页，A组优化见效后由 zhongshu 立项）",
+      "targets": [
+        {"domain": "zipdo.co", "as": 27, "action": "做『SVG/DXF 转换实测数据』资产页后投稿求引用", "priority": "midterm", "status": "deferred"},
+        {"domain": "worldmetrics.org", "as": 26, "action": "同上", "priority": "midterm", "status": "deferred"},
+        {"domain": "wifitalents.com", "as": 28, "action": "同上", "priority": "midterm", "status": "deferred"},
+        {"domain": "gitnux.org", "as": 47, "action": "同上", "priority": "midterm", "status": "deferred"}
+      ]
+    }
+  }
+}
