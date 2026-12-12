@@ -20,7 +20,7 @@
 | dev.to 文章1 | 2026-10 首发 | ✅ 已收录 | rank9 dofollow，唯一有权重引用域 |
 | loker.qzz.io 文章 | 2026-11 | 已提交 | rank0 |
 
-## B · 工单 E 线1（自助发布，执行：冷启动 lengqidong；PH 发布动作：boss 云手机）
+## B · 工单 E 线1（自助发布，执行：冷启动 lengqidong；PH 发布动作：boss 自有设备）
 | 平台 | 类型 | 状态 | 备注 |
 |---|---|---|---|
 | Product Hunt | 正式发布 | 待执行 | 需素材：截图/tagline/首评；账号动作 boss |

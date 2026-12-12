@@ -22,3 +22,7 @@ design-source/build/truth-receipts.log
 # batch artifacts kept out of repo (zip lives at /home/ubuntu/design-handoffs/cleanpaths/)
 /design-handoff-v1.zip
 /.truth-pre-write.snapshot
+
+# GEO-3 sensitive ops docs: account names, IPs, warming tactics (repo is PUBLIC)
+docs/geo3-coldstart-execution-runbook-v1.md
+docs/geo-offsite-distribution-plan-v1.md
