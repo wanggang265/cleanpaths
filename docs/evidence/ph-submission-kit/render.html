@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><body style="margin:0">
+<img id="i" src="logo.svg" style="image-rendering:auto">
+<script>
+const p = new URLSearchParams(location.search).get('size') || 240;
+document.getElementById('i').style.width = p + 'px';
+document.getElementById('i').style.height = p + 'px';
+</script>
+</body></html>
