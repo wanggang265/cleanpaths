@@ -102,7 +102,7 @@ title: "CleanPaths 外链执行台账"
 | Betalist |  |  |  |  |  | 方案 W2 批量，未开始 |
 | Indie Hackers |  |  |  |  |  | 方案 W2 批量，未开始 |
 | tinylaunch.com |  |  |  |  |  | 线1 待执行（执行：冷启动 lengqidong） |
-| toolhunt.io |  |  |  |  |  | 线1 待执行（执行：冷启动 lengqidong） |
+| toolhunt.io | /submit/ 表单直提 | 2026-12-12 | 已提交待审（editorial review） |  | 待收录后查 | Agent 直提成功：CleanPaths+UTM+A4简介+定价备注；分类 Graphic Design+Productivity；联系人 Wang Gang / support@cleanpaths.io（CF 转发已核）；预案按 zhongshu 预设规则执行不阻塞 |
 | buildornot.io |  |  |  |  |  | 线1 待执行（执行：冷启动 lengqidong） |
 | allsvgicons.com |  |  |  |  |  | 线2 待执行；素材用 svg-icon-to-png 流程出 logo PNG |
 | svglab.app |  |  |  |  |  | 线2 待执行 |
