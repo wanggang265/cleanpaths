@@ -15,8 +15,6 @@ const TOOLS_MENU: Array<[string, string]> = [
   ['/image-to-svg/', 'Image to SVG'],
   // design-handoff v1.7 (06 laser batch): EN footer Tools group +2,
   // position verbatim — after WebP to SVG, before Samples gallery.
-  ['/image-to-dxf/', 'Image to DXF'],
-  ['/photo-to-dxf/', 'Photo to DXF'],
   // design-handoff v1.9 (07 batch2 format pairs): EN footer Tools group +8,
   // position verbatim — after Photo to DXF, before Samples gallery
   // (truth footer order: WebP to PNG, WebP to JPG, SVG to PNG, JPEG to JPG,
@@ -28,7 +26,6 @@ const TOOLS_MENU: Array<[string, string]> = [
   ['/svg-to-jpg/', 'SVG to JPG'],
   ['/gif-to-jpg/', 'GIF to JPG'],
   ['/bmp-to-jpg/', 'BMP to JPG'],
-  ['/jpeg-to-dxf/', 'JPEG to DXF'],
 ];
 
 /**

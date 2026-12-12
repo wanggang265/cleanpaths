@@ -38,8 +38,6 @@ const TOOL_ROUTES = new Set([
   '/screenshot-to-svg/',
   '/jfif-to-jpg/',
   '/pt/jfif-para-jpg/',
-  '/image-to-dxf/',
-  '/photo-to-dxf/',
 ]);
 
 /** Routes with NO header CTA (05 v1.13 §H negative sentinel: scenario page
@@ -54,8 +52,8 @@ export const PT_EN_PAIR: Record<string, string> = {
   '/pt/jfif-para-jpg/': '/jfif-to-jpg/',
   '/pt/jfif-para-png/': '/jfif-to-png/',
   '/pt/webp-para-svg/': '/webp-to-svg/',
-  '/pt/imagem-para-dxf/': '/image-to-dxf/',
-  '/pt/foto-para-dxf/': '/photo-to-dxf/',
+  '/pt/imagem-para-dxf/': '/jpg-to-dxf/',
+  '/pt/foto-para-dxf/': '/jpg-to-dxf/',
   // 07 batch2: 8 new PT pages — PT footer/header "English version" link target.
   '/pt/webp-para-png/': '/webp-to-png/',
   '/pt/webp-para-jpg/': '/webp-to-jpg/',
@@ -64,7 +62,7 @@ export const PT_EN_PAIR: Record<string, string> = {
   '/pt/svg-para-jpg/': '/svg-to-jpg/',
   '/pt/gif-para-jpg/': '/gif-to-jpg/',
   '/pt/bmp-para-jpg/': '/bmp-to-jpg/',
-  '/pt/jpeg-para-dxf/': '/jpeg-to-dxf/',
+  '/pt/jpeg-para-dxf/': '/jpg-to-dxf/',
   // 2b batch3 (05-copy-freeze-v1.18): 3 new PT DXF pages — PT footer/header "English version" link target.
   '/pt/png-para-dxf/': '/png-to-dxf/',
   '/pt/jpg-para-dxf/': '/jpg-to-dxf/',

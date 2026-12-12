@@ -262,3 +262,9 @@
 - 口径修订提案（归 boss/督办裁决）：A 剔除 404/扫描器流量复算；B 静态桶单列 ≥80% + HTML 探针为主；C 修 index.txt 覆盖缺口（预计 zone +8pp，规则改动需另单）。zone-wide ≥80% 在当前流量结构下不可达
 - token 事实：api-token.pages（944f32f6）系 7 月旧 token 无 zone scope；实际用 api-token（9775632c）= spec 前置校验同一把 ✓
 - 遗留：四规则本体零异常零回滚需求；index.txt 覆盖缺口与口径修订待派单；spec §6 静态线 T+7 未达，保持开单状态待口径裁决后复测
+
+
+### OD-15 DXF 三路由 301 收口（2026-12-12，boss 总工单 W1-3，wangduoyu 执行，✅ 完成+PT 对位待裁）
+- **已完成并生产实证**：/jpeg-to-dxf/ /image-to-dxf/ /photo-to-dxf/ → 301 → /jpg-to-dxf/（保留目标判据：老页+排名 2.8 首页位+唯一有流量记录）。实现=CF Pages _redirects（三条源路径带尾斜杠）。route-mapping v1.11→v1.12 删 3 条目（seal 链 receipt bb87ee51，authorized 3 undeclared 0）；image-to-svg 2 处+jpg-to-dxf 1 处正文互链改指/去链（guard 同批）；src 侧删 3 content ts+3 app 壳+sitemap 47 断言+SiteFooter/SiteHeader 清理；PT 三页（jpeg/imagem/foto-para-dxf）languages.en/x-default 改指 /jpg-to-dxf/ 防 hreflang 断链。实证：301×3 ✓、sitemap 47 零退役 URL ✓、image-to-svg 页零残留 ✓、PT hreflang 三指针干净 ✓、CF purge 三 URL ✓
+- **⚠️ CF Pages _redirects 语法坑（记档）**：源路径不带尾斜杠时规则被静默忽略（部署专属域直测 404 定位；带斜杠后生效）。先例两条均带斜杠，本批首条未带踩坑。**写 _redirects 一律源带尾斜杠**
+- **待 boss 裁决（OPEN）**：PT 对位三页 /pt/jpeg-para-dxf/ /pt/imagem-para-dxf/ /pt/foto-para-dxf/ 本体仍在部署（各 canonical 自指正常，English version 链指 /jpg-to-dxf/）。工单未覆盖 PT 线。选项：A 同样 301 收口到 /pt/jpg-para-dxf/（hreflang 对位重组）；B 保留（PT 词量 jps/imagen/foto 与 jpg 语义有差，PT 竞争小非迫切）。倾向 A（与 EN 侧对称，防 PT 侧未来同病），等 boss 点头

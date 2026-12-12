@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description,
   alternates: {
     canonical: '/pt/imagem-para-dxf/',
-    languages: { en: '/image-to-dxf/', 'pt-BR': '/pt/imagem-para-dxf/', 'x-default': '/image-to-dxf/' },
+    languages: { en: '/jpg-to-dxf/', 'pt-BR': '/pt/imagem-para-dxf/', 'x-default': '/jpg-to-dxf/' },
   },
   openGraph: openGraphFor({ title, description, url: '/pt/imagem-para-dxf/', locale: 'pt_BR' }),
 };

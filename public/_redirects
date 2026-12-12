@@ -5,3 +5,8 @@
 # P0-3b: /svg-to-dxf/ retired -> canonical converter route (recon 404-recon-2026-11-24 §6.1,
 # 督办修正目标 = /svg-to-dxf-converter/, 目标为裸转换器路由; CF Pages _redirects 语法)
 /svg-to-dxf/ /svg-to-dxf-converter/ 301
+
+# W1-301收口 (boss 工单 2026-12-12): DXF 变体路由退役 -> /jpg-to-dxf/ (route-mapping v1.12)
+/jpeg-to-dxf/ /jpg-to-dxf/ 301
+/image-to-dxf/ /jpg-to-dxf/ 301
+/photo-to-dxf/ /jpg-to-dxf/ 301
