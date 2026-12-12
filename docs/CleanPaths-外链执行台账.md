@@ -72,25 +72,25 @@ title: "CleanPaths 外链执行台账"
 
 | # | 来源 URL | 来源类型 | 目标页 | 锚文本 | 链接属性 | 上线日期 | 已索引 | 引荐访问 | 备注 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 |  |  |  |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |  |  |  |
-| 3 |  |  |  |  |  |  |  |  |  |
-| 4 |  |  |  |  |  |  |  |  |  |
-| 5 |  |  |  |  |  |  |  |  |  |
-| 6 |  |  |  |  |  |  |  |  |  |
-| 7 |  |  |  |  |  |  |  |  |  |
-| 8 |  |  |  |  |  |  |  |  |  |
-| 9 |  |  |  |  |  |  |  |  |  |
-| 10 |  |  |  |  |  |  |  |  |  |
-| 11 |  |  |  |  |  |  |  |  |  |
-| 12 |  |  |  |  |  |  |  |  |  |
-| 13 |  |  |  |  |  |  |  |  |  |
-| 14 |  |  |  |  |  |  |  |  |  |
-| 15 |  |  |  |  |  |  |  |  |  |
-| 16 |  |  |  |  |  |  |  |  |  |
-| 17 |  |  |  |  |  |  |  |  |  |
-| 18 |  |  |  |  |  |  |  |  |  |
-| 19 |  |  |  |  |  |  |  |  |  |
+| 1 | https://dev.to/gang_wang_cb7af8b5be517ea/i-built-an-image-to-dxf-conve | 内容平台 | cleanpaths.io/?utm_source=devto… | this browser-based converter | dofollow rank9 | 2026-11-20 | ✓ | - | HTTP200 挂链+UTM ✓ 唯一有权重源 |
+| 2 | https://loker.qzz.io/gang_wang_cb7af8b5be517ea/free-image-tracer-vs-cu | GEO文章 | 未记录 | 未记录 | ? | 2026-11-xx | 待GSC | - | HTTP404 文章页已消失→确认重发或弃 |
+| 3 | https://www.sideprojectors.com/project/104494/cleanpaths | 目录 | cleanpaths.io/ | 品牌锚 | ? | 2026-11-xx | 待GSC | - | HTTP200 挂链+UTM ✓ |
+| 4 | https://www.cocoristorante.it/new-series-of-beverages/ | CMS评论 | 未记录 | 未记录 | ? | 2026-11.18 | 待GSC | - | W0 200 挂链✓ |
+| 5 | https://ashiya-purin.com/hpgen/HPB/entries/3.html | CMS评论 | 未记录 | 未记录 | ? | 2026-11.21 | 待GSC | - | W5 200 挂链✓ |
+| 6 | https://www.bakerella.com/yummy-mummy-snack-cakes/ | CMS评论 | 未记录 | 未记录 | ? | 2026-11.21 | 待GSC | - | W7 200 无链(WP) |
+| 7 | https://germanistika.unizd.hr/fotogalerija/emodule/25811/eitem/5012/us | CMS评论 | 未记录 | 未记录 | ? | 2026-11.7 | 待GSC | - | W8 000 连接失败 |
+| 8 | https://www.westutter.org/post/neurogenic-vs-developmental-stuttering | CMS评论 | 未记录 | 未记录 | ? | 2026-11.7 | 待GSC | - | W6 200 无链(Wix JS) |
+| 9 | https://www.dinoseries.com/post/getting-to-know-your-sponsors-dco-indu | CMS评论 | 未记录 | 未记录 | ? | 2026-11.10 | 待GSC | - | W4 200 无链(Wix JS) |
+| 10 | https://www.houseonwilshire.com/post/garage-floor-makeover-with-hello- | CMS评论 | 未记录 | 未记录 | ? | 2026-11.15 | 待GSC | - | W0 200 无链(Wix JS) |
+| 11 | https://www.10000donors.com/post/sorry-not-sorry | CMS评论 | 未记录 | 未记录 | ? | 2026-11.15 | 待GSC | - | W0 200 无链(Wix JS) |
+| 12 | https://www.undoubtstudio.com/post/how-to-rebrand-your-business-step-b | CMS评论 | 未记录 | 未记录 | ? | 2026-11.16 | 待GSC | - | W0 404 死页 |
+| 13 | https://www.petc4.smilebasic.com/post/%E7%A7%8B%E3%81%AE%E5%A4%9C%E9%9 | CMS评论 | 未记录 | 未记录 | ? | 2026-11.17 | 待GSC | - | W5 200 无链(JS) |
+| 14 | https://www.bakerella.com/summer-time-sweets/ | CMS评论 | 未记录 | 未记录 | ? | 2026-11.25 | 待GSC | - | W42 200 无链(WP) |
+| 15 | https://www.babybumphotography.com/unique-maternity-photoshoot-poses-w | CMS评论 | 未记录 | 未记录 | ? | 2026-11.26 | 待GSC | - | W3 200 挂链✓ |
+| 16 | https://www.hq.vevo.com/press/vevo-launches-24-7-music-video-channels- | CMS评论 | 未记录 | 未记录 | ? | 2026-11.30 | 待GSC | - | W12 200 无链(JS) |
+| 17 | https://smt-maskiner.dk/flotte-brugte-maskiner | CMS评论 | 未记录 | 未记录 | ? | 2026-12.6 | 待GSC | - | W3 456 反爬不可测 |
+| 18 | https://www.saashub.com/cleanpaths-alternatives | 目录 | cleanpaths.io/ | 品牌锚 | ? | 2026-11-xx | 待GSC | - | CF拦截 curl 不可自查→人工浏览器复核 |
+| 19 | https://www.viesearch.com/ | 目录 | cleanpaths.io/ | 品牌锚 | ? | 2026-10-xx | 待GSC | - | 50+天审核中 listing 无URL |
 | 20 |  |  |  |  |  |  |  |  |  |
 
 ---
