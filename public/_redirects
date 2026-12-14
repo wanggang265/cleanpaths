@@ -10,3 +10,12 @@
 /jpeg-to-dxf/ /jpg-to-dxf/ 301
 /image-to-dxf/ /jpg-to-dxf/ 301
 /photo-to-dxf/ /jpg-to-dxf/ 301
+
+# 12-14 抽验补丁: _redirects 源路径为精确匹配, 裸形式(无斜杠)不命中; 且退役路由
+# 已无目录、不触发 CF 自动斜杠归一(308) → 裸形式必须显式规则, 否则 404
+/jpeg-to-dxf /jpg-to-dxf/ 301
+/image-to-dxf /jpg-to-dxf/ 301
+/photo-to-dxf /jpg-to-dxf/ 301
+
+# 同型缺口补齐: svg-to-dxf 裸形式 (11-24 退役批次同型问题)
+/svg-to-dxf /svg-to-dxf-converter/ 301
