@@ -85,6 +85,13 @@ function digitalShipping(): Record<string, unknown> {
   return {
     '@type': 'OfferShippingDetails',
     shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'USD' },
+    // GSC merchant warnings 2026-12-14: complete recommended fields (digital = worldwide, instant)
+    shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'WW' },
+    deliveryTime: {
+      '@type': 'ShippingDeliveryTime',
+      handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
+      transitTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
+    },
   };
 }
 
@@ -97,7 +104,15 @@ function returnPolicy(returnWindowDays: number | null): Record<string, unknown> 
       returnWindowDays === null
         ? 'https://schema.org/MerchantReturnNotPermitted'
         : 'https://schema.org/MerchantReturnFiniteReturnWindow',
-    ...(returnWindowDays === null ? {} : { merchantReturnDays: returnWindowDays }),
+    ...(returnWindowDays === null
+      ? {}
+      : {
+          merchantReturnDays: returnWindowDays,
+          // GSC merchant warnings 2026-12-14: full refund via Creem = FreeReturn;
+          // refund requested by email to support@ — ReturnByMail is the closest enum.
+          returnMethod: 'https://schema.org/ReturnByMail',
+          returnFees: 'https://schema.org/FreeReturn',
+        }),
   };
 }
 
