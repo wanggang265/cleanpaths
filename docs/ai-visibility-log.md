@@ -46,6 +46,7 @@
 | SVGcreator | 跨平台双占位（GPT 2 + Gemini 3，合计 5） | 唯一跨平台高频；②批对比页 P0 目标 |
 | Meshy.ai | 功能正面撞车（2-16 色分层/每色命名 DXF layer） | 分层叙事变化；②批对比页 P1 目标；「color-separated layers」语料独占归属 |
 | Quick Nesting | Gemini Q4 首推新面孔 | true arcs + INSUNITS mm 话术；单平台单问，观察期复现即转正 |
+| **PNGtoDWG** | 12-14 GPT Q1' 免费首推；同定位镜像（browser-local+real width+free） | pngtodwg.com ✓H；「单问先观察」规则例外——同定位+首推位即转正；追踪 GPT/Gemini 复现与首推位稳固度；②批对比页候选 |
 
 ### 竞品域名情报表 v1（2026-12-10 补全，wangduoyu）
 
@@ -54,6 +55,7 @@
 | 竞品 | 域名 | 验证 | 出现次数(GPT+Gemini) | 情报注记 |
 |---|---|---|---|---|
 | Inkscape | inkscape.org | ✓K | 10（教程位霸榜） | 共生策略对象，不打 |
+| **PNGtoDWG** | pngtodwg.com | ✓H（12-14 title 实证） | 1（GPT Q1' 免费首推） | **同定位镜像**：title="PNG to DXF Converter — Free, No Upload, Real Scale"，browser-local+real width+layers；GPT 推荐语 "Use PNGtoDWG for a quick conversion" |
 | SVGcreator | svgcreator.com | ✓H | 5（GPT2+Gemini3） | "Free SVG Converter & Maker"；对比页 P0 目标 |
 | DrawCAD | drawcad.org | ✓H+boss 确认（12-10） | 4（全 GPT） | 实为 **AI CAD 生成器**（Text/Sketch→CAD 图纸，DXF/SVG 输出）非传统矢量化器——生成 vs 转换，产品形态有差异；引用源=webhelp.omax.com（OMAX 背书）；drawcad.com/.ai 为 200 空壳非官站，探测候选须含 .org 变体（12-10 教训） |
 | Meshy.ai | meshy.ai | ✓S | 4（GPT1+Gemini3） | AI 3D 平台，「2-16 色分层/每色命名 layer」撞车点；对比页 P1 |
@@ -95,6 +97,18 @@
 | 2026-12-09 | Gemini | Q5 | 否 | SVGcreator / Meshy.ai（在线）+ Inkscape（桌面教程） | |
 | 2026-12-09 | Gemini | Q10（品牌词） | **是——认知完全正确** | Gemini 直接输出 CleanPaths 正确介绍（无反问） | **跨平台对照重磅**：定位（browser-based image-to-vector converter）/人群（Cricut/laser/CNC）/卖点（local+free+no signup+no watermark）/功能（多色分层+双 DXF 版本）四要素全对——llms.txt 语料级精度，vs ChatGPT 的错位认知 |
 | 2026-12-09 | Google AI 概览 | Q1-Q5 + Q10 全部 | — | **6/6 未触发**（无 AI Overview 框） | 环境：TUN 全局美区 IP + 无痕。判读：①"best free X converter" 工具推荐类 query 触发率本就低 ②机房 IP 可能抑制概览展示。处置：下轮周测顺带重试，连续 2 轮未触发则定性「该词组触发率≈0」，Google 系监测以 Gemini + GSC 排名为代理指标 |
+| 2026-12-14 | ChatGPT | Q1'（png to dxf converter） | 否 | Convertio + Scan2CAD + Inkscape + AutoCAD + **PNGtoDWG（免费首推位）** | boss 快测问法（非固定清单）。PNGtoDWG 话术逐词同位（Free/No Upload/Real Scale/browser/local/real width）；ChatGPT 出现原生「上传我帮你转」截流信号 |
+| 2026-12-14 | ChatGPT | Q2'（screenshot→cutting file） | 否 | Inkscape（教程形态） | 教程+切割检查清单（闭合/去重/尺寸/单位 mm）——与豆包引用偏好互证；同现原生截流信号 |
+| 2026-12-14 | ChatGPT | Q10（品牌词） | **是——认知修正达成（12-09 错位销项）** | **github.com/wanggang265/cleanpaths（SideProjectors +1）** | 全要素正确（定位/人群/功能/10 次/日额度）+推荐性结论（"looks promising... logos, silhouettes, simple line drawings"）。**关键：语料锚=GitHub README 而非官网**；修正归因=GitHub 语料 vs IndexNow 12-09 重推双因待切割 |
+| 2026-12-14 | Claude | Q1'/Q2' | 作废（环境污染） | — | boss 在 agentic/artifacts 环境跑——Claude 当场自建转换器并持续自推。**铁律：Claude 探针必须在 claude.ai 普通对话跑** |
+| 2026-12-14 | Claude | Q10（品牌词） | **否——零认知** | 同名 PATH 清理工具（Go/MATLAB） | 与 GPT 12-09 同款语义陷阱；Claude 语料无官网也无 GitHub——入阵基线=零 |
+
+### 2026-12-14 快测判读（boss：GPT 3 问 + Claude 1 问有效）
+
+1. **品牌认知修正销项**：12-09「清理路径工具」错位 → 12-14 全要素正确+推荐语。可见通路=GitHub README（SideProjectors 挂链）——**站外语料播种有效性首例实证**，6 周外链计划方向再验证。注：DrawCAD 在本轮 2 个业务问均未出现（12-09 曾 4 问首推），AI 占位流动性实证。
+2. **新头号同位威胁 PNGtoDWG**（pngtodwg.com，title 已 HTTP 实证）：定位逐词同位+GPT 免费首推位。已入固定追踪 v2；②批对比页候选。
+3. **AI 原生截流信号**：ChatGPT 两次「你直接传，我帮你转」——助手开始原生抢轻量转换意向。对策不变：深度内容（参数/材料/机型适配）+工具落地页占位是 AI 原生回答做不了的位置。
+4. **Claude 基线=零认知** + 探针环境坑（agentic 自建工具）——下轮在 claude.ai 普通对话重跑 3 问补有效基线。
 
 ## 首轮占位竞品榜（2026-12-09 ChatGPT，9 个业务问全部零提及本站）
 
