@@ -55,7 +55,7 @@
 | 竞品 | 域名 | 验证 | 出现次数(GPT+Gemini) | 情报注记 |
 |---|---|---|---|---|
 | Inkscape | inkscape.org | ✓K | 10（教程位霸榜） | 共生策略对象，不打 |
-| **PNGtoDWG** | pngtodwg.com | ✓H（12-14 title 实证） | 1（GPT Q1' 免费首推） | **同定位镜像**：title="PNG to DXF Converter — Free, No Upload, Real Scale"。**12-14 深侦察**：注册 2026-05-25（仅 7 个月，年龄论破产）；8 URL 关键词页架构（每页=一个精确问法）；llms.txt H1=查询词、每页行=预嚼答案句+下游工具锚定（AutoCAD/LibreCAD/laser）——**GPT 引用句=其 llms.txt 原句逐字复述（实锤语料通路）**；FAQPage×12、robots 全放行。咱差距=品牌域（结构性）+咱 llms.txt 每页行过短+分发晚 4 个月。行动：llms.txt 对标重写+清 junk schema（ShippingDeliveryTime 模板残留） |
+| **PNGtoDWG** | pngtodwg.com | ✓H（12-14 title 实证） | 1（GPT Q1' 免费首推） | **同定位镜像**：title="PNG to DXF Converter — Free, No Upload, Real Scale"。**12-14 深侦察**：注册 2026-05-25（仅 7 个月，年龄论破产）；8 URL 关键词页架构（每页=一个精确问法）；llms.txt H1=查询词、每页行=预嚼答案句+下游工具锚定（AutoCAD/LibreCAD/laser）——**GPT 引用句=其 llms.txt 原句逐字复述（实锤语料通路）**；FAQPage×12、robots 全放行。咱差距=品牌域（结构性）+咱 llms.txt 每页行过短+分发晚 4 个月。行动：llms.txt 对标重写+清 junk schema（ShippingDeliveryTime 模板残留）。**12-14 boss Semrush 复核：Google organic=0（Top Keywords: jpg to dwg/png to dwg converter/png to cad/png a dwg，均无有效排名）——零 Google 排名仍被 GPT 首推=AI 引用与 Google 排名双通道分离实证（AI 引荐流量只在其站方 GA4 可见）；backlinks=234（≈33 条/月分发强度）→ W2 量级裁决：不加码照跑** |
 | SVGcreator | svgcreator.com | ✓H | 5（GPT2+Gemini3） | "Free SVG Converter & Maker"；对比页 P0 目标 |
 | DrawCAD | drawcad.org | ✓H+boss 确认（12-10） | 4（全 GPT） | 实为 **AI CAD 生成器**（Text/Sketch→CAD 图纸，DXF/SVG 输出）非传统矢量化器——生成 vs 转换，产品形态有差异；引用源=webhelp.omax.com（OMAX 背书）；drawcad.com/.ai 为 200 空壳非官站，探测候选须含 .org 变体（12-10 教训） |
 | Meshy.ai | meshy.ai | ✓S | 4（GPT1+Gemini3） | AI 3D 平台，「2-16 色分层/每色命名 layer」撞车点；对比页 P1 |
