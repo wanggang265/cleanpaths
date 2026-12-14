@@ -3,12 +3,14 @@
  *
  * Rules enforced here:
  * - Product/SoftwareApplication always carry `image` as ABSOLUTE URL.
- * - Digital delivery, nothing shipped: offers now DO carry
- *   hasMerchantReturnPolicy / shippingDetails (boss ruling 2026-12-03, OD-11 —
- *   overturns the 2026-11 audit ruling that omitted them). Return categories
- *   must mirror /refund/ verbatim: one-time purchases = 30-day full refund
- *   (MerchantReturnFiniteReturnWindow, merchantReturnDays 30); Monthly Pass and
- *   the $0 free tier = MerchantReturnNotPermitted; shipping = 0 USD digital.
+ * - Digital delivery, nothing shipped: offers carry hasMerchantReturnPolicy
+ *   (OD-11, 2026-12-03). Return categories must mirror /refund/ verbatim:
+ *   one-time purchases = 30-day full refund (MerchantReturnFiniteReturnWindow,
+ *   merchantReturnDays 30); Monthly Pass and the $0 free tier =
+ *   MerchantReturnNotPermitted.
+ * - 2026-12-14 boss GO (junk schema cleanup): offer shipping/logistics fields
+ *   removed site-wide — a digital product has no logistics semantics.
+ *   Supersedes the OD-11 shipping portion.
  * - No review / aggregateRating anywhere — no real data (03 / open-items).
  * - FAQPage is generated from the page's own frozen FAQ markup.
  */
@@ -80,21 +82,6 @@ export function breadcrumbList(opts: { route: string; name: string }): Record<st
 
 /* ---------------- Digital-delivery offer mixins (OD-11, 2026-12-03) -------- */
 
-/** shippingDetails: digital delivery — nothing is shipped, 0 USD. */
-function digitalShipping(): Record<string, unknown> {
-  return {
-    '@type': 'OfferShippingDetails',
-    shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'USD' },
-    // GSC merchant warnings 2026-12-14: complete recommended fields (digital = worldwide, instant)
-    shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'WW' },
-    deliveryTime: {
-      '@type': 'ShippingDeliveryTime',
-      handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
-      transitTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
-    },
-  };
-}
-
 /** hasMerchantReturnPolicy: category must mirror /refund/ terms verbatim. */
 function returnPolicy(returnWindowDays: number | null): Record<string, unknown> {
   return {
@@ -142,7 +129,6 @@ export function softwareApplication(opts: {
       description: 'Free tier: 10 conversions per day, full quality, no watermark.',
       // $0 free tier: nothing to return (OD-11; mirrors /refund/ scope)
       hasMerchantReturnPolicy: returnPolicy(null),
-      shippingDetails: digitalShipping(),
     },
   };
 }
@@ -203,9 +189,8 @@ function offer(name: string, price: string, summary: string, returnWindowDays: n
     url: `${SITE_URL}/pricing/`,
     itemCondition: 'https://schema.org/NewCondition',
     description: summary,
-    // OD-11: per-offer return policy mirrors /refund/ verbatim; digital 0-USD shipping
+    // OD-11: per-offer return policy mirrors /refund/ verbatim
     hasMerchantReturnPolicy: returnPolicy(returnWindowDays),
-    shippingDetails: digitalShipping(),
   };
 }
 
