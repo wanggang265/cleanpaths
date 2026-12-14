@@ -17,41 +17,56 @@ title: "CleanPaths 外链执行台账"
 
 ---
 
-## A · 存量引用域分层（25 个）
+## A · 存量引用域分层（40 个 · 12-14 DFS 全量实测）
 
-> 判据见方案 §1.4。填 `A` / `B` / `C`，未查的留空；「有无流量」填 是/否，「已索引」填 是/否。
+> 判据见方案 §1.4（§1.4 原文不在本仓，12-14 分层按以下重构口径执行：**A=dofollow+rank≥400+内容/目录渠道+主题可接受；B=真实存在但 nofollow 或评论线遗产；C=未挂链/未过审/不可见**。§1.4 找回后须复核一遍。rank 为 DataForSEO 0-1000 制，越高越强。）
 
 | # | 域名 | 来源类型 | 有无流量 | 已索引 | 主题相关 | 档位 | 处理备注 |
 |---|---|---|---|---|---|---|---|
-| 1 | dev.to | 文章平台 | — | 是 | 是 | A（待分层复核） | 2026-10 首发「文章1」已收录；rank9 dofollow，唯一有权重引用域 |
-| 2 | sideprojectors.com | 目录站 | — | 是 | — | — | 2026-10-26 提交，已收录（rank0）；链接已验证挂 UTM |
-| 3 | saashub.com | 目录站 | — | 是 | — | — | 2026-10-22 提交，已收录；挂链待 boss 人工复核（saashub.com/cleanpaths） |
-| 4 | alternativeto.net | 目录站 | — | — | — | — | 2026-10-22 提交；审核慢属正常 |
-| 5 | loker.qzz.io | 文章平台 | — | — | — | — | 2026-11 文章已提交；rank0 |
-| 6 | viesearch.com | 目录站 | — | — | — | — | 10-21~26 批次；50+ 天未过审，按 C 单纪律不再等待 |
-| 7 | openupvote.com | 目录站 | — | — | — | — | 同 10-21~26 批次 |
-| 8 | listoffreeware.com | 目录站 | — | — | — | — | 同 10-21~26 批次 |
-| 9 | sideprojects.net | 目录站 | — | — | — | — | 同 10-21~26 批次 |
-| 10 | tooltrove.com | 目录站 | — | — | — | — | 同 10-21~26 批次 |
-| 11 | aifindy.com | 目录站 | — | — | — | — | 同 10-21~26 批次 |
-| 12 |  |  |  |  |  |  |  |
-| 13 |  |  |  |  |  |  |  |
-| 14 |  |  |  |  |  |  |  |
-| 15 |  |  |  |  |  |  |  |
-| 16 |  |  |  |  |  |  |  |
-| 17 |  |  |  |  |  |  |  |
-| 18 |  |  |  |  |  |  |  |
-| 19 |  |  |  |  |  |  |  |
-| 20 |  |  |  |  |  |  |  |
-| 21 |  |  |  |  |  |  |  |
-| 22 |  |  |  |  |  |  |  |
-| 23 |  |  |  |  |  |  |  |
-| 24 |  |  |  |  |  |  |  |
-| 25 |  |  |  |  |  |  |  |
+| 1 | dev.to | 文章平台 | — | 是 | 是 | A | rank625 dofollow；2 篇文章 3 链；唯一有权重引用域 |
+| 2 | sideprojectors.com | 目录站 | — | 是 | — | B | rank429 nofollow；已收录挂UTM ✓；衍生 comingup.io 聚合 9 链 |
+| 3 | saashub.com | 目录站 | — | — | — | C | 12-14 DFS 全量未见挂链；CF 拦截 curl 不可自查→待人工浏览器复核 |
+| 4 | alternativeto.net | 目录站 | — | — | — | C | DFS 未见挂链；审核慢属正常，不再等待 |
+| 5 | loker.qzz.io | 文章镜像 | — | 待核 | 是 | B | rank179 dofollow；dev.to 两篇镜像页均见链（12-05/12-08 first_seen，原 404 页已复活） |
+| 6 | viesearch.com | 目录站 | — | — | — | C | DFS 未见；50+ 天未过审，按 C 单纪律不再等待 |
+| 7 | openupvote.com | 目录站 | — | — | — | C | DFS 未见；同 10-21~26 批次 |
+| 8 | listoffreeware.com | 目录站 | — | — | — | C | DFS 未见；同批次 |
+| 9 | sideprojects.net | 目录站 | — | — | — | C | DFS 未见；同批次 |
+| 10 | tooltrove.com | 目录站 | — | — | — | C | DFS 未见；同批次 |
+| 11 | aifindy.com | 目录站 | — | — | — | C | DFS 未见；同批次 |
+| 12 | admin.phacility.com | CMS评论 | — | 待核 | 否 | B | rank622 dofollow 但=评论线 BBCode 发坏残留（锚文本带 [/url] 乱码）；预计被站长清理，不当资产指望 |
+| 13 | blogs.oregonstate.edu | CMS评论 | — | 待核 | 否 | B | rank553 nofollow；评论线产物 |
+| 14 | vam.ac.uk | CMS评论 | — | 待核 | 否 | B | rank495 dofollow 但=评论线关键词堆砌锚（'PNG to DXF SVG to DXF…'）；博物馆博客随时可能被删，权重不被 Google 计入的风险高 |
+| 15 | largeassmovieblogs.com | CMS评论 | — | 待核 | 否 | B | rank467 nofollow；评论线产物 |
+| 16 | sites.williams.edu | CMS评论 | — | 待核 | 否 | B | rank446 nofollow；评论线产物 |
+| 17 | bakerella.com | CMS评论 | — | 待核 | 否 | B | rank443 nofollow；C 表#6/#14 审计无链，DFS 见第三页（easter-treats）有链 |
+| 18 | mckinley.k12.hi.us | CMS评论 | — | 待核 | 否 | B | rank437 dofollow；评论线产物（学校博客，被清概率高） |
+| 19 | spectral.ro | CMS评论 | — | 待核 | 否 | B | rank422 dofollow；评论线产物 |
+| 20 | elperiodicodelaenergia.com | CMS评论 | — | 待核 | 否 | B | rank373 nofollow+ugc；12-14 新发现 |
+| 21 | theinterfaithintrepid.blog | CMS评论 | — | 待核 | 否 | B | rank372 nofollow |
+| 22 | dinnerwithjulie.com | CMS评论 | — | 待核 | 否 | B | rank346 nofollow |
+| 23 | craftberrybush.com | CMS评论 | — | 待核 | 否 | B | rank341 nofollow |
+| 24 | bytecellar.com | CMS评论 | — | 待核 | 否 | B | rank320 nofollow；37 链/多页评论，评论线最大残留域 |
+| 25 | bevcooks.com | CMS评论 | — | 待核 | 否 | B | rank302 nofollow |
+| 26 | visitrichmond.co.uk | CMS评论 | — | 待核 | 否 | B | rank298 nofollow |
+| 27 | iwanori.info | CMS评论 | — | 待核 | 否 | B | rank258 dofollow；HPB 日式评论页 |
+| 28 | nymi.com | CMS评论 | — | 待核 | 否 | B | rank250 dofollow；Wix 评论页 |
+| 29 | ornithology.com | CMS评论 | — | 待核 | 否 | B | rank244 nofollow；47 链/多页 |
+| 30 | certifiedpastryaficionado.com | CMS评论 | — | 待核 | 否 | B | rank238 nofollow |
+| 31 | yukmakan.com | CMS评论 | — | 待核 | 否 | B | rank233 dofollow；Wix 评论页 |
+| 32 | ficoedc.com | CMS评论 | — | 待核 | 否 | B | rank230 nofollow；comment-page-32 |
+| 33 | yourkoalaa.com | CMS评论 | — | 待核 | 否 | B | rank229 dofollow；Wix 评论页 |
+| 34 | takeda-seika.com | CMS评论 | — | 待核 | 否 | B | rank220 dofollow；HPB 日式评论页 |
+| 35 | rockleyfamilyfoundation.org | CMS评论 | — | 待核 | 否 | B | rank213 nofollow |
+| 36 | oliverfps.com | CMS评论 | — | 待核 | 否 | B | rank179 nofollow |
+| 37 | comingup.io | 聚合站 | — | 待核 | 是 | B | rank89 nofollow；sideprojectors 聚合自动分发 9 链（被动获得，免费二次分发渠道） |
+| 38 | babybumphotography.com | CMS评论 | — | 待核 | 否 | B | C 表#15 挂链✓(12-12)；DFS 未及，7 天内复核是否仍挂 |
+| 39 | cocoristorante.it | CMS评论 | — | 待核 | 否 | B | C 表#4 挂链✓(11-18)；DFS 未见，可能已掉 |
+| 40 | ashiya-purin.com | CMS评论 | — | 待核 | 否 | B | C 表#5 挂链✓(11-21)；DFS 未见，可能已掉 |
 
-分层小计（填完更新）：A 类 ___ 个 · B 类 ___ 个 · C 类 ___ 个
+分层小计（12-14 填）：**A 类 1 个 · B 类 31 个 · C 类 8 个**（dofollow 域共 11 个，其中 10 个为评论线遗产不计 A）
 
-> 并轨注（12-12）：11 个已知存量域已入表（迁移自 backlink-progress.md），其余 ~14 域名单待 DFS Backlogs API 拉全量后补齐再做分层。
+> 并轨注（12-14）：DFS Backlogs API 全量拉取完成——DFS 可见 29 域（123 条活链）+ 已知但 DFS 未见 11 域，合计 40 行（原预估 25 系低估）。评论线 346 条发帖在 DFS 的最终映像=约 20 个可访问域、绝大多数 nofollow 或 ugc，坐实 12-11「评论线无效」裁决。A 类增长只能来自：dev.to 文章2（W1）、目录批量收录（W2）、outreach（W3）——6 周计划主线不变。
 
 ---
 
