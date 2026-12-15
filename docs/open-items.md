@@ -268,3 +268,8 @@
 - **已完成并生产实证**：/jpeg-to-dxf/ /image-to-dxf/ /photo-to-dxf/ → 301 → /jpg-to-dxf/（保留目标判据：老页+排名 2.8 首页位+唯一有流量记录）。实现=CF Pages _redirects（三条源路径带尾斜杠）。route-mapping v1.11→v1.12 删 3 条目（seal 链 receipt bb87ee51，authorized 3 undeclared 0）；image-to-svg 2 处+jpg-to-dxf 1 处正文互链改指/去链（guard 同批）；src 侧删 3 content ts+3 app 壳+sitemap 47 断言+SiteFooter/SiteHeader 清理；PT 三页（jpeg/imagem/foto-para-dxf）languages.en/x-default 改指 /jpg-to-dxf/ 防 hreflang 断链。实证：301×3 ✓、sitemap 47 零退役 URL ✓、image-to-svg 页零残留 ✓、PT hreflang 三指针干净 ✓、CF purge 三 URL ✓
 - **⚠️ CF Pages _redirects 语法坑（记档）**：源路径不带尾斜杠时规则被静默忽略（部署专属域直测 404 定位；带斜杠后生效）。先例两条均带斜杠，本批首条未带踩坑。**写 _redirects 一律源带尾斜杠**
 - **待 boss 裁决（OPEN）**：PT 对位三页 /pt/jpeg-para-dxf/ /pt/imagem-para-dxf/ /pt/foto-para-dxf/ 本体仍在部署（各 canonical 自指正常，English version 链指 /jpg-to-dxf/）。工单未覆盖 PT 线。选项：A 同样 301 收口到 /pt/jpg-para-dxf/（hreflang 对位重组）；B 保留（PT 词量 jps/imagen/foto 与 jpg 语义有差，PT 竞争小非迫切）。倾向 A（与 EN 侧对称，防 PT 侧未来同病），等 boss 点头
+
+### OD-16 Bing 收录 T+14 终判复测（2026-12-15，督办 cron 自包含执行，只读零变更）
+- 判定：**IndexNow 路径判无效**——Bing 裸域名（DFS bing organic live advanced，keyword=cleanpaths.io，location_code=2840，language_code=en，depth=20）双次运行 organic=20、自命中均 0；三点对齐 12-01 基线 0 → 12-10 D+9 仍 0 → 12-15 T+14 仍 0，观察窗走完。
+- [BLOCKED 策略升级]（报 boss，boss UI 任务非本单执行）：建议 boss 在 Bing Webmaster Tools 验证 cleanpaths.io + 手动提交 sitemap（IndexNow key 文件在站根可佐证所有权）；备选=外链计划协同（目录站 Bing 抓取频率高于 Google）或接受 Bing 慢收录（当前流量占比极低非瓶颈）。
+- 红线遵守：全程仅触 api.dataforseo.com（2 次请求），零直连 Bing/Google 抓取。证据：docs/evidence/indexing-recon-2026-12-15/recheck-2026-12-15.json + docs/indexing-recon-2026-12-01.md「12-15 Bing 终判复测」节。

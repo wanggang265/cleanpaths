@@ -1,0 +1,366 @@
+{
+  "date_utc": "2026-12-15 02:02 UTC",
+  "method": "DFS bing organic live advanced (array-of-tasks POST), keyword=cleanpaths.io bare domain (Bing no site: support), location_code=2840, language_code=en, depth=20",
+  "normalization": "strip scheme/www/trailing-slash, lowercase; url + breadcrumb (with ' › '->path separator) fallback for redirect-shell urls; PT breadcrumb pt-segment drop and long-slug truncation are known DFS quirks (tolerated)",
+  "baseline_2026_12_01": {
+    "bing_self_hits": 0,
+    "organic_count": 20
+  },
+  "recheck_2026_12_10": {
+    "bing_self_hits": 0,
+    "organic_count": 20,
+    "runs": 2
+  },
+  "results": {
+    "bing_runs": [
+      {
+        "run": 1,
+        "utc": "2026-12-15 02:01 UTC",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "cost": 0.0035,
+        "se_results_count": 322000,
+        "organic_count": 20,
+        "self_hits": 0,
+        "hit_details": [],
+        "all_items": [
+          {
+            "rank": 1,
+            "url": "https://www.aboutyou.com/c/men/clothing/t-shirts-20324",
+            "breadcrumb": "https://www.aboutyou.com › men › clothing",
+            "title": "T-shirts for men | Buy online | ABOUT YOU",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 2,
+            "url": "https://www.aboutyou.com/b/shop/about-you-curvy-71812",
+            "breadcrumb": "https://www.aboutyou.com › shop",
+            "title": "ABOUT YOU Curvy Online Shop",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 3,
+            "url": "https://partner.aboutyou.com/dashboard/",
+            "breadcrumb": "https://partner.aboutyou.com › dashboard",
+            "title": "ABOUT YOU Marketplace",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 4,
+            "url": "https://es.aboutyou.com/b/shop/more-more-2335",
+            "breadcrumb": "https://es.aboutyou.com › shop",
+            "title": "Tienda online MORE & MORE - ABOUT YOU",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 5,
+            "url": "https://partner.aboutyou.com/",
+            "breadcrumb": "https://partner.aboutyou.com",
+            "title": "ABOUT YOU Marketplace",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 6,
+            "url": "https://ots.aboutyou.com/",
+            "breadcrumb": "https://ots.aboutyou.com",
+            "title": "OTS - One Time Secrets",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 7,
+            "url": "https://es.aboutyou.com/b/shop/freeman-t-porter-1002",
+            "breadcrumb": "https://es.aboutyou.com › shop",
+            "title": "Tienda online FREEMAN T. PORTER - ABOUT YOU",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 8,
+            "url": "https://www.aboutyou.com/b/shop/blend-948?category=20202",
+            "breadcrumb": "https://www.aboutyou.com › shop",
+            "title": "BLEND Online Shop - ABOUT YOU",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 9,
+            "url": "https://www.aboutyou.com/c/women/clothing/coats/winter-coats-81542",
+            "breadcrumb": "https://www.aboutyou.com › women › clothing › coats",
+            "title": "Winter coats for women | Buy online | ABOUT YOU",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 10,
+            "url": "https://www.aboutyou.com/c/women/accessories/bags-backpacks/bags-20233",
+            "breadcrumb": "https://www.aboutyou.com › women › accessories › bags-backpacks",
+            "title": "Bags for women | Buy online | ABOUT YOU",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 11,
+            "url": "https://kubernetes.io/docs/home/",
+            "breadcrumb": "https://kubernetes.io › docs",
+            "title": "Kubernetes Documentation",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 12,
+            "url": "https://kubernetes.io/it/docs/concepts/overview/what-is-kubernetes/",
+            "breadcrumb": "https://kubernetes.io › it › docs › concepts › overview › what-is-kubernetes",
+            "title": "Cos'è Kubernetes?",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 13,
+            "url": "https://kubernetes.io/docs/tasks/manage-gpus/scheduling-gpus/",
+            "breadcrumb": "https://kubernetes.io › docs › tasks › manage-gpus › scheduling-gpus",
+            "title": "Schedule GPUs | Kubernetes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 14,
+            "url": "https://kubernetes.io/blog/2025/10/20/seven-kubernetes-pitfalls-and-how-to-avoid/",
+            "breadcrumb": "https://kubernetes.io › blog › seven-kubernetes-pitfalls-and-how-to-avoid",
+            "title": "7 Common Kubernetes Pitfalls (and How I Learned to Avoid Them)",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 15,
+            "url": "https://kubernetes.io/",
+            "breadcrumb": "https://kubernetes.io",
+            "title": "Kubernetes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 16,
+            "url": "https://kubernetes.io/docs/contribute/style/diagram-guide/",
+            "breadcrumb": "https://kubernetes.io › docs › contribute › style › diagram-guide",
+            "title": "Diagram Guide - Kubernetes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 17,
+            "url": "https://kubernetes.io/fr/",
+            "breadcrumb": "https://kubernetes.io › fr",
+            "title": "Kubernetes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 18,
+            "url": "https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/",
+            "breadcrumb": "https://kubernetes.io › blog › borg-predecessor-to-kubernetes",
+            "title": "Borg: The Predecessor to Kubernetes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 19,
+            "url": "https://kubernetes.io/fr/docs/tutorials/kubernetes-basics/",
+            "breadcrumb": "https://kubernetes.io › fr › docs › tutorials › kubernetes-basics",
+            "title": "Apprendre les bases de Kubernetes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 20,
+            "url": "https://kubernetes.io/fr/docs/home/",
+            "breadcrumb": "https://kubernetes.io › fr › docs",
+            "title": "Documentation de Kubernetes",
+            "normalized": null,
+            "is_self": false
+          }
+        ],
+        "elapsed_s": 3.7
+      },
+      {
+        "run": 2,
+        "utc": "2026-12-15 02:02 UTC",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "cost": 0.0035,
+        "se_results_count": 402000,
+        "organic_count": 20,
+        "self_hits": 0,
+        "hit_details": [],
+        "all_items": [
+          {
+            "rank": 1,
+            "url": "https://byucougars.com/sports/football",
+            "breadcrumb": "https://byucougars.com › sports › football",
+            "title": "BYU Football | Schedule, News, Roster, Stats, And More ...",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 2,
+            "url": "https://byucougars.com/sports/football/schedule?type=home",
+            "breadcrumb": "https://byucougars.com › sports › football › schedule",
+            "title": "Football 2026 - BYU Athletics - Official Athletics Website ...",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 3,
+            "url": "https://www.espn.com/college-football/team/schedule/_/id/252/byu-cougars",
+            "breadcrumb": "https://www.espn.com › ... › team › schedule › id › byu-cougars",
+            "title": "BYU Cougars 2026 Regular Season NCAAF Schedule - ESPN",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 4,
+            "url": "https://footballschedules.us/team/byu/schedule/2026",
+            "breadcrumb": "https://footballschedules.us › team › byu › schedule",
+            "title": "BYU Football Schedule 2026: Dates, Times & TV",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 5,
+            "url": "https://www.cbssports.com/college-football/teams/byu/byu-cougars/schedule/",
+            "breadcrumb": "https://www.cbssports.com › ... › teams › byu › byu-cougars › schedule",
+            "title": "BYU Cougars Schedule 2026-27 - CBS Sports",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 6,
+            "url": "https://fbschedules.com/2026-byu-football-schedule/",
+            "breadcrumb": "https://fbschedules.com",
+            "title": "2026 BYU Football Schedule | FBSchedules.com",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 7,
+            "url": "https://www.espn.com/college-football/team/schedule/_/id/5439/season/2026",
+            "breadcrumb": "https://www.espn.com › college-football › team › schedule › id › ...",
+            "title": "BYU Cougars 2026 NCAAF Schedule - ESPN",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 8,
+            "url": "https://summerplaceal.com/",
+            "breadcrumb": "https://summerplaceal.com",
+            "title": "Summer Place Apartment Homes | Summer Place",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 9,
+            "url": "https://summerplaceal.com/portal/",
+            "breadcrumb": "https://summerplaceal.com › portal",
+            "title": "Login | Prisma - Summer Place Apartments",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 10,
+            "url": "https://summerplaceal.com/floor-plans/",
+            "breadcrumb": "https://summerplaceal.com › floor-plans",
+            "title": "Floor Plans | Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 11,
+            "url": "https://summerplaceal.com/contact-us/",
+            "breadcrumb": "https://summerplaceal.com › contact-us",
+            "title": "Contact Us - Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 12,
+            "url": "https://summerplaceal.com/guestcard/",
+            "breadcrumb": "https://summerplaceal.com › guestcard",
+            "title": "Guestcard | Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 13,
+            "url": "https://summerplaceal.com/amenities/",
+            "breadcrumb": "https://summerplaceal.com › amenities",
+            "title": "Amenities | Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 14,
+            "url": "https://summerplaceal.com/check_availability/",
+            "breadcrumb": "https://summerplaceal.com › check_availability",
+            "title": "Check Availability | Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 15,
+            "url": "https://summerplaceal.com/resident/",
+            "breadcrumb": "https://summerplaceal.com › resident",
+            "title": "Resident | Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 16,
+            "url": "https://summerplaceal.com/neighborhood/",
+            "breadcrumb": "https://summerplaceal.com › neighborhood",
+            "title": "Neighborhood | Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 17,
+            "url": "https://summerplaceal.com/resport_layout_demo/",
+            "breadcrumb": "https://summerplaceal.com › resport_layout_demo",
+            "title": "Demo | Summer Place Apartment Homes",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 18,
+            "url": "https://www.buffalobills.com/",
+            "breadcrumb": "https://www.buffalobills.com",
+            "title": "Buffalo Bills Home | Buffalo Bills - buffalobills.com",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 19,
+            "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+            "breadcrumb": "https://en.wikipedia.org › wiki › Buffalo_Bills",
+            "title": "Buffalo Bills - Wikipedia",
+            "normalized": null,
+            "is_self": false
+          },
+          {
+            "rank": 20,
+            "url": "https://www.buffalobills.com/schedule/",
+            "breadcrumb": "https://www.buffalobills.com › schedule",
+            "title": "Bills 2026 Schedule | Buffalo Bills - buffalobills.com",
+            "normalized": null,
+            "is_self": false
+          }
+        ],
+        "elapsed_s": 5.2
+      }
+    ]
+  }
+}

@@ -213,3 +213,24 @@
 - **一句话结论：IndexNow 推送 D+9，Bing 裸域名自命中仍为 0，暂未见收录生效信号；Google 对照侧收录盘面正常。**
 - 观察窗按原计划走到 12-15（D+14）再复查一次；若届时仍 0，IndexNow 路径基本可判无效，Bing 收录转「主动验证 + 内容/外链路径」讨论（届时报 boss 决策，不在本单范围）。
 - 证据：docs/evidence/indexing-recon-2026-12-01/recheck-2026-12-10.json（两次 Bing 运行全量 items、Google bare-domain 异常记录、site: 诊断逐条 breadcrumb 明细及匹配口径修正说明）。
+
+---
+
+## 12-15 Bing 终判复测 · IndexNow T+14（cron 自动执行，OD-16）
+
+- 背景：12-01 IndexNow 双端点推送 48 URL，观察窗 D+14 到期（预案：若仍 0 则 IndexNow 路径基本可判无效）。本单仅复跑 Bing 裸域名查询，不做任何策略动作。
+- 方法（沿用 12-10 同口径）：DFS bing organic live advanced，keyword=cleanpaths.io（裸域名），location_code=2840，language_code=en，depth=20，任务数组 POST；归一化含 breadcrumb「 › 」路径分隔容错（goto 壳 / PT 掉 pt 段 / 长 slug 截断三坑已容错）。红线遵守：全程仅触 api.dataforseo.com（两次请求，零直连 Bing/Google 抓取），凭据内存使用未打印未落盘。BASE 双 v3 坑与裸对象 POST 均未复发（一次成功，零重试零浪费）。
+
+### 结果：自命中 0 条（双次运行一致）→ 疑似未收录持续，IndexNow 路径 T+14 判无效
+
+- 02:01 / 02:02 UTC 两次独立运行：各 organic=20、**自命中均 0**（匹配器含 breadcrumb 容错，非匹配口径问题）；status_code=20000 正常。
+- 佐证观察：两次返回均与查询完全无关（run1=ABOUT YOU 服装电商，run2=BYU 橄榄球赛程），即 Bing 至今未将「cleanpaths.io」关联到任何本站页面，仍作普通词组模糊匹配处理——与 12-10 的 Bitcoin 行情噪音同型。
+- 三点对齐：12-01 基线 0 → 12-10 D+9 仍 0 → **12-15 T+14 仍 0**。观察窗走完，按预案裁决：**IndexNow 推送路径对 Bing 收录未产生可观测效果**（原因不臆测：可能 IndexNow 对零外链新域的发现优先级不足，或 Bing 侧收录门槛未达，非本单裁权）。
+- DFS se_results_count 波动（322,000 / 402,000），已知参考价值低，以 organic 面上自命中为准。
+
+### 裁决与 [BLOCKED 策略升级] 建议项（报 boss 决策，不在本单执行）
+
+1. **建议 boss 在 Bing Webmaster Tools 手动提交 sitemap**（需 boss 用 Microsoft 账号验证 cleanpaths.io 所有权——IndexNow key 文件在站根可佐证）。这是零外链新域在 Bing 侧最直接的主动验证路径；提交后 1-2 周再看 IndexNow/Bing 收录变化。
+2. 备选路径（boss 拍板时参考）：① Bing 收录与外链强相关，与外链计划（目录站提交等，A 表 40 域）天然协同，部分目录站 Bing 抓取频率高于 Google；② 若 boss 不想开 BWT 账号，可接受 Bing 侧慢收录（Bing 流量占比当前极低，非瓶颈渠道）。
+3. 本单不执行任何提交动作（无 BWT 凭据，且属 boss UI 任务）。
+- 证据：docs/evidence/indexing-recon-2026-12-15/recheck-2026-12-15.json（两次运行全量 items、命中明细、方法与归一化口径说明）。
