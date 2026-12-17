@@ -18,7 +18,8 @@ gsc-weekly-baseline.py — cleanpaths.io GSC API 周基线（教练锚文本收�
 import json, csv, sys, os, datetime, argparse
 
 SITE = "sc-domain:cleanpaths.io"
-KEY_PATH = "/home/ubuntu/.cleanpaths/gsc-sa.json"  # 绝对路径：Hermes 里 ~ 展开为 profile home（skill §6 坑）
+# 复用 12-05 GA4 日报的 SA 密钥（GSC/GA4 共用服务账号机制，boss 无需重复建号/下载）
+KEY_PATH = "/home/ubuntu/.ga4/cleanpaths-ga4-readonly.json"  # 绝对路径：Hermes 里 ~ 展开为 profile home（skill §6 坑）
 OUT_DIR = "/home/ubuntu/demand-signals/cleanpaths-gsc"
 
 # 教练裁决锚文本词组 → 期望承接页（词→页归属核对表）
