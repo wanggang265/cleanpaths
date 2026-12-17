@@ -75,4 +75,6 @@ title: "cleanpaths 外链研究线全天复盘（2026-12-17）"
 2. 本文档落档 docs/
 3. ⬜ patch `gsc-export-baseline-review` skill：三截面标注纪律+措辞分级+先核生产路由
 4. ⬜ patch `directory-submission-execution` skill：渠道预检步骤+注册邮箱纪律+徽章站放弃
-5. ⬜ 推进项（boss 已批）：锚文本收拢工单 + GSC API 周基线
+5. ✅ 推进项（boss 已批）已执行 2026-12-17 晚：
+   - 锚文本收拢：EN 侧扫描 119 处命中证实已全收拢（jpg→jpg-to-dxf 8 / svg→svg-to-dxf-converter 12 / png→png-to-dxf 27），零指向 301 旧 slug，零改动；唯一真问题=pt-webp-para-svg 2 处 DXF 输出链接指 EN 版，已按真源 seal 协议修正改指 /pt/svg-para-dxf/（TRUTH_ACTOR=wangduoyu，53 anchored PASS，镜像同步），commit ab7d52f+62f5507 已 push，preview+cache-buster 双实证（生产默认 URL 等 edge 缓存过期；主 token 无 purge 权限）
+   - GSC API 周基线：脚本入库 scripts/gsc-weekly-baseline.py（锚文本归属核对 17 组内置，数据出 demand-signals/cleanpaths-gsc/ 不入公仓），cron 1c949d27cdb6 周一 08:00 自动跑；等 boss 完成 SA 凭据 5 步后生效（凭据缺失时优雅退出 exit 2，不影响 cron）
