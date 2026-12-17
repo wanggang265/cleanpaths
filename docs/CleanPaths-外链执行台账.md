@@ -125,23 +125,25 @@ title: "CleanPaths 外链执行台账"
 | Product Hunt |  |  | 待执行 |  |  | 需素材：截图/tagline/首评；账号动作 boss；v0.2.1 后移第 4 周 |
 | dev.to（文章） |  |  | 文章2 已过审待发 |  | dofollow | 新文锚文本先查 published-anchors-tracker.md 禁复用；正文 Codex 写+humanizer |
 | 通用目录（Design/Image） |  |  |  |  |  |  |
-| findly.tools |  |  | 候选（入口已核验） |  |  | w81；✓有提交UTM入口；提交前 codex pilot 实测（12-11 只读核验） |
-| launchpadly.co |  |  | 候选（入口已核验） |  |  | w68；✓ |
-| aitop10.tools |  |  | 候选（入口已核验） |  |  | w65；✓无强制登录 |
-| saastool.site |  |  | 候选（入口已核验） |  |  | w57；✓ |
-| submito.net |  |  | 候选（入口已核验） |  |  | w48；✓(/api-submit) 无强制登录 |
-| tinyshelf.co |  |  | 候选（入口已核验） |  |  | w46；✓ 页面较小(45KB) |
-| smollist.com |  |  | 候选（入口已核验） |  |  | w32；✓ |
-| postyourstartup.co |  |  | 待二探 |  |  | w71；首页未直接命中 submit，提交前二探入口 |
-| firstlook.tools |  |  | 待二探 |  |  | w64；有 /product/open-launch、super-launch 套餐页，二探免费性 |
-| launchbuck.com |  |  | 待二探 |  |  | w51；首页未直接命中，二探入口 |
-| hubfortools / toolverto / bestaito / opentoolsai / listedai |  |  | 待执行 |  |  | rank108-247 组；复用旧 §C 物料 |
+| findly.tools |  |  | ⛔ 登录墙（12-16 pilot：/submit→sign-in） |  |  | w81；转账号型——注册方式待查（邮箱可注册则王多鱼自助，Google-only 则任务卡） |
+| launchpadly.co |  |  | ⛔ 登录墙（12-16 pilot：/submit→login） |  |  | w68；同上账号型待注册 |
+| aitop10.tools |  |  | ❌ 弃（12-17 boss 拍板） |  | — | $6.9 Pro（12条永久dofollow+免互链+48h收录）pilot 全场性价比最高，但 boss 12-17 明确不付费。互链裁决项关闭；若日后重启外链付费，此站列首位候选 |
+| saastool.site |  |  | ⛔ 登录墙（12-16 pilot：Sign In） |  |  | w57；账号型待注册 |
+| submito.net |  |  | ❌ 免费档建议弃（12-16 pilot） |  |  | w48；免费=nofollow（明确不给dofollow）+强制badge+仅周四UTC+8开窗+DR>2+审核60-90天，SEO≈0；$19.9 付费档低优先级 |
+| tinyshelf.co |  |  | ⛔ Google OAuth 硬墙（12-16 pilot：/submit→accounts.google.com） |  |  | w46；boss 任务卡（真人 Google 登录纪律），非阻塞 |
+| smollist.com |  |  | ⛔ badge互链（12-17 boss 实测） |  | — | boss Gmail 注册成功（gw471210@，hello@ 验证信丢失系 smollist 发信问题，CF链路正常）。提交流程实测到 badge 验证页：免费档强制挂徽章互链（dofollow图片链接）+DR>10+随时验证/撤销——与 firstlook 同构，按互链红线弃免费档。账号保留，观测无互链活动 |
+| postyourstartup.co |  |  | ⛔ 登录墙（12-17 二探） |  |  | w71；/submit→login?tab=register 强制注册，归账号型待注册队列 |
+| launchbuck.com |  |  | ⛔ 登录墙（12-17 二探） |  |  | w51；/submit→/login 强制登录，归账号型待注册队列 |
+| firstlook.tools | https://firstlook.tools/submit |  | ❌ 整站弃（12-17 实测纠正） |  | — | 12-17 早 cron 抢提「已提交-审核中」系误报（regex 假阳性），实际未提交。实测三重墙：①免费档需登录（卡片展开后 User not authenticated）②强制徽章互链（挂badge才有dofollow+每周稽查+撤badge降nofollow）③每日3名额全站90秒内抢光；付费$15.99 boss 12-16 已明确不付费 → 出局。教训：三条款预验须钻到 plan 卡片展开层；cron 自动判定禁写台账，只回传截图+原文人审 |
+| hubfortools / toolverto / bestaito / opentoolsai / listedai |  |  | listedai✅已提交-审核中（12-17）｜其余四站已判 |  | 12/20 查上架+链属性 | 12-17 实测：hubfortools=⛔登录墙(/submit→auth/login)；toolverto=❌死站(502)；bestaito=❌死站(连接失败)；opentoolsai=❌/submit 打不开；**listedai=✅ boss 手动提交成功（Google 登录），邮件确认 Review Process Started，2-3 工作日上架**；上架后核查：是否 dofollow/有无强制互链（12-16 纪律三条款收尾验） |
 | 通用目录（补位 1） |  |  |  |  |  |  |
 | 通用目录（补位 2） |  |  |  |  |  |  |
 
 提交 ___ 个 · 收录 ___ 个 · 收录率 ___%
 
 > 并轨注（12-12）：线1/线2 执行状态与 boss 库高权重核验结果（2026-12-11 只读探测 10 站）已入表；候选≠可提交，逐站提交前须 codex pilot 实测入口/免费性/是否要求互链。
+>
+> **12-16 pilot 结论（7 家候选全测）**：0 家可「无账号+无互链+dofollow」干净直提——5 家登录墙（其中 smollist 支持邮箱注册可自助）、1 家互链型免费（aitop10，付费 $6.9 解锁 12 条 dofollow）、1 家 nofollow+互链+周四窗（submito，建议弃免费档）。教训：12-11「入口已核验」只验了入口存在，未验条款；此后所有候选（含待二探 3 家 + rank108-247 组 5 家）执行前一律先验「登录/互链/nofollow」三条款再进队列。账号型注册分两条腿：邮箱注册型王多鱼走 hello@ 自助；Google OAuth 独占型归 boss 任务卡（真人登录纪律）。
 
 ---
 

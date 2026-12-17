@@ -79,6 +79,7 @@ title: "cleanpaths 外链研究链阶段总结（2026-12-17）"
 - [ ] W3 后半-W6：outreach 每周 5-6 封（AI 起草+人工核稿），落地页按快赢锚定分配
 
 **观察窗（已入档）：**
+- **12-17 收口后 GSC 承接观察窗（教练裁定）：12-19 起查 image/photo/jpeg → /jpg-to-dxf/ 的展示是否承接（预期 2-4 周）；承接成立→"页间归属混乱"H2 假设成立销案；不成立→重审锚文本与 png-to-dxf 翻新方向**（存证：docs/evidence/coach-review-query-page-recon-20261217.md）
 - 对照日 **1 月中**（GSC 基线 +4 周）：快赢页排名位移 / 新增引用域 / PT CTR 维持
 - AI Overview 语料盯盘：四词 AI 概览引用域提取（cp-final-recon.py 可复用）
 - 结果判决 3 月中：四条达两条继续投（容量核算已前置通过）
@@ -88,7 +89,8 @@ title: "cleanpaths 外链研究链阶段总结（2026-12-17）"
 | 文档/资产 | 说明 |
 |---|---|
 | docs/cleanpaths-backlink-brief-20261217.md | **v3**（同日三版：v1→v2 核实修订→v3 实测落位），转发征求意见用 |
-| docs/cleanpaths-capacity-serp-recon-20261217.md | 容量×SERP×RD×GSC 完整数据报告（§一~六） |
+| docs/cleanpaths-capacity-serp-recon-20261217.md | 容量×SERP×RD×GSC 完整数据报告（§一~六；§7.6 已按教练审稿修正：H2 降级+301 现状+口径统一） |
+| docs/evidence/coach-review-query-page-recon-20261217.md | 教练审稿意见原文存证+王多鱼复核记录（12-17 深夜） |
 | 11-ops/gsc-baseline-2026-12-17/ | GSC 基线归档（7 表重命名，中文 mojibake 已按表头识别） |
 | /tmp/cp-*.py | DFS 调用脚本（search_volume / organic advanced / referring_domains 分页；凭据=dengta profile，referring_domains 端点不收 limit 用 offset 翻页） |
 | commits | 4ac5b1f（v2）→ 2ee5b0a/799ed7b（v3+recon）→ 10a5d98（GSC 归因终答+快赢锚定） |
