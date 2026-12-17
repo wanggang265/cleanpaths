@@ -90,8 +90,49 @@ title: "cleanpaths 容量核算 × SERP 竞争池 × 竞品 RD 成色 复测报�
 
 - [ ] PT 同义页收口裁决（6 条并存，建议 EN 同构 301，等 boss GO）
 - [ ] sitemap 稀释页处置（18 条通用格式页：noindex / 收口 / 保留，需专项裁决，牵动 hreflang 对位）
-- [ ] GSC Query 导出（boss 手动：位置/展示两个数定归因权重占比）
-- [ ] alternatives 聚合清单回填 W2-W3（三条款预验后提交）
+- [x] ~~GSC Query 导出~~（12-17 boss 已导出，归因终答见 §六）
+- [x] ~~alternatives 聚合清单回填 W2-W3~~（已采纳进 brief v3，三条款预验后提交）
+- [ ] 五快赢页独特性增强（jpg-to-dxf / svg-to-dxf-converter / photo-to-dxf / jpeg-to-dxf / for-laser-cutting，见 §六）
+
+## 六、GSC 导出归因终答（12-17 boss 导出，窗口 10-14→12-15，Q0 销账）
+
+> 口径：3 个月全站展示 2,513 / 点击 21（点击级结论受小样本限制）；排名=平均位置；无 query→page 映射。基线已归档 `11-ops/gsc-baseline-2026-12-17/`，对照日 +4 周。
+
+**决定性事实：同一域名、同一 DXF 词系，页面排名从 1.6 分布到 75.3**——域名没有被整体压权。
+
+| 页面 | GSC 平均排名 | 3 个月展示 |
+|---|---|---|
+| /pt/svg-para-dxf/ | **1.6（第 1 位）** | 7 |
+| /jpg-to-dxf/ | **7.4** | 9 |
+| /screenshot-to-svg/ | 4.7 | 37 |
+| /for/embroidery/ | 7.9 | 17 |
+| /pt/imagem-para-dxf/ | 9.1 | 12 |
+| /vectorizer-ai-alternative/ | 11.1 | 17 |
+| /vector-magic-alternative/ | 14.6 | 11 |
+| /convertio-alternative/ | 15.7 | 27 |
+| /svg-to-dxf-converter/ | 16.0 | 20 |
+| /photo-to-dxf/ | 24.2 | 17 |
+| /jpeg-to-dxf/ | 30.6 | 12 |
+| /png-to-dxf-for-laser-cutting/ | 32.9 | **127** |
+| /image-to-dxf/ | 55.6 | 44 |
+| /png-to-dxf/（主 landing） | **75.3** | **394** |
+
+**Q0 归因终答（权重占比排序改写）**：
+1. **页面级竞争力 = 主因（内部可控）**：弱竞争词已进第 1-3 页（jpg-to-dxf 7.4 / svg-to-dxf-converter 16 / photo-to-dxf 24 / jpeg-to-dxf 30.6 / laser-cutting 场景页 32.9），最强头词 png-to-dxf 卡 75。竞争强度分层清晰 = 不是信任墙，是每页各自的独特性/意图匹配差异。
+2. **域名权重层 = 次因**（外链线继续，帮 7-35 区间页破前 10）。
+3. **站龄滞后 = 基本排除**（10 月中上线，3 个月内 6+ 页已进前 35、PT 页进第 1 位）。
+4. v1/v2/recon 报告前节的"信任分配≈0"结论**被本数据证伪并更正**：DFS depth=100 只能看 rank≤32，而 GSC 证明我们在多个词的 1-35 区间——**当时四词复测看不到我们，是因为被测四词恰好是竞争最强的头词**，不是全站缺席。
+
+**展示趋势**：周展示 95（10 月中）→ 535（11 月底峰值）→ 338-403（12 月），整体 3-4 倍增长后平台期。全站 21 点击集中在 pt/jfif-para-jpg（6）+ 零星。
+
+**PT 捎带政策 ex-post 再验证（不重开裁决）**：/pt/svg-para-dxf/ 第 1 位、/pt/jfif-para-jpg/ 排名 49 但 CTR 3.97%（EN 同位页 0.75%）、/pt/jfif-para-png/ 32.5 名——**葡语区弱竞争假设连续第三次被数据确认**。
+
+**对 6 周计划的最终修正（快赢锚定）**：
+- **外链 outreach 落地页从"全指向 /png-to-dxf/"改为分散锚定 7-35 区间五页**（jpg-to-dxf / svg-to-dxf-converter / photo-to-dxf / jpeg-to-dxf / for-laser-cutting）——帮准前 10 页先破 10，头词由内链+页面翻新跟涨。jpg-to-dxf（搜量 1000/月、现排 7.4）是第一个破前 5 候选。
+- 页面翻新优先级：五快赢页的独特性增强（真实案例/场景数据/工具差异段）排在头词 landing 翻新之前。
+- 判决预期再修正：3 月中"进前 32"对头词仍成立，但**五快赢页的前 10 突破应作为 W4-W6 的领先指标单独跟踪**。
+- [ ] PT 同义页收口裁决（6 条并存，建议 EN 同构 301，等 boss GO）
+- [ ] sitemap 稀释页处置（18 条通用格式页：noindex / 收口 / 保留，需专项裁决，牵动 hreflang 对位）
 - [ ] AI 概览语料盯盘（四词 AI Overview 引用域提取脚本可复用 cp-final-recon.py）
 
 ## 成本记录
