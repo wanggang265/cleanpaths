@@ -126,6 +126,7 @@ title: "cleanpaths 容量核算 × SERP 竞争池 × 竞品 RD 成色 复测报�
 **展示趋势**：周展示 95（10 月中）→ 535（11 月底峰值）→ 338-403（12 月），整体 3-4 倍增长后平台期。全站 21 点击集中在 pt/jfif-para-jpg（6）+ 零星。
 
 **PT 捎带政策 ex-post 再验证（不重开裁决）**：/pt/svg-para-dxf/ 第 1 位、/pt/jfif-para-jpg/ 排名 49 但 CTR 3.97%（EN 同位页 0.75%）、/pt/jfif-para-png/ 32.5 名——**葡语区弱竞争假设连续第三次被数据确认**。
+**PT 词系容量反证（12-17 补测，巴西/Google Ads 口径）**：svg/png/jpg/jpeg/imagem/foto para dxf + converter 变体共 10 词，**搜量全部低于 Google Ads 可报告门槛（items 空）**——第 1 位 × 零搜索量 = 零点击。pt/svg-para-dxf 的"第 1 位"是弱竞争证据，不是流量资产；PT 收口时保留/收掉均无流量损失，裁决只需看策略价值。
 
 **对 6 周计划的最终修正（快赢锚定）**：
 - **外链 outreach 落地页从"全指向 /png-to-dxf/"改为分散锚定 7-35 区间五页**（jpg-to-dxf / svg-to-dxf-converter / photo-to-dxf / jpeg-to-dxf / for-laser-cutting）——帮准前 10 页先破 10，头词由内链+页面翻新跟涨。jpg-to-dxf（搜量 1000/月、现排 7.4）是第一个破前 5 候选。
