@@ -224,6 +224,23 @@ svgcreator 是前排**异常值**（薄档案挤进重装阵列）——把孤�
 4. jpg-to-dxf / svg-to-dxf-converter / jpeg / image——**排名数据待 query 级复核，翻新顺位冻结**（复核后按真排名重排）
 5. PT 登顶组（svg 1.6/foto 2.7/webp-para-svg 2.9/imagem 9.1）——方向信号保留，不单独投入
 
-### 7.6 待 boss 动作（裁决幻象的唯一途径）
+### 7.6 Query 级复核（12-17 深夜第二轮导出，逐页裁决）
 
-GSC 效果 → 页面筛选 → 逐页导出查询行：`/png-to-dxf-for-laser-cutting/`、`/jpg-to-dxf/`、`/svg-to-dxf-converter/`、`/jpeg-to-dxf/`、`/image-to-dxf/`（5 页，各 10 秒）。这决定快赢页真伪与 H1 证伪实验的锚点选择。
+**第一页 `/png-to-dxf-for-laser-cutting/`（boss 导出，已裁决）**：
+
+| query | 展示 | 排名 |
+|---|---|---|
+| convert png to dxf | 39 | 37.2 |
+| **png to dxf（主词）** | 39 | **42.4** |
+| png to dxf converter | 5 | 57.6 |
+| dxf cleaner | 2 | 75.5 |
+| png into dxf / png dxf | 2 | 22-25 |
+| 匿名/未报（差额） | 40 | ≈14.6（倒推） |
+
+裁决：
+1. **页面均值 32.9 大体可信**（大样本+已知 41.3 与匿名 ~15 混合自洽），无幻象
+2. **页面分工实锤**：主词 png to dxf 经场景页承接时排名 **42.4**，经主 landing 承接时 **69.25**——同一域名内场景页比通用模板页好 **27 位**，Google 展示偏好可直接测量。这是 H1（页面级差异化驱动）目前最强的单条证据
+3. **H1 证伪实验首选锚定此页**：翻新（场景数据/真实案例/工具差异段）+ 3-6 周，观察 png to dxf 在本页排名 42 → 前 20 → 前 10 的位移
+4. 40 次匿名展示倒推排名 ~15——存在一批未报告的场景长尾词已进前 20，翻新后可能先从这批词收获点击
+
+**待导（四页，同操作）**：`/jpg-to-dxf/`、`/svg-to-dxf-converter/`、`/jpeg-to-dxf/`、`/image-to-dxf/`——裁决幻象与冻结顺位。
