@@ -271,5 +271,12 @@
 
 ### OD-16 Bing 收录 T+14 终判复测（2026-12-15，督办 cron 自包含执行，只读零变更）
 - 判定：**IndexNow 路径判无效**——Bing 裸域名（DFS bing organic live advanced，keyword=cleanpaths.io，location_code=2840，language_code=en，depth=20）双次运行 organic=20、自命中均 0；三点对齐 12-01 基线 0 → 12-10 D+9 仍 0 → 12-15 T+14 仍 0，观察窗走完。
-- [BLOCKED 策略升级]（报 boss，boss UI 任务非本单执行）：建议 boss 在 Bing Webmaster Tools 验证 cleanpaths.io + 手动提交 sitemap（IndexNow key 文件在站根可佐证所有权）；备选=外链计划协同（目录站 Bing 抓取频率高于 Google）或接受 Bing 慢收录（当前流量占比极低非瓶颈）。
+- ~~[BLOCKED 策略升级]（报 boss，boss UI 任务非本单执行）：建议 boss 在 Bing Webmaster Tools 验证 cleanpaths.io + 手动提交 sitemap~~ **→ 已作废（12-16 落地取代，见下行）：BWT 验证/API 提交已全 API 化完成，boss 零 UI 动作；勿再把本行当待办派给 boss（12-17 日报曾误引此行派「确认 BWT 手动提交是否执行」，系快照句未读落地行的 FM9 翻版）**。历史原文：建议 boss 验证 BWT + 手动提交 sitemap；备选=外链计划协同或接受 Bing 慢收录。
 - 红线遵守：全程仅触 api.dataforseo.com（2 次请求），零直连 Bing/Google 抓取。证据：docs/evidence/indexing-recon-2026-12-15/recheck-2026-12-15.json + docs/indexing-recon-2026-12-01.md「12-15 Bing 终判复测」节。
+- **12-16 落地+诊断修正（见 docs/evidence/bing-wmt-recon-2026-12-16.md）**：boss 老 BWT 账号本就有本站（「入口缺失」前提作废）；GetQueryStats 实证 10-30~11-06 曾有展现后归零=**收录后被剔除**；GetLinkCounts=0 条入链=根病与外链缺口同源。已 API 深度提交 5 条核心 URL（配额 100/天），key 落盘 ~/.cleanpaths/bing-wmt.env，Bing 侧全 API 化 boss 免 UI。**T+7 复查（12-23）口径升级为三源**：GetQueryStats 展现恢复 + DFS site: + GetCrawlStats；仍零则等 W2 外链信号，不追加动作。
+
+### OD-17 W1 收口验收：301 抽查 + IndexNow 全量重推（2026-12-17，wangduoyu，✅ PASS，12-20 验收闸前置完成）
+- **①301 收口生产抽查 PASS**：退役三源 /jpeg-to-dxf/ /image-to-dxf/ /photo-to-dxf/ 带/不带尾斜杠共 6 变体全 301 → /jpg-to-dxf/（无尾斜杠变体由 CF Pages 斜杠规范化先行命中 _redirects，语法坑无用户可见影响）；目标页 /jpg-to-dxf/ 200；PT 三页（jpeg/imagem/foto-para-dxf）按 12-16 boss 未裁决状态保持 200 ✓。
+- **②未索引页喂 IndexNow 完成**：`node scripts/push-indexnow.mjs` 全量模式，api.indexnow.org 聚合端点 HTTP 200，47/47 URL 受理（推送前断言 sitemap.xml 47 条、零退役 URL ✓）。boss 疑点「20 条存量链是否已被覆盖」随全量重推兜底闭环——重推幂等无副作用。
+- **③日报 BWT 误报根因修正**：12-17 日报建议③「boss 确认 BWT 手动提交 sitemap 是否执行」系误派——根因=OD-16 第 274 行旧 BLOCKED 建议快照句未标注作废，日报 LLM 读 274 未读 276 落地行（FM9 泛化状态词教训翻版）。已将 274 行划线+作废标注，后续 LLM 读档不会再误引。BWT 现状=全 API 化（~/.cleanpaths/bing-wmt.env），boss 零 UI 动作，T+7 三源复查 12-23 自动跑。
+- W1 剩余观察项（非执行项）：12-20 验收闸 cron（5a7da18faea6）自动复核；Bing T+7 复查 12-23。
