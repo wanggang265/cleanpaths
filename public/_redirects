@@ -19,3 +19,8 @@
 
 # 同型缺口补齐: svg-to-dxf 裸形式 (11-24 退役批次同型问题)
 /svg-to-dxf /svg-to-dxf-converter/ 301
+
+# GSC 404 修复 (2026-12-19): 站外帖子把中文句号 "。" 粘进 URL
+# (https://cleanpaths.io/。)，Google 爬取报 404。301 回收至首页。
+/。 / 301
+/%E3%80%82 / 301
