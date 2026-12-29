@@ -170,6 +170,11 @@ export default function SiteFooter({ lang = 'en', route = '/' }: { lang?: 'en' |
             <span>Support: support [at] cleanpaths.io</span>
           </span>
         </div>
+        <div className="footer-badge" style={{ marginTop: 14 }}>
+          <a href="https://tooltrove.net/cleanpaths?utm_source=badge&utm_medium=referral" target="_blank" rel="noopener">
+            <img src="https://tooltrove.net/badge/cleanpaths.svg?t=717877a33477b9223ff797bb830324a67adae0fe&style=pill&theme=light" alt="cleanpaths is verified on ToolTrove" width={184} height={34} loading="lazy" />
+          </a>
+        </div>
       </div>
     </footer>
   );
